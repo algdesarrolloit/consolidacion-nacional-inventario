@@ -883,7 +883,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 07:50:46",
+    "ultima_actualizacion":  "30/11/2026 08:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1897,17 +1897,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  8,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "1128-13112026",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
-                      "cantidad":  292,
+                      "cantidad":  179,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-131126",
@@ -2427,7 +2417,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  210,
+                      "cantidad":  175,
                       "fecha_fabricacion":  "28-10-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0427-28102026",
@@ -3347,7 +3337,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  351,
+                      "cantidad":  88,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-25112026",
@@ -3397,7 +3387,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  105,
+                      "cantidad":  94,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-24112026",
@@ -4567,7 +4557,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  51,
+                      "cantidad":  42,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0928-18092026",
@@ -6357,33 +6347,13 @@
                   },
                   {
                       "codigo":  "4MVI006",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "17-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "1128-17112026",
-                      "descripcion":  "VINAGRE 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "17-11-2028"
-                  },
-                  {
-                      "codigo":  "4MVI006",
-                      "cantidad":  41,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-181126",
                       "descripcion":  "VINAGRE 4 X 3.785 L",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-11-2028"
-                  },
-                  {
-                      "codigo":  "4MVI006",
-                      "cantidad":  8,
-                      "fecha_fabricacion":  "26-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "1128-261126",
-                      "descripcion":  "VINAGRE 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-11-2028"
                   },
                   {
                       "codigo":  "4MVI006",
