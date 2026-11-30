@@ -94,21 +94,21 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  69082.4,
-                          "cajas":  48530
+                          "cajas":  48381
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1736
+                          "cajas":  1638
                       },
                       {
                           "almacen":  "ANDES",
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2375
+                          "cajas":  2376
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -122,21 +122,21 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2505
+                          "cajas":  2466
                       },
                       {
                           "almacen":  "BARCELONA",
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  1999
+                          "cajas":  1988
                       },
                       {
                           "almacen":  "BOLIVAR",
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1322
+                          "cajas":  1892
                       }
                   ],
     "total_general_kg":  69082.4,
@@ -173,7 +173,7 @@
                           "um":  "CJ",
                           "andes":  123,
                           "margarita":  35,
-                          "capital":  20,
+                          "capital":  15,
                           "barcelona":  12,
                           "cagua":  955,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -186,12 +186,12 @@
                           "um":  "CJ",
                           "andes":  54,
                           "margarita":  1,
-                          "capital":  31,
+                          "capital":  20,
                           "barcelona":  23,
-                          "cagua":  427,
+                          "cagua":  421,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  58,
-                          "bolivar":  0
+                          "bolivar":  10
                       },
                       {
                           "zulia":  6,
@@ -256,7 +256,7 @@
                           "cagua":  421,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  20,
-                          "bolivar":  0
+                          "bolivar":  60
                       },
                       {
                           "zulia":  39,
@@ -264,7 +264,7 @@
                           "um":  "CJ",
                           "andes":  10,
                           "margarita":  7,
-                          "capital":  20,
+                          "capital":  8,
                           "barcelona":  5,
                           "cagua":  586,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
@@ -301,7 +301,7 @@
                           "zulia":  23,
                           "codigo":  "4MKE009",
                           "um":  "CJ",
-                          "andes":  62,
+                          "andes":  63,
                           "margarita":  2,
                           "capital":  27,
                           "barcelona":  21,
@@ -381,7 +381,7 @@
                           "um":  "CJ",
                           "andes":  115,
                           "margarita":  24,
-                          "capital":  113,
+                          "capital":  111,
                           "barcelona":  90,
                           "cagua":  1442,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
@@ -394,7 +394,7 @@
                           "um":  "CJ",
                           "andes":  121,
                           "margarita":  7,
-                          "capital":  30,
+                          "capital":  28,
                           "barcelona":  80,
                           "cagua":  596,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
@@ -407,7 +407,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  45,
-                          "capital":  20,
+                          "capital":  18,
                           "barcelona":  85,
                           "cagua":  2807,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -420,12 +420,12 @@
                           "um":  "CJ",
                           "andes":  25,
                           "margarita":  9,
-                          "capital":  53,
+                          "capital":  51,
                           "barcelona":  40,
                           "cagua":  1434,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
-                          "bolivar":  0
+                          "bolivar":  20
                       },
                       {
                           "zulia":  15,
@@ -433,7 +433,7 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  13,
-                          "capital":  41,
+                          "capital":  39,
                           "barcelona":  131,
                           "cagua":  1189,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
@@ -446,7 +446,7 @@
                           "um":  "CJ",
                           "andes":  9,
                           "margarita":  16,
-                          "capital":  17,
+                          "capital":  15,
                           "barcelona":  20,
                           "cagua":  134,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
@@ -459,12 +459,12 @@
                           "um":  "CJ",
                           "andes":  6,
                           "margarita":  0,
-                          "capital":  70,
+                          "capital":  56,
                           "barcelona":  60,
-                          "cagua":  1828,
+                          "cagua":  1785,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  71,
-                          "bolivar":  0
+                          "bolivar":  230
                       },
                       {
                           "zulia":  43,
@@ -472,12 +472,12 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  13,
-                          "capital":  78,
+                          "capital":  76,
                           "barcelona":  20,
                           "cagua":  289,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
-                          "bolivar":  0
+                          "bolivar":  120
                       },
                       {
                           "zulia":  55,
@@ -490,7 +490,7 @@
                           "cagua":  1277,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  22,
-                          "bolivar":  0
+                          "bolivar":  30
                       },
                       {
                           "zulia":  91,
@@ -532,14 +532,14 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  238,
+                          "zulia":  214,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  11,
                           "margarita":  0,
                           "capital":  104,
-                          "barcelona":  11,
-                          "cagua":  1327,
+                          "barcelona":  0,
+                          "cagua":  1227,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  51,
                           "bolivar":  120
@@ -550,7 +550,7 @@
                           "um":  "CJ",
                           "andes":  14,
                           "margarita":  7,
-                          "capital":  20,
+                          "capital":  9,
                           "barcelona":  4,
                           "cagua":  301,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
@@ -563,7 +563,7 @@
                           "um":  "CJ",
                           "andes":  32,
                           "margarita":  7,
-                          "capital":  18,
+                          "capital":  16,
                           "barcelona":  9,
                           "cagua":  195,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
@@ -576,7 +576,7 @@
                           "um":  "CJ",
                           "andes":  43,
                           "margarita":  2,
-                          "capital":  67,
+                          "capital":  56,
                           "barcelona":  34,
                           "cagua":  36,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
@@ -615,7 +615,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  15,
+                          "capital":  0,
                           "barcelona":  0,
                           "cagua":  2585,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
@@ -633,7 +633,7 @@
                           "cagua":  1099,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  53,
-                          "bolivar":  0
+                          "bolivar":  30
                       },
                       {
                           "zulia":  14,
@@ -724,7 +724,7 @@
                           "cagua":  0,
                           "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
                           "barquisimeto":  11,
-                          "bolivar":  0
+                          "bolivar":  1
                       },
                       {
                           "zulia":  44,
@@ -792,7 +792,7 @@
                           "bolivar":  12
                       },
                       {
-                          "zulia":  36,
+                          "zulia":  26,
                           "codigo":  "4MTO048",
                           "um":  "CJ",
                           "andes":  0,
@@ -802,7 +802,7 @@
                           "cagua":  413,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  0,
-                          "bolivar":  14
+                          "bolivar":  3
                       },
                       {
                           "zulia":  9,
@@ -818,7 +818,7 @@
                           "bolivar":  15
                       },
                       {
-                          "zulia":  24,
+                          "zulia":  22,
                           "codigo":  "4MTO052",
                           "um":  "CJ",
                           "andes":  0,
@@ -844,7 +844,7 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  26,
+                          "zulia":  23,
                           "codigo":  "4MTO056",
                           "um":  "CJ",
                           "andes":  0,
@@ -867,7 +867,7 @@
                           "cagua":  1321,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  15,
-                          "bolivar":  0
+                          "bolivar":  40
                       },
                       {
                           "zulia":  68,
@@ -880,7 +880,7 @@
                           "cagua":  911,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  30,
-                          "bolivar":  0
+                          "bolivar":  40
                       },
                       {
                           "zulia":  10,
@@ -888,7 +888,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  0,
-                          "capital":  4,
+                          "capital":  1,
                           "barcelona":  15,
                           "cagua":  0,
                           "descripcion":  "VINAGRE 4 X 3.785 L",
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 15:50:47",
+    "ultima_actualizacion":  "30/11/2026 16:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1236,7 +1236,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  20,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -1326,7 +1326,17 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  437,
+                      "cantidad":  10,
+                      "fecha_fabricacion":  "31-05-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "0527-31052026",
+                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "31-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA019",
+                      "cantidad":  421,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1336,7 +1346,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  31,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1626,7 +1636,17 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  164,
+                      "cantidad":  60,
+                      "fecha_fabricacion":  "16-09-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "0928-160926",
+                      "descripcion":  "ADOBO COMPLETO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-09-2028"
+                  },
+                  {
+                      "codigo":  "4MES002",
+                      "cantidad":  104,
                       "fecha_fabricacion":  "16-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-160926",
@@ -1756,7 +1776,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  20,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "01-12-2025",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1227-011225",
@@ -2026,7 +2046,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  51,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0728-300726",
@@ -2676,7 +2696,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  87,
+                      "cantidad":  85,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-060726",
@@ -2786,7 +2806,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  30,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -2886,7 +2906,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  20,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -2946,7 +2966,17 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  1454,
+                      "cantidad":  20,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1128-28112026NV",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  1434,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-28112026NV",
@@ -2956,7 +2986,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  53,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-131126",
@@ -3116,7 +3146,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  22,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0628-180626",
@@ -3206,7 +3236,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  17,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-1128-03112026",
@@ -3266,7 +3296,17 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  1108,
+                      "cantidad":  303,
+                      "fecha_fabricacion":  "26-11-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1128-26112026 NV",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "26-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  805,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-26112026 NV",
@@ -3286,7 +3326,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  70,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-26112026 NV",
@@ -3326,7 +3366,17 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  409,
+                      "cantidad":  120,
+                      "fecha_fabricacion":  "24-11-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1128-24112026",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "24-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  289,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3336,7 +3386,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  78,
+                      "cantidad":  76,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -3396,7 +3446,17 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  477,
+                      "cantidad":  30,
+                      "fecha_fabricacion":  "18-11-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1128-18112026",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  447,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-18112026",
@@ -3986,17 +4046,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  5,
-                      "fecha_fabricacion":  "26-08-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0827-26082026",
-                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-08-2027"
-                  },
-                  {
-                      "codigo":  "4MSA013",
-                      "cantidad":  15,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "17-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-17092026",
@@ -4136,7 +4186,7 @@
                   },
                   {
                       "codigo":  "4MSA015",
-                      "cantidad":  3,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "01-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-01092026",
@@ -4266,7 +4316,7 @@
                   },
                   {
                       "codigo":  "4MSA017",
-                      "cantidad":  33,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "08-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-08092026",
@@ -4515,16 +4565,6 @@
                       "fecha_vencimiento":  "06-04-2027"
                   },
                   {
-                      "codigo":  "4MSU014",
-                      "cantidad":  15,
-                      "fecha_fabricacion":  "06-10-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0427-061026",
-                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "06-04-2027"
-                  },
-                  {
                       "codigo":  "4MSU015",
                       "cantidad":  82,
                       "fecha_fabricacion":  "12-11-2026",
@@ -4556,6 +4596,16 @@
                   },
                   {
                       "codigo":  "4MSU015",
+                      "cantidad":  30,
+                      "fecha_fabricacion":  "12-11-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1127-121126",
+                      "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "12-11-2027"
+                  },
+                  {
+                      "codigo":  "4MSU015",
                       "cantidad":  290,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "CAGUA",
@@ -4566,7 +4616,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  48,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1127-121126",
@@ -5178,7 +5228,7 @@
                       "codigo":  "4MTO015",
                       "cantidad":  1,
                       "fecha_fabricacion":  "23-09-2026",
-                      "ubicacion":  "CAGUA",
+                      "ubicacion":  "BOLIVAR",
                       "lote":  "0928-230926",
                       "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
                       "um":  "CJ",
@@ -6006,6 +6056,16 @@
                   },
                   {
                       "codigo":  "4MVI002",
+                      "cantidad":  40,
+                      "fecha_fabricacion":  "25-09-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "0928-250926",
+                      "descripcion":  "VINAGRE 12 X 1000ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "25-09-2028"
+                  },
+                  {
+                      "codigo":  "4MVI002",
                       "cantidad":  1,
                       "fecha_fabricacion":  "22-09-2026",
                       "ubicacion":  "CAGUA",
@@ -6016,7 +6076,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  243,
+                      "cantidad":  203,
                       "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-250926",
@@ -6136,7 +6196,17 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  266,
+                      "cantidad":  40,
+                      "fecha_fabricacion":  "08-10-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "1028-081026",
+                      "descripcion":  "VINAGRE 24 X 500ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "08-10-2028"
+                  },
+                  {
+                      "codigo":  "4MVI004",
+                      "cantidad":  226,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-081026",
@@ -6246,7 +6316,7 @@
                   },
                   {
                       "codigo":  "4MVI006",
-                      "cantidad":  4,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-17112026",
@@ -6265,5 +6335,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  61288
+    "total_general_cajas":  61562
 };
