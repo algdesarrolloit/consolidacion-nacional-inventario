@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  69082.4,
-                          "cajas":  42602
+                          "cajas":  44256
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2993
+                          "cajas":  2391
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -145,7 +145,7 @@
                           "zulia":  35,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  84,
+                          "andes":  83,
                           "margarita":  33,
                           "capital":  44,
                           "barcelona":  47,
@@ -171,7 +171,7 @@
                           "zulia":  32,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
-                          "andes":  128,
+                          "andes":  123,
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  12,
@@ -184,7 +184,7 @@
                           "zulia":  37,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
-                          "andes":  56,
+                          "andes":  55,
                           "margarita":  1,
                           "capital":  31,
                           "barcelona":  23,
@@ -249,7 +249,7 @@
                           "zulia":  54,
                           "codigo":  "4MES002",
                           "um":  "CJ",
-                          "andes":  58,
+                          "andes":  45,
                           "margarita":  22,
                           "capital":  53,
                           "barcelona":  21,
@@ -262,7 +262,7 @@
                           "zulia":  39,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  55,
+                          "andes":  10,
                           "margarita":  7,
                           "capital":  10,
                           "barcelona":  5,
@@ -275,7 +275,7 @@
                           "zulia":  10,
                           "codigo":  "4MKE003",
                           "um":  "CJ",
-                          "andes":  119,
+                          "andes":  82,
                           "margarita":  27,
                           "capital":  33,
                           "barcelona":  95,
@@ -288,7 +288,7 @@
                           "zulia":  91,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  123,
+                          "andes":  51,
                           "margarita":  74,
                           "capital":  7,
                           "barcelona":  0,
@@ -340,7 +340,7 @@
                           "zulia":  215,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  123,
+                          "andes":  23,
                           "margarita":  42,
                           "capital":  131,
                           "barcelona":  289,
@@ -366,7 +366,7 @@
                           "zulia":  75,
                           "codigo":  "4MNA008",
                           "um":  "CJ",
-                          "andes":  116,
+                          "andes":  115,
                           "margarita":  24,
                           "capital":  113,
                           "barcelona":  90,
@@ -392,7 +392,7 @@
                           "zulia":  50,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
-                          "andes":  62,
+                          "andes":  17,
                           "margarita":  45,
                           "capital":  0,
                           "barcelona":  85,
@@ -405,11 +405,11 @@
                           "zulia":  28,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  18,
+                          "andes":  25,
                           "margarita":  9,
                           "capital":  53,
                           "barcelona":  0,
-                          "cagua":  1611,
+                          "cagua":  1494,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  0
@@ -418,7 +418,7 @@
                           "zulia":  15,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
-                          "andes":  52,
+                          "andes":  27,
                           "margarita":  13,
                           "capital":  41,
                           "barcelona":  131,
@@ -431,7 +431,7 @@
                           "zulia":  28,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
-                          "andes":  34,
+                          "andes":  9,
                           "margarita":  16,
                           "capital":  17,
                           "barcelona":  20,
@@ -444,11 +444,11 @@
                           "zulia":  96,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  71,
+                          "andes":  26,
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1238,
+                          "cagua":  2218,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  71,
                           "bolivar":  0
@@ -457,7 +457,7 @@
                           "zulia":  43,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
-                          "andes":  41,
+                          "andes":  0,
                           "margarita":  13,
                           "capital":  78,
                           "barcelona":  0,
@@ -470,7 +470,7 @@
                           "zulia":  55,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
-                          "andes":  31,
+                          "andes":  7,
                           "margarita":  0,
                           "capital":  16,
                           "barcelona":  0,
@@ -483,7 +483,7 @@
                           "zulia":  91,
                           "codigo":  "4MSA006",
                           "um":  "CJ",
-                          "andes":  60,
+                          "andes":  25,
                           "margarita":  12,
                           "capital":  19,
                           "barcelona":  8,
@@ -496,7 +496,7 @@
                           "zulia":  16,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
-                          "andes":  94,
+                          "andes":  69,
                           "margarita":  15,
                           "capital":  10,
                           "barcelona":  12,
@@ -509,7 +509,7 @@
                           "zulia":  25,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
-                          "andes":  131,
+                          "andes":  130,
                           "margarita":  8,
                           "capital":  0,
                           "barcelona":  15,
@@ -522,7 +522,7 @@
                           "zulia":  0,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
-                          "andes":  14,
+                          "andes":  11,
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
@@ -574,7 +574,7 @@
                           "zulia":  74,
                           "codigo":  "4MSU002",
                           "um":  "CJ",
-                          "andes":  87,
+                          "andes":  76,
                           "margarita":  0,
                           "capital":  15,
                           "barcelona":  0,
@@ -587,7 +587,7 @@
                           "zulia":  24,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
-                          "andes":  24,
+                          "andes":  11,
                           "margarita":  10,
                           "capital":  0,
                           "barcelona":  0,
@@ -600,11 +600,11 @@
                           "zulia":  60,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
-                          "andes":  83,
+                          "andes":  82,
                           "margarita":  4,
                           "capital":  0,
                           "barcelona":  4,
-                          "cagua":  347,
+                          "cagua":  1138,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  53,
                           "bolivar":  0
@@ -730,7 +730,7 @@
                           "zulia":  40,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
-                          "andes":  56,
+                          "andes":  55,
                           "margarita":  20,
                           "capital":  109,
                           "barcelona":  29,
@@ -821,7 +821,7 @@
                           "zulia":  92,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
-                          "andes":  16,
+                          "andes":  3,
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  0,
@@ -834,7 +834,7 @@
                           "zulia":  68,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
-                          "andes":  36,
+                          "andes":  11,
                           "margarita":  20,
                           "capital":  46,
                           "barcelona":  51,
@@ -847,7 +847,7 @@
                           "zulia":  10,
                           "codigo":  "4MVI006",
                           "um":  "CJ",
-                          "andes":  18,
+                          "andes":  17,
                           "margarita":  0,
                           "capital":  4,
                           "barcelona":  0,
@@ -883,7 +883,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 13:20:47",
+    "ultima_actualizacion":  "30/11/2026 13:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -957,7 +957,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  84,
+                      "cantidad":  83,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-230526",
@@ -1127,7 +1127,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  128,
+                      "cantidad":  123,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-200526",
@@ -1247,7 +1247,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  56,
+                      "cantidad":  55,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1567,7 +1567,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  58,
+                      "cantidad":  45,
                       "fecha_fabricacion":  "16-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-160926",
@@ -1697,6 +1697,16 @@
                   },
                   {
                       "codigo":  "4MES003",
+                      "cantidad":  30,
+                      "fecha_fabricacion":  "01-12-2025",
+                      "ubicacion":  "ANDES",
+                      "lote":  "1227-011225",
+                      "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-12-2027"
+                  },
+                  {
+                      "codigo":  "4MES003",
                       "cantidad":  5,
                       "fecha_fabricacion":  "01-12-2025",
                       "ubicacion":  "BARCELONA",
@@ -1737,7 +1747,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  46,
+                      "cantidad":  16,
                       "fecha_fabricacion":  "01-12-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "1227-011225",
@@ -1777,7 +1787,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  119,
+                      "cantidad":  82,
                       "fecha_fabricacion":  "30-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-300926",
@@ -1877,7 +1887,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  123,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "29-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-291026",
@@ -2357,13 +2367,23 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  123,
+                      "cantidad":  83,
                       "fecha_fabricacion":  "28-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0427-28102026",
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "28-04-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  240,
+                      "fecha_fabricacion":  "20-11-2026",
+                      "ubicacion":  "ANDES",
+                      "lote":  "0527-20112026NV",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-05-2027"
                   },
                   {
                       "codigo":  "4MMA006",
@@ -2407,7 +2427,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  1685,
+                      "cantidad":  1445,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-20112026NV",
@@ -2607,7 +2627,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  11,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "15-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-151026",
@@ -2827,13 +2847,13 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  62,
-                      "fecha_fabricacion":  "17-11-2026",
+                      "cantidad":  17,
+                      "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
-                      "lote":  "1128-171126",
+                      "lote":  "1128-20112026",
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "17-11-2028"
+                      "fecha_vencimiento":  "20-11-2028"
                   },
                   {
                       "codigo":  "4MNA010",
@@ -2877,7 +2897,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  1746,
+                      "cantidad":  1686,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-20112026",
@@ -2927,13 +2947,13 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  18,
-                      "fecha_fabricacion":  "13-11-2026",
+                      "cantidad":  25,
+                      "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
-                      "lote":  "1128-131126",
+                      "lote":  "1128-28112026NV",
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
+                      "fecha_vencimiento":  "28-11-2028"
                   },
                   {
                       "codigo":  "4MNA011",
@@ -2957,17 +2977,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  76,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-131126",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  1535,
+                      "cantidad":  1494,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-28112026NV",
@@ -3007,7 +3017,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  32,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0628-180626",
@@ -3187,17 +3197,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  14,
-                      "fecha_fabricacion":  "30-10-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "E- 1028-30102026",
-                      "descripcion":  "ENCURTIDOS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "30-10-2028"
-                  },
-                  {
-                      "codigo":  "4MNA015",
-                      "cantidad":  20,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "E-1128-03112026",
@@ -3287,13 +3287,13 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  71,
-                      "fecha_fabricacion":  "25-11-2026",
+                      "cantidad":  26,
+                      "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ANDES",
-                      "lote":  "1128-251126",
+                      "lote":  "1128-26112026 NV",
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "25-11-2028"
+                      "fecha_vencimiento":  "26-11-2028"
                   },
                   {
                       "codigo":  "4MNA025",
@@ -3307,13 +3307,23 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  1308,
+                      "cantidad":  1238,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-26112026 NV",
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "26-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  980,
+                      "fecha_fabricacion":  "27-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-27112026",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "27-11-2028"
                   },
                   {
                       "codigo":  "4MNA025",
@@ -3337,16 +3347,6 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  41,
-                      "fecha_fabricacion":  "24-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1128-24112026",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "24-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
                       "cantidad":  82,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -3357,7 +3357,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  489,
+                      "cantidad":  429,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3397,7 +3397,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  31,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "19-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-19102026",
@@ -3517,7 +3517,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  60,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-22102026",
@@ -3667,7 +3667,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  94,
+                      "cantidad":  69,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -3817,7 +3817,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  24,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "04-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-041126",
@@ -3897,7 +3897,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  14,
+                      "cantidad":  11,
                       "fecha_fabricacion":  "16-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-16102026",
@@ -4387,7 +4387,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  47,
+                      "cantidad":  36,
                       "fecha_fabricacion":  "28-07-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0728-280726",
@@ -4487,7 +4487,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  24,
+                      "cantidad":  11,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-18092026",
@@ -4567,7 +4567,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  83,
+                      "cantidad":  82,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-121126",
@@ -4624,6 +4624,16 @@
                       "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                       "um":  "CJ",
                       "fecha_vencimiento":  "12-11-2027"
+                  },
+                  {
+                      "codigo":  "4MSU015",
+                      "cantidad":  791,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1127-28112026 NV",
+                      "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2027"
                   },
                   {
                       "codigo":  "4MSU015",
@@ -5527,7 +5537,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  56,
+                      "cantidad":  55,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-18092026",
@@ -5997,23 +6007,13 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  14,
-                      "fecha_fabricacion":  "18-06-2026",
+                      "cantidad":  3,
+                      "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "ANDES",
-                      "lote":  "0628-180626",
+                      "lote":  "0928-250926",
                       "descripcion":  "VINAGRE 12 X 1000ML",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "18-06-2028"
-                  },
-                  {
-                      "codigo":  "4MVI002",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "22-09-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0928-220926",
-                      "descripcion":  "VINAGRE 12 X 1000ML",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "22-09-2028"
+                      "fecha_vencimiento":  "25-09-2028"
                   },
                   {
                       "codigo":  "4MVI002",
@@ -6037,7 +6037,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  323,
+                      "cantidad":  283,
                       "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-250926",
@@ -6117,13 +6117,13 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  36,
-                      "fecha_fabricacion":  "06-10-2026",
+                      "cantidad":  11,
+                      "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "ANDES",
-                      "lote":  "1028-061026",
+                      "lote":  "1028-081026",
                       "descripcion":  "VINAGRE 24 X 500ML",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "06-10-2028"
+                      "fecha_vencimiento":  "08-10-2028"
                   },
                   {
                       "codigo":  "4MVI004",
@@ -6147,7 +6147,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  286,
+                      "cantidad":  266,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-081026",
@@ -6217,7 +6217,7 @@
                   },
                   {
                       "codigo":  "4MVI006",
-                      "cantidad":  18,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-181126",
@@ -6296,5 +6296,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54669
+    "total_general_cajas":  55721
 };
