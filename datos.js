@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  69082.4,
-                          "cajas":  41587
+                          "cajas":  41067
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -266,7 +266,7 @@
                           "margarita":  7,
                           "capital":  10,
                           "barcelona":  5,
-                          "cagua":  626,
+                          "cagua":  596,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  6,
                           "bolivar":  10
@@ -344,7 +344,7 @@
                           "margarita":  42,
                           "capital":  131,
                           "barcelona":  289,
-                          "cagua":  5742,
+                          "cagua":  5502,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  0,
                           "bolivar":  191
@@ -396,7 +396,7 @@
                           "margarita":  45,
                           "capital":  0,
                           "barcelona":  85,
-                          "cagua":  2887,
+                          "cagua":  2827,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  138,
                           "bolivar":  2
@@ -448,7 +448,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1308,
+                          "cagua":  1238,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  71,
                           "bolivar":  0
@@ -461,7 +461,7 @@
                           "margarita":  13,
                           "capital":  78,
                           "barcelona":  0,
-                          "cagua":  489,
+                          "cagua":  429,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
                           "bolivar":  0
@@ -825,7 +825,7 @@
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1441,
+                          "cagua":  1401,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  15,
                           "bolivar":  0
@@ -838,7 +838,7 @@
                           "margarita":  20,
                           "capital":  46,
                           "barcelona":  51,
-                          "cagua":  971,
+                          "cagua":  951,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  30,
                           "bolivar":  0
@@ -883,7 +883,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 11:50:46",
+    "ultima_actualizacion":  "30/11/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6286,5 +6286,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53690
+    "total_general_cajas":  53170
 };
