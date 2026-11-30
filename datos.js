@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  69082.4,
-                          "cajas":  44256
+                          "cajas":  48656
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2391
+                          "cajas":  2371
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -444,7 +444,7 @@
                           "zulia":  96,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  26,
+                          "andes":  6,
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
@@ -526,7 +526,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  0,
+                          "cagua":  1800,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  51,
                           "bolivar":  0
@@ -595,6 +595,19 @@
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                           "barquisimeto":  35,
                           "bolivar":  14
+                      },
+                      {
+                          "zulia":  0,
+                          "codigo":  "4MSU014",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  2600,
+                          "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
+                          "barquisimeto":  0,
+                          "bolivar":  0
                       },
                       {
                           "zulia":  60,
@@ -883,7 +896,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 13:50:47",
+    "ultima_actualizacion":  "30/11/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1677,27 +1690,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  50,
-                      "fecha_fabricacion":  "14-03-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0328-140326",
-                      "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-03-2028"
-                  },
-                  {
-                      "codigo":  "4MES003",
-                      "cantidad":  5,
-                      "fecha_fabricacion":  "25-11-2025",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1127-251125",
-                      "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "25-11-2027"
-                  },
-                  {
-                      "codigo":  "4MES003",
-                      "cantidad":  30,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "01-12-2025",
                       "ubicacion":  "ANDES",
                       "lote":  "1227-011225",
@@ -2367,17 +2360,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  83,
-                      "fecha_fabricacion":  "28-10-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0427-28102026",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "28-04-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
-                      "cantidad":  240,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-20112026NV",
@@ -3287,7 +3270,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  26,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-26112026 NV",
@@ -3914,6 +3897,16 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "16-10-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
+                      "cantidad":  1800,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-24112026",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MSA009",
@@ -4564,6 +4557,16 @@
                       "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-09-2028"
+                  },
+                  {
+                      "codigo":  "4MSU014",
+                      "cantidad":  2600,
+                      "fecha_fabricacion":  "06-10-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0427-061026",
+                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "06-04-2027"
                   },
                   {
                       "codigo":  "4MSU015",
@@ -6296,5 +6299,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55721
+    "total_general_cajas":  60101
 };
