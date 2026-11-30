@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1424
+                          "cajas":  1423
                       },
                       {
                           "almacen":  "ANDES",
@@ -136,7 +136,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1222
+                          "cajas":  1188
                       }
                   ],
     "total_general_kg":  69082.4,
@@ -147,7 +147,7 @@
                           "um":  "CJ",
                           "andes":  84,
                           "margarita":  33,
-                          "capital":  45,
+                          "capital":  44,
                           "barcelona":  47,
                           "cagua":  175,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
@@ -191,7 +191,7 @@
                           "cagua":  437,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  58,
-                          "bolivar":  1
+                          "bolivar":  0
                       },
                       {
                           "zulia":  6,
@@ -295,7 +295,7 @@
                           "cagua":  4357,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  0,
-                          "bolivar":  136
+                          "bolivar":  135
                       },
                       {
                           "zulia":  23,
@@ -347,7 +347,7 @@
                           "cagua":  5502,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  0,
-                          "bolivar":  191
+                          "bolivar":  190
                       },
                       {
                           "zulia":  22,
@@ -373,7 +373,7 @@
                           "cagua":  1442,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  189,
-                          "bolivar":  22
+                          "bolivar":  21
                       },
                       {
                           "zulia":  48,
@@ -386,7 +386,7 @@
                           "cagua":  626,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  66,
-                          "bolivar":  50
+                          "bolivar":  20
                       },
                       {
                           "zulia":  50,
@@ -883,7 +883,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 12:50:46",
+    "ultima_actualizacion":  "30/11/2026 13:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1007,7 +1007,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  45,
+                      "cantidad":  44,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -6296,5 +6296,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54704
+    "total_general_cajas":  54669
 };
