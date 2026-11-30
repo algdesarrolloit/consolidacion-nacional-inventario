@@ -94,14 +94,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  69082.4,
-                          "cajas":  41067
+                          "cajas":  42602
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1425
+                          "cajas":  1424
                       },
                       {
                           "almacen":  "ANDES",
@@ -199,7 +199,7 @@
                           "um":  "CJ",
                           "andes":  5,
                           "margarita":  0,
-                          "capital":  7,
+                          "capital":  6,
                           "barcelona":  2,
                           "cagua":  0,
                           "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
@@ -409,7 +409,7 @@
                           "margarita":  9,
                           "capital":  53,
                           "barcelona":  0,
-                          "cagua":  76,
+                          "cagua":  1611,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  0
@@ -883,7 +883,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "30/11/2026 12:20:46",
+    "ultima_actualizacion":  "30/11/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1347,7 +1347,7 @@
                   },
                   {
                       "codigo":  "4CNA021",
-                      "cantidad":  7,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "07-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-070626",
@@ -2964,6 +2964,16 @@
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "13-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  1535,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-28112026NV",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2028"
                   },
                   {
                       "codigo":  "4MNA011",
@@ -6286,5 +6296,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53170
+    "total_general_cajas":  54704
 };
