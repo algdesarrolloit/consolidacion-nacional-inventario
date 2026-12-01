@@ -67,8 +67,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  30580,
-                                                              "bidones":  556
+                                                              "kg":  60280,
+                                                              "bidones":  1096
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -93,7 +93,7 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  68797.4,
+                          "kg":  98497.4,
                           "cajas":  44787
                       },
                       {
@@ -139,7 +139,7 @@
                           "cajas":  1289
                       }
                   ],
-    "total_general_kg":  68797.4,
+    "total_general_kg":  98497.4,
     "productos":  [
                       {
                           "zulia":  35,
@@ -916,13 +916,13 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  30580,
+                          "cagua":  60280,
                           "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                           "barquisimeto":  0,
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 11:20:46",
+    "ultima_actualizacion":  "01/12/2026 11:51:04",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -983,6 +983,16 @@
                       "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-09-2028"
+                  },
+                  {
+                      "codigo":  "1VEG002",
+                      "cantidad":  29700,
+                      "fecha_fabricacion":  "01-09-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "MP 0928-271126-305",
+                      "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "30-09-2028"
                   },
                   {
                       "codigo":  "4BOL001",
