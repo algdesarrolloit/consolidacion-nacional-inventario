@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  68797.4,
-                          "cajas":  44800
+                          "cajas":  44790
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -539,7 +539,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1011,
+                          "cagua":  1001,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  51,
                           "bolivar":  13
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 07:50:46",
+    "ultima_actualizacion":  "01/12/2026 08:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1916,16 +1916,6 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  93,
-                      "fecha_fabricacion":  "11-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "1128-111126",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "10-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
                       "cantidad":  15,
                       "fecha_fabricacion":  "22-09-2026",
                       "ubicacion":  "BOLIVAR",
@@ -2386,16 +2376,6 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  6,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "0527-20112026NV",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
                       "cantidad":  85,
                       "fecha_fabricacion":  "02-10-2026",
                       "ubicacion":  "BOLIVAR",
@@ -2619,16 +2599,6 @@
                       "cantidad":  2,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "BARCELONA",
-                      "lote":  "0327-301126",
-                      "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "30-03-2027"
-                  },
-                  {
-                      "codigo":  "4MMA014",
-                      "cantidad":  32,
-                      "fecha_fabricacion":  "30-11-2026",
-                      "ubicacion":  "BARQUISIMETO",
                       "lote":  "0327-301126",
                       "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                       "um":  "CJ",
@@ -4986,16 +4956,6 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  14,
-                      "fecha_fabricacion":  "14-10-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "1028-14102026",
-                      "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-10-2028"
-                  },
-                  {
-                      "codigo":  "4MTO013",
                       "cantidad":  16,
                       "fecha_fabricacion":  "17-09-2026",
                       "ubicacion":  "BOLIVAR",
@@ -6305,5 +6265,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56504
+    "total_general_cajas":  56494
 };
