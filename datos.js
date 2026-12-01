@@ -922,11 +922,11 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 08:20:46",
+    "ultima_actualizacion":  "01/12/2026 08:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
-                      "cantidad":  6817.4,
+                      "cantidad":  6237.4,
                       "fecha_fabricacion":  "11-11-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0927-111125-396",
@@ -986,7 +986,7 @@
                   },
                   {
                       "codigo":  "4BOL001",
-                      "cantidad":  24000,
+                      "cantidad":  10100,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 271126-002",
@@ -3856,7 +3856,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  1011,
+                      "cantidad":  1001,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
