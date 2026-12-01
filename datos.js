@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  68797.4,
-                          "cajas":  44790
+                          "cajas":  44787
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -799,7 +799,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  257,
+                          "cagua":  256,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  17,
                           "bolivar":  0
@@ -825,7 +825,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  337,
+                          "cagua":  336,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
                           "barquisimeto":  5,
                           "bolivar":  1
@@ -851,7 +851,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  336,
+                          "cagua":  335,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                           "barquisimeto":  4,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 08:50:46",
+    "ultima_actualizacion":  "01/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -5656,7 +5656,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  14,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-301126",
@@ -5666,7 +5666,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  257,
+                      "cantidad":  256,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -5796,7 +5796,7 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  337,
+                      "cantidad":  336,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -5916,7 +5916,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  336,
+                      "cantidad":  335,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6265,5 +6265,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56494
+    "total_general_cajas":  56491
 };
