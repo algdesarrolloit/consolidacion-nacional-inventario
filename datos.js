@@ -129,7 +129,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  1627
+                          "cajas":  1584
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -577,7 +577,7 @@
                           "andes":  43,
                           "margarita":  2,
                           "capital":  54,
-                          "barcelona":  34,
+                          "barcelona":  4,
                           "cagua":  35,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
                           "barquisimeto":  11,
@@ -889,7 +889,7 @@
                           "andes":  17,
                           "margarita":  0,
                           "capital":  1,
-                          "barcelona":  13,
+                          "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "VINAGRE 4 X 3.785 L",
                           "barquisimeto":  12,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 07:20:46",
+    "ultima_actualizacion":  "01/12/2026 07:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -4226,7 +4226,7 @@
                   },
                   {
                       "codigo":  "4MSA017",
-                      "cantidad":  34,
+                      "cantidad":  4,
                       "fecha_fabricacion":  "05-10-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1027-051026",
@@ -6266,16 +6266,6 @@
                   },
                   {
                       "codigo":  "4MVI006",
-                      "cantidad":  13,
-                      "fecha_fabricacion":  "26-11-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "1128-261126",
-                      "descripcion":  "VINAGRE 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-11-2028"
-                  },
-                  {
-                      "codigo":  "4MVI006",
                       "cantidad":  12,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -6315,5 +6305,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56547
+    "total_general_cajas":  56504
 };
