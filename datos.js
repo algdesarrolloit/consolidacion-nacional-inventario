@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "01/12/2026 09:50:46",
+    "ultima_actualizacion":  "01/12/2026 10:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1326,7 +1326,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  10,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0527-31052026",
@@ -1916,7 +1916,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "22-09-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0928-22092026",
@@ -2376,7 +2376,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  86,
+                      "cantidad":  85,
                       "fecha_fabricacion":  "02-10-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0427-021026",
@@ -2656,7 +2656,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  22,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "16-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-16112026NV",
@@ -2776,17 +2776,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  5,
-                      "fecha_fabricacion":  "10-11-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "1128-101126",
-                      "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "09-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA009",
-                      "cantidad":  45,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-111126",
@@ -3276,7 +3266,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  19,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-26112026 NV",
