@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  44787
+                          "cajas":  44790
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -552,7 +552,7 @@
                           "margarita":  7,
                           "capital":  7,
                           "barcelona":  4,
-                          "cagua":  300,
+                          "cagua":  303,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  32,
                           "bolivar":  15
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "02/12/2026 07:20:46",
+    "ultima_actualizacion":  "02/12/2026 07:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3956,6 +3956,26 @@
                   },
                   {
                       "codigo":  "4MSA013",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-07-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0127-01072026",
+                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-07-2027"
+                  },
+                  {
+                      "codigo":  "4MSA013",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "21-07-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0727-210726",
+                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-07-2027"
+                  },
+                  {
+                      "codigo":  "4MSA013",
                       "cantidad":  112,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
@@ -6245,5 +6265,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56491
+    "total_general_cajas":  56494
 };
