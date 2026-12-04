@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  42672
+                          "cajas":  42861
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -149,7 +149,7 @@
                           "margarita":  33,
                           "capital":  41,
                           "barcelona":  47,
-                          "cagua":  171,
+                          "cagua":  214,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  49,
                           "bolivar":  82
@@ -162,7 +162,7 @@
                           "margarita":  8,
                           "capital":  49,
                           "barcelona":  38,
-                          "cagua":  115,
+                          "cagua":  138,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  93,
                           "bolivar":  47
@@ -175,7 +175,7 @@
                           "margarita":  35,
                           "capital":  48,
                           "barcelona":  12,
-                          "cagua":  908,
+                          "cagua":  979,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  47,
                           "bolivar":  48
@@ -188,7 +188,7 @@
                           "margarita":  1,
                           "capital":  59,
                           "barcelona":  23,
-                          "cagua":  378,
+                          "cagua":  401,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  58,
                           "bolivar":  9
@@ -201,7 +201,7 @@
                           "margarita":  0,
                           "capital":  6,
                           "barcelona":  2,
-                          "cagua":  0,
+                          "cagua":  5,
                           "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -214,7 +214,7 @@
                           "margarita":  0,
                           "capital":  5,
                           "barcelona":  1,
-                          "cagua":  19,
+                          "cagua":  21,
                           "descripcion":  "GALLETAS WAFER RELLENA  FRESA BAUDUCCO 12X14X30GR",
                           "barquisimeto":  4,
                           "bolivar":  0
@@ -227,7 +227,7 @@
                           "margarita":  0,
                           "capital":  5,
                           "barcelona":  1,
-                          "cagua":  7,
+                          "cagua":  9,
                           "descripcion":  "GALLETA WAFER CHOCOLATE 12x14x30G",
                           "barquisimeto":  3,
                           "bolivar":  0
@@ -240,7 +240,7 @@
                           "margarita":  0,
                           "capital":  8,
                           "barcelona":  10,
-                          "cagua":  93,
+                          "cagua":  113,
                           "descripcion":  "GALLETAS WAFER RELLENA VAINILLA BAUDUCCO 12X14x30 GR",
                           "barquisimeto":  11,
                           "bolivar":  10
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 09:20:46",
+    "ultima_actualizacion":  "04/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1006,7 +1006,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  83,
+                      "cantidad":  40,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-230526",
@@ -1043,6 +1043,16 @@
                       "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "15-06-2027"
+                  },
+                  {
+                      "codigo":  "4CNA016",
+                      "cantidad":  43,
+                      "fecha_fabricacion":  "23-05-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0527-230526",
+                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "23-05-2027"
                   },
                   {
                       "codigo":  "4CNA016",
@@ -1096,7 +1106,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  40,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1136,7 +1146,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  115,
+                      "cantidad":  138,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1176,7 +1186,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  123,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-200526",
@@ -1223,6 +1233,16 @@
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "12-06-2027"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  71,
+                      "fecha_fabricacion":  "20-05-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0527-200526",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-05-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -1306,7 +1326,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  54,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1346,7 +1366,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  378,
+                      "cantidad":  401,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1386,9 +1406,9 @@
                   },
                   {
                       "codigo":  "4CNA021",
-                      "cantidad":  5,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "07-06-2026",
-                      "ubicacion":  "ANDES",
+                      "ubicacion":  "BARCELONA",
                       "lote":  "0627-070626",
                       "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
                       "um":  "CJ",
@@ -1396,9 +1416,9 @@
                   },
                   {
                       "codigo":  "4CNA021",
-                      "cantidad":  2,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "07-06-2026",
-                      "ubicacion":  "BARCELONA",
+                      "ubicacion":  "CAGUA",
                       "lote":  "0627-070626",
                       "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
                       "um":  "CJ",
@@ -1426,16 +1446,6 @@
                   },
                   {
                       "codigo":  "4CNA026",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "09-06-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0627-090626",
-                      "descripcion":  "GALLETAS WAFER RELLENA  FRESA BAUDUCCO 12X14X30GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "09-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA026",
                       "cantidad":  1,
                       "fecha_fabricacion":  "09-06-2026",
                       "ubicacion":  "BARCELONA",
@@ -1456,7 +1466,7 @@
                   },
                   {
                       "codigo":  "4CNA026",
-                      "cantidad":  19,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "09-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-090626",
@@ -1486,16 +1496,6 @@
                   },
                   {
                       "codigo":  "4CNA057",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "05-06-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0627-050627",
-                      "descripcion":  "GALLETA WAFER CHOCOLATE 12x14x30G",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "05-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA057",
                       "cantidad":  1,
                       "fecha_fabricacion":  "05-06-2026",
                       "ubicacion":  "BARCELONA",
@@ -1516,7 +1516,7 @@
                   },
                   {
                       "codigo":  "4CNA057",
-                      "cantidad":  7,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "05-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-050627",
@@ -1543,16 +1543,6 @@
                       "descripcion":  "GALLETA WAFER CHOCOLATE 12x14x30G",
                       "um":  "CJ",
                       "fecha_vencimiento":  "05-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA074",
-                      "cantidad":  20,
-                      "fecha_fabricacion":  "08-06-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0627-080627",
-                      "descripcion":  "GALLETAS WAFER RELLENA VAINILLA BAUDUCCO 12X14x30 GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "08-06-2027"
                   },
                   {
                       "codigo":  "4CNA074",
@@ -1586,7 +1576,7 @@
                   },
                   {
                       "codigo":  "4CNA074",
-                      "cantidad":  93,
+                      "cantidad":  113,
                       "fecha_fabricacion":  "08-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-080627",
@@ -6435,5 +6425,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56299
+    "total_general_cajas":  56488
 };
