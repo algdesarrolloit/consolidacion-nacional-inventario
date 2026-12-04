@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1583
+                          "cajas":  1568
                       },
                       {
                           "almacen":  "ANDES",
@@ -147,7 +147,7 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  33,
-                          "capital":  25,
+                          "capital":  14,
                           "barcelona":  47,
                           "cagua":  182,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
@@ -264,7 +264,7 @@
                           "um":  "CJ",
                           "andes":  20,
                           "margarita":  7,
-                          "capital":  8,
+                          "capital":  7,
                           "barcelona":  5,
                           "cagua":  549,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
@@ -420,7 +420,7 @@
                           "um":  "CJ",
                           "andes":  85,
                           "margarita":  9,
-                          "capital":  70,
+                          "capital":  68,
                           "barcelona":  16,
                           "cagua":  1115,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
@@ -641,7 +641,7 @@
                           "um":  "CJ",
                           "andes":  8,
                           "margarita":  3,
-                          "capital":  6,
+                          "capital":  5,
                           "barcelona":  27,
                           "cagua":  102,
                           "descripcion":  "MOSTAZA PREMIUM 4 X 3.79 KG",
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 12:50:46",
+    "ultima_actualizacion":  "04/12/2026 13:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1036,7 +1036,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  82,
+                      "cantidad":  35,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0627-150626",
@@ -1136,7 +1136,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  47,
+                      "cantidad":  45,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0527-31052026",
@@ -1219,16 +1219,6 @@
                       "cantidad":  20,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "BARQUISIMETO",
-                      "lote":  "0627-120626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  48,
-                      "fecha_fabricacion":  "12-06-2026",
-                      "ubicacion":  "BOLIVAR",
                       "lote":  "0627-120626",
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
@@ -1346,7 +1336,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  9,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0527-31052026",
@@ -1366,7 +1356,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  38,
+                      "cantidad":  27,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1756,23 +1746,13 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  10,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0328-140326",
                       "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-03-2028"
-                  },
-                  {
-                      "codigo":  "4MES003",
-                      "cantidad":  8,
-                      "fecha_fabricacion":  "01-12-2025",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1227-011225",
-                      "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-12-2027"
                   },
                   {
                       "codigo":  "4MES003",
@@ -2676,7 +2656,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  21,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "16-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-16112026NV",
@@ -2816,7 +2796,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  80,
+                      "cantidad":  60,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -2876,16 +2856,6 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "17-11-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "1128-171126",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "17-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA010",
                       "cantidad":  1306,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
@@ -2916,7 +2886,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  77,
+                      "cantidad":  47,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -2976,7 +2946,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  15,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-28112026NV",
@@ -3336,16 +3306,6 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  29,
-                      "fecha_fabricacion":  "26-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-26112026 NV",
-                      "descripcion":  "ALCAPARRAS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA025",
                       "cantidad":  91,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "ZULIA",
@@ -3376,16 +3336,6 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  7,
-                      "fecha_fabricacion":  "24-11-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "1128-24112026",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "24-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
                       "cantidad":  179,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
@@ -3396,7 +3346,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  50,
+                      "cantidad":  40,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -6365,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55074
+    "total_general_cajas":  55059
 };
