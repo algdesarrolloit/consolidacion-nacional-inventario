@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1568
+                          "cajas":  1567
                       },
                       {
                           "almacen":  "ANDES",
@@ -251,7 +251,7 @@
                           "um":  "CJ",
                           "andes":  45,
                           "margarita":  22,
-                          "capital":  47,
+                          "capital":  46,
                           "barcelona":  21,
                           "cagua":  413,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 13:20:46",
+    "ultima_actualizacion":  "04/12/2026 13:50:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1066,7 +1066,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  25,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1646,7 +1646,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  47,
+                      "cantidad":  46,
                       "fecha_fabricacion":  "19-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0928-190926",
@@ -1746,7 +1746,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  8,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0328-140326",
@@ -2966,7 +2966,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  70,
+                      "cantidad":  68,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-28112026NV",
@@ -4706,7 +4706,7 @@
                   },
                   {
                       "codigo":  "4MSU017",
-                      "cantidad":  6,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "22-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-22092026",
@@ -6315,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55059
+    "total_general_cajas":  55058
 };
