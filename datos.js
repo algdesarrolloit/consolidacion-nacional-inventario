@@ -136,7 +136,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1289
+                          "cajas":  1174
                       }
                   ],
     "total_general_kg":  98497.4,
@@ -152,7 +152,7 @@
                           "cagua":  182,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  48,
-                          "bolivar":  82
+                          "bolivar":  35
                       },
                       {
                           "zulia":  44,
@@ -165,7 +165,7 @@
                           "cagua":  82,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  93,
-                          "bolivar":  47
+                          "bolivar":  45
                       },
                       {
                           "zulia":  32,
@@ -178,7 +178,7 @@
                           "cagua":  947,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  44,
-                          "bolivar":  48
+                          "bolivar":  0
                       },
                       {
                           "zulia":  37,
@@ -191,7 +191,7 @@
                           "cagua":  289,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  58,
-                          "bolivar":  9
+                          "bolivar":  8
                       },
                       {
                           "zulia":  6,
@@ -386,7 +386,7 @@
                           "cagua":  1427,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  189,
-                          "bolivar":  21
+                          "bolivar":  14
                       },
                       {
                           "zulia":  48,
@@ -412,7 +412,7 @@
                           "cagua":  2447,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  138,
-                          "bolivar":  2
+                          "bolivar":  0
                       },
                       {
                           "zulia":  28,
@@ -425,7 +425,7 @@
                           "cagua":  1115,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
-                          "bolivar":  15
+                          "bolivar":  14
                       },
                       {
                           "zulia":  15,
@@ -477,7 +477,7 @@
                           "cagua":  179,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
-                          "bolivar":  7
+                          "bolivar":  0
                       },
                       {
                           "zulia":  55,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 12:20:46",
+    "ultima_actualizacion":  "04/12/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1066,7 +1066,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  36,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1156,7 +1156,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  49,
+                      "cantidad":  44,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1266,16 +1266,6 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  42,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
                       "cantidad":  6,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "MARGARITA",
@@ -1376,7 +1366,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  59,
+                      "cantidad":  38,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1666,7 +1656,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  48,
+                      "cantidad":  47,
                       "fecha_fabricacion":  "19-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0928-190926",
@@ -2926,7 +2916,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  80,
+                      "cantidad":  77,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3006,17 +2996,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  21,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-131126",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  80,
+                      "cantidad":  70,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-28112026NV",
@@ -3176,7 +3156,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  20,
+                      "cantidad":  19,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0628-180626",
@@ -3356,7 +3336,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  80,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-26112026 NV",
@@ -3416,7 +3396,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  51,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -6385,5 +6365,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55189
+    "total_general_cajas":  55074
 };
