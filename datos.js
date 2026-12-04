@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3610
+                          "cajas":  3616
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -288,7 +288,7 @@
                           "zulia":  91,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  231,
+                          "andes":  232,
                           "margarita":  74,
                           "capital":  47,
                           "barcelona":  9,
@@ -418,7 +418,7 @@
                           "zulia":  28,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  85,
+                          "andes":  87,
                           "margarita":  9,
                           "capital":  68,
                           "barcelona":  16,
@@ -457,7 +457,7 @@
                           "zulia":  91,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  123,
+                          "andes":  125,
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  11,
@@ -509,7 +509,7 @@
                           "zulia":  16,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
-                          "andes":  129,
+                          "andes":  130,
                           "margarita":  15,
                           "capital":  20,
                           "barcelona":  12,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 16:20:46",
+    "ultima_actualizacion":  "04/12/2026 16:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1876,7 +1876,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  51,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "29-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-291026",
@@ -2916,7 +2916,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  85,
+                      "cantidad":  87,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-28112026NV",
@@ -3246,7 +3246,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  123,
+                      "cantidad":  125,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-26112026 NV",
@@ -3626,7 +3626,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  129,
+                      "cantidad":  130,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -6315,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55056
+    "total_general_cajas":  55062
 };
