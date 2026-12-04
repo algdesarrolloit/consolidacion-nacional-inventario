@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3612
+                          "cajas":  3609
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -145,7 +145,7 @@
                           "zulia":  35,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  27,
+                          "andes":  26,
                           "margarita":  33,
                           "capital":  14,
                           "barcelona":  47,
@@ -158,7 +158,7 @@
                           "zulia":  44,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
-                          "andes":  17,
+                          "andes":  16,
                           "margarita":  8,
                           "capital":  44,
                           "barcelona":  38,
@@ -171,7 +171,7 @@
                           "zulia":  32,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
-                          "andes":  39,
+                          "andes":  38,
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  12,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 14:50:46",
+    "ultima_actualizacion":  "04/12/2026 15:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1006,7 +1006,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  27,
+                      "cantidad":  26,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-230526",
@@ -1106,7 +1106,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  17,
+                      "cantidad":  16,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1186,7 +1186,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  39,
+                      "cantidad":  38,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-200526",
@@ -6315,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55058
+    "total_general_cajas":  55055
 };
