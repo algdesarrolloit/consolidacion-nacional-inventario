@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3609
+                          "cajas":  3610
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -392,7 +392,7 @@
                           "zulia":  48,
                           "codigo":  "4MNA009",
                           "um":  "CJ",
-                          "andes":  181,
+                          "andes":  182,
                           "margarita":  7,
                           "capital":  60,
                           "barcelona":  80,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 15:50:46",
+    "ultima_actualizacion":  "04/12/2026 16:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2736,7 +2736,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  61,
+                      "cantidad":  62,
                       "fecha_fabricacion":  "10-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-101126",
@@ -6315,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55055
+    "total_general_cajas":  55056
 };
