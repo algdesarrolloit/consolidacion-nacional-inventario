@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  42861
+                          "cajas":  42029
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3688
+                          "cajas":  3622
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -145,11 +145,11 @@
                           "zulia":  35,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  40,
+                          "andes":  32,
                           "margarita":  33,
                           "capital":  41,
                           "barcelona":  47,
-                          "cagua":  214,
+                          "cagua":  182,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  49,
                           "bolivar":  82
@@ -162,7 +162,7 @@
                           "margarita":  8,
                           "capital":  49,
                           "barcelona":  38,
-                          "cagua":  138,
+                          "cagua":  82,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  93,
                           "bolivar":  47
@@ -171,11 +171,11 @@
                           "zulia":  32,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
-                          "andes":  52,
+                          "andes":  44,
                           "margarita":  35,
                           "capital":  48,
                           "barcelona":  12,
-                          "cagua":  979,
+                          "cagua":  947,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  47,
                           "bolivar":  48
@@ -188,7 +188,7 @@
                           "margarita":  1,
                           "capital":  59,
                           "barcelona":  23,
-                          "cagua":  401,
+                          "cagua":  289,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  58,
                           "bolivar":  9
@@ -262,7 +262,7 @@
                           "zulia":  39,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  30,
+                          "andes":  20,
                           "margarita":  7,
                           "capital":  18,
                           "barcelona":  5,
@@ -279,7 +279,7 @@
                           "margarita":  27,
                           "capital":  33,
                           "barcelona":  95,
-                          "cagua":  439,
+                          "cagua":  429,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  79,
                           "bolivar":  10
@@ -292,7 +292,7 @@
                           "margarita":  74,
                           "capital":  47,
                           "barcelona":  9,
-                          "cagua":  3830,
+                          "cagua":  3810,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  0,
                           "bolivar":  135
@@ -340,11 +340,11 @@
                           "zulia":  215,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  443,
+                          "andes":  403,
                           "margarita":  42,
                           "capital":  131,
                           "barcelona":  289,
-                          "cagua":  4893,
+                          "cagua":  4833,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  0,
                           "bolivar":  190
@@ -383,7 +383,7 @@
                           "margarita":  24,
                           "capital":  101,
                           "barcelona":  90,
-                          "cagua":  1437,
+                          "cagua":  1427,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  189,
                           "bolivar":  21
@@ -409,7 +409,7 @@
                           "margarita":  45,
                           "capital":  80,
                           "barcelona":  85,
-                          "cagua":  2567,
+                          "cagua":  2447,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  138,
                           "bolivar":  2
@@ -422,7 +422,7 @@
                           "margarita":  9,
                           "capital":  101,
                           "barcelona":  16,
-                          "cagua":  1255,
+                          "cagua":  1115,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  15
@@ -435,7 +435,7 @@
                           "margarita":  13,
                           "capital":  79,
                           "barcelona":  131,
-                          "cagua":  1147,
+                          "cagua":  1122,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  178,
                           "bolivar":  32
@@ -448,7 +448,7 @@
                           "margarita":  16,
                           "capital":  55,
                           "barcelona":  20,
-                          "cagua":  79,
+                          "cagua":  54,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  31,
                           "bolivar":  31
@@ -461,7 +461,7 @@
                           "margarita":  0,
                           "capital":  80,
                           "barcelona":  11,
-                          "cagua":  1569,
+                          "cagua":  1489,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  71,
                           "bolivar":  10
@@ -474,7 +474,7 @@
                           "margarita":  13,
                           "capital":  51,
                           "barcelona":  14,
-                          "cagua":  279,
+                          "cagua":  179,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
                           "bolivar":  7
@@ -747,7 +747,7 @@
                           "margarita":  23,
                           "capital":  3,
                           "barcelona":  7,
-                          "cagua":  649,
+                          "cagua":  644,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
                           "barquisimeto":  50,
                           "bolivar":  26
@@ -799,7 +799,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  246,
+                          "cagua":  241,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  17,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "04/12/2026 09:50:46",
+    "ultima_actualizacion":  "04/12/2026 10:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1006,7 +1006,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  40,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-230526",
@@ -1056,7 +1056,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  171,
+                      "cantidad":  154,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1146,7 +1146,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  138,
+                      "cantidad":  82,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1186,7 +1186,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  52,
+                      "cantidad":  44,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-200526",
@@ -1246,7 +1246,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  693,
+                      "cantidad":  676,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1366,7 +1366,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  401,
+                      "cantidad":  289,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1723,16 +1723,6 @@
                       "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-03-2028"
-                  },
-                  {
-                      "codigo":  "4MES003",
-                      "cantidad":  10,
-                      "fecha_fabricacion":  "01-12-2025",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1227-011225",
-                      "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-12-2027"
                   },
                   {
                       "codigo":  "4MES003",
@@ -2386,7 +2376,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  443,
+                      "cantidad":  403,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-20112026NV",
@@ -2706,7 +2696,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  401,
+                      "cantidad":  391,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-181126",
@@ -2906,7 +2896,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  1426,
+                      "cantidad":  1416,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-20112026",
@@ -3006,7 +2996,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  1255,
+                      "cantidad":  1235,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-28112026NV",
@@ -3356,7 +3346,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  589,
+                      "cantidad":  569,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-26112026 NV",
@@ -6425,5 +6415,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56488
+    "total_general_cajas":  55590
 };
