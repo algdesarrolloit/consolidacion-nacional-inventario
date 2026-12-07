@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  42029
+                          "cajas":  38159
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -292,7 +292,7 @@
                           "margarita":  74,
                           "capital":  47,
                           "barcelona":  9,
-                          "cagua":  3810,
+                          "cagua":  3140,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  0,
                           "bolivar":  135
@@ -344,7 +344,7 @@
                           "margarita":  42,
                           "capital":  131,
                           "barcelona":  289,
-                          "cagua":  4833,
+                          "cagua":  3493,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  0,
                           "bolivar":  190
@@ -487,7 +487,7 @@
                           "margarita":  0,
                           "capital":  26,
                           "barcelona":  16,
-                          "cagua":  1189,
+                          "cagua":  569,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  19,
                           "bolivar":  18
@@ -500,7 +500,7 @@
                           "margarita":  12,
                           "capital":  29,
                           "barcelona":  8,
-                          "cagua":  699,
+                          "cagua":  79,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  51,
                           "bolivar":  48
@@ -513,7 +513,7 @@
                           "margarita":  15,
                           "capital":  20,
                           "barcelona":  12,
-                          "cagua":  1980,
+                          "cagua":  1360,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  42,
                           "bolivar":  23
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 07:50:46",
+    "ultima_actualizacion":  "07/12/2026 08:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1946,33 +1946,13 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  910,
+                      "cantidad":  722,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-111126",
                       "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "11-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-13112026",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
-                      "cantidad":  481,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-131126",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
                   },
                   {
                       "codigo":  "4MKE004",
@@ -2396,16 +2376,6 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  776,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0527-20112026NV",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
                       "cantidad":  1288,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "CAGUA",
@@ -2423,26 +2393,6 @@
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "26-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
-                      "cantidad":  375,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "E-0527-201126",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
-                      "cantidad":  189,
-                      "fecha_fabricacion":  "23-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "E-0527-231126",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "23-05-2027"
                   },
                   {
                       "codigo":  "4MMA006",
@@ -3436,7 +3386,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  830,
+                      "cantidad":  210,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3556,17 +3506,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  405,
-                      "fecha_fabricacion":  "22-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1028-22102026",
-                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "22-10-2028"
-                  },
-                  {
-                      "codigo":  "4MSA006",
-                      "cantidad":  294,
+                      "cantidad":  79,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3666,7 +3606,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  347,
+                      "cantidad":  267,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -3686,27 +3626,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  130,
-                      "fecha_fabricacion":  "12-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-121126",
-                      "descripcion":  "SALSA INGLESA 24 X 150 CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA007",
-                      "cantidad":  312,
-                      "fecha_fabricacion":  "19-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-19112026",
-                      "descripcion":  "SALSA INGLESA 24 X 150 CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "19-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA007",
-                      "cantidad":  506,
+                      "cantidad":  408,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-23112026",
@@ -6315,5 +6235,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55062
+    "total_general_cajas":  51192
 };
