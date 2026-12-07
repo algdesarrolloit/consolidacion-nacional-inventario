@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2208
+                          "cajas":  2201
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -142,7 +142,7 @@
     "total_general_kg":  98497.4,
     "productos":  [
                       {
-                          "zulia":  17,
+                          "zulia":  16,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  26,
@@ -168,7 +168,7 @@
                           "bolivar":  45
                       },
                       {
-                          "zulia":  2,
+                          "zulia":  1,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  37,
@@ -402,7 +402,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  47,
+                          "zulia":  46,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
                           "andes":  0,
@@ -415,7 +415,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  25,
+                          "zulia":  24,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  67,
@@ -454,7 +454,7 @@
                           "bolivar":  31
                       },
                       {
-                          "zulia":  91,
+                          "zulia":  90,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  83,
@@ -467,7 +467,7 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  43,
+                          "zulia":  42,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
@@ -519,7 +519,7 @@
                           "bolivar":  23
                       },
                       {
-                          "zulia":  25,
+                          "zulia":  24,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
                           "andes":  189,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 10:20:46",
+    "ultima_actualizacion":  "07/12/2026 10:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1096,7 +1096,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  35,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-150626",
@@ -1176,7 +1176,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  44,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-31052026",
@@ -1287,16 +1287,6 @@
                   {
                       "codigo":  "4CNA018",
                       "cantidad":  2,
-                      "fecha_fabricacion":  "23-05-2026",
-                      "ubicacion":  "ZULIA",
-                      "lote":  "0527-230526",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "23-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  16,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-120626",
@@ -1386,7 +1376,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  37,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-31052026",
@@ -1696,7 +1686,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  30,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "17-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-170926",
@@ -1876,7 +1866,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  10,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-031126",
@@ -1996,7 +1986,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  91,
+                      "cantidad":  80,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-13112026",
@@ -2306,7 +2296,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  119,
+                      "cantidad":  117,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-18112026",
@@ -2416,7 +2406,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  110,
+                      "cantidad":  88,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0427-061026",
@@ -2666,7 +2656,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  6,
+                      "cantidad":  4,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-141026",
@@ -2766,7 +2756,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  48,
+                      "cantidad":  46,
                       "fecha_fabricacion":  "10-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-101126",
@@ -2846,7 +2836,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  50,
+                      "cantidad":  47,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-171126",
@@ -2926,7 +2916,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  28,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-11126",
@@ -3656,7 +3646,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  16,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-09112026",
@@ -3796,7 +3786,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  125,
+                      "cantidad":  124,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-24112026",
@@ -4336,7 +4326,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  74,
+                      "cantidad":  73,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-03112026",
@@ -4416,7 +4406,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  24,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-18092026",
@@ -4526,7 +4516,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  60,
+                      "cantidad":  55,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1127-121126",
@@ -4986,7 +4976,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  32,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "30-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0628-300626",
@@ -5066,7 +5056,7 @@
                   },
                   {
                       "codigo":  "4MTO014",
-                      "cantidad":  44,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-061126",
@@ -5116,7 +5106,7 @@
                   },
                   {
                       "codigo":  "4MTO015",
-                      "cantidad":  11,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "23-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-230926",
@@ -5236,7 +5226,7 @@
                   },
                   {
                       "codigo":  "4MTO016",
-                      "cantidad":  44,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "21-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-210926",
@@ -5436,7 +5426,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  40,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-18092026",
@@ -6215,5 +6205,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  48781
+    "total_general_cajas":  48774
 };
