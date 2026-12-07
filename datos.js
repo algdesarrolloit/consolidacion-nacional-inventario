@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  36055
+                          "cajas":  36821
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -448,7 +448,7 @@
                           "margarita":  16,
                           "capital":  55,
                           "barcelona":  14,
-                          "cagua":  34,
+                          "cagua":  800,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  0,
                           "bolivar":  31
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 12:50:46",
+    "ultima_actualizacion":  "07/12/2026 13:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3163,6 +3163,16 @@
                       "descripcion":  "ENCURTIDOS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "03-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA015",
+                      "cantidad":  766,
+                      "fecha_fabricacion":  "05-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-051226",
+                      "descripcion":  "ENCURTIDOS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "05-12-2028"
                   },
                   {
                       "codigo":  "4MNA015",
@@ -6305,5 +6315,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  50086
+    "total_general_cajas":  50852
 };
