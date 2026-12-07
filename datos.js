@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  36021
+                          "cajas":  36808
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -500,7 +500,7 @@
                           "margarita":  12,
                           "capital":  19,
                           "barcelona":  1,
-                          "cagua":  814,
+                          "cagua":  1560,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  47,
                           "bolivar":  46
@@ -799,7 +799,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  241,
+                          "cagua":  258,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  16,
                           "bolivar":  0
@@ -825,7 +825,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  326,
+                          "cagua":  337,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
                           "barquisimeto":  4,
                           "bolivar":  1
@@ -851,7 +851,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  325,
+                          "cagua":  338,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                           "barquisimeto":  3,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 16:21:00",
+    "ultima_actualizacion":  "07/12/2026 16:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1046,7 +1046,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  5,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1056,7 +1056,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  14,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1136,16 +1136,6 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA017",
                       "cantidad":  42,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
@@ -1216,7 +1206,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  167,
+                      "cantidad":  162,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-120626",
@@ -1296,19 +1286,9 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  133,
+                      "cantidad":  128,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
-                      "cantidad":  22,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
                       "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                       "um":  "CJ",
@@ -1596,7 +1576,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  46,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "19-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0928-190926",
@@ -1876,7 +1856,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  2352,
+                      "cantidad":  2322,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-111126",
@@ -2676,7 +2656,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  386,
+                      "cantidad":  374,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-111126",
@@ -2686,7 +2666,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  60,
+                      "cantidad":  55,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -2776,7 +2756,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  43,
+                      "cantidad":  40,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3196,7 +3176,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  201,
+                      "cantidad":  195,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-26112026 NV",
@@ -3266,7 +3246,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  155,
+                      "cantidad":  152,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3376,7 +3356,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  26,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-18112026",
@@ -3506,7 +3486,17 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  29,
+                      "cantidad":  746,
+                      "fecha_fabricacion":  "02-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-021226",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-12-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
+                      "cantidad":  19,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-22102026",
@@ -3626,7 +3616,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  20,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -3906,7 +3896,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  94,
+                      "cantidad":  54,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1027-08102026",
@@ -3936,7 +3926,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  7,
+                      "cantidad":  4,
                       "fecha_fabricacion":  "17-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-17092026",
@@ -4056,7 +4046,7 @@
                   },
                   {
                       "codigo":  "4MSA015",
-                      "cantidad":  106,
+                      "cantidad":  93,
                       "fecha_fabricacion":  "07-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1027-071026",
@@ -4066,27 +4056,7 @@
                   },
                   {
                       "codigo":  "4MSA015",
-                      "cantidad":  67,
-                      "fecha_fabricacion":  "29-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1027-29102026",
-                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "29-10-2027"
-                  },
-                  {
-                      "codigo":  "4MSA015",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "01-09-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0927-01092026",
-                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-09-2027"
-                  },
-                  {
-                      "codigo":  "4MSA015",
-                      "cantidad":  15,
+                      "cantidad":  11,
                       "fecha_fabricacion":  "10-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-100926",
@@ -4216,17 +4186,7 @@
                   },
                   {
                       "codigo":  "4MSA017",
-                      "cantidad":  25,
-                      "fecha_fabricacion":  "05-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1027-051026",
-                      "descripcion":  "SALSA DE AJO 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "05-10-2027"
-                  },
-                  {
-                      "codigo":  "4MSA017",
-                      "cantidad":  20,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "08-09-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0927-08092026",
@@ -4366,7 +4326,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  10,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "04-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-04112026",
@@ -4536,20 +4496,10 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  16,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1127-12112026",
-                      "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-11-2027"
-                  },
-                  {
-                      "codigo":  "4MSU015",
-                      "cantidad":  4,
-                      "fecha_fabricacion":  "12-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1127-121126",
                       "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                       "um":  "CJ",
                       "fecha_vencimiento":  "12-11-2027"
@@ -4856,7 +4806,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  45,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0828-12082026",
@@ -5636,7 +5586,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  241,
+                      "cantidad":  258,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -5776,7 +5726,7 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  326,
+                      "cantidad":  337,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -5896,7 +5846,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  325,
+                      "cantidad":  338,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6225,5 +6175,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49718
+    "total_general_cajas":  50505
 };
