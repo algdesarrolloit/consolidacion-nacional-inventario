@@ -94,14 +94,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  36233
+                          "cajas":  36021
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1448
+                          "cajas":  1431
                       },
                       {
                           "almacen":  "ANDES",
@@ -115,7 +115,7 @@
                           "campo":  "margarita",
                           "codigo":  "MAR",
                           "kg":  0,
-                          "cajas":  666
+                          "cajas":  669
                       },
                       {
                           "almacen":  "ZULIA",
@@ -149,7 +149,7 @@
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  47,
-                          "cagua":  5,
+                          "cagua":  2,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  46,
                           "bolivar":  35
@@ -162,7 +162,7 @@
                           "margarita":  8,
                           "capital":  42,
                           "barcelona":  39,
-                          "cagua":  3,
+                          "cagua":  0,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  88,
                           "bolivar":  45
@@ -175,7 +175,7 @@
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  10,
-                          "cagua":  167,
+                          "cagua":  162,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  42,
                           "bolivar":  0
@@ -186,9 +186,9 @@
                           "um":  "CJ",
                           "andes":  26,
                           "margarita":  1,
-                          "capital":  17,
+                          "capital":  0,
                           "barcelona":  24,
-                          "cagua":  133,
+                          "cagua":  128,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  55,
                           "bolivar":  8
@@ -292,7 +292,7 @@
                           "margarita":  74,
                           "capital":  47,
                           "barcelona":  0,
-                          "cagua":  3073,
+                          "cagua":  3043,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  0,
                           "bolivar":  125
@@ -396,7 +396,7 @@
                           "margarita":  7,
                           "capital":  55,
                           "barcelona":  78,
-                          "cagua":  386,
+                          "cagua":  374,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  60,
                           "bolivar":  16
@@ -461,7 +461,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1181,
+                          "cagua":  1175,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  63,
                           "bolivar":  0
@@ -474,7 +474,7 @@
                           "margarita":  13,
                           "capital":  36,
                           "barcelona":  12,
-                          "cagua":  155,
+                          "cagua":  152,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
                           "bolivar":  0
@@ -549,10 +549,10 @@
                           "codigo":  "4MSA013",
                           "um":  "CJ",
                           "andes":  9,
-                          "margarita":  7,
+                          "margarita":  8,
                           "capital":  4,
                           "barcelona":  2,
-                          "cagua":  285,
+                          "cagua":  245,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  32,
                           "bolivar":  15
@@ -562,10 +562,10 @@
                           "codigo":  "4MSA015",
                           "um":  "CJ",
                           "andes":  22,
-                          "margarita":  7,
+                          "margarita":  8,
                           "capital":  11,
                           "barcelona":  2,
-                          "cagua":  173,
+                          "cagua":  93,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
                           "barquisimeto":  31,
                           "bolivar":  12
@@ -575,10 +575,10 @@
                           "codigo":  "4MSA017",
                           "um":  "CJ",
                           "andes":  43,
-                          "margarita":  2,
+                          "margarita":  3,
                           "capital":  51,
                           "barcelona":  2,
-                          "cagua":  25,
+                          "cagua":  0,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
                           "barquisimeto":  11,
                           "bolivar":  15
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 15:50:46",
+    "ultima_actualizacion":  "07/12/2026 16:21:00",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3946,7 +3946,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  7,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "17-09-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0927-17092026",
@@ -4096,6 +4096,16 @@
                   },
                   {
                       "codigo":  "4MSA015",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "02-10-2026",
+                      "ubicacion":  "MARGARITA",
+                      "lote":  "1027-021026",
+                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-10-2027"
+                  },
+                  {
+                      "codigo":  "4MSA015",
                       "cantidad":  7,
                       "fecha_fabricacion":  "07-10-2026",
                       "ubicacion":  "MARGARITA",
@@ -4236,7 +4246,7 @@
                   },
                   {
                       "codigo":  "4MSA017",
-                      "cantidad":  2,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "05-10-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1027-051026",
@@ -6215,5 +6225,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49944
+    "total_general_cajas":  49718
 };
