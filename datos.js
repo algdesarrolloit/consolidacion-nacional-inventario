@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  98497.4,
-                          "cajas":  38159
+                          "cajas":  38957
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -500,7 +500,7 @@
                           "margarita":  12,
                           "capital":  29,
                           "barcelona":  8,
-                          "cagua":  79,
+                          "cagua":  879,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  51,
                           "bolivar":  48
@@ -760,7 +760,7 @@
                           "margarita":  20,
                           "capital":  109,
                           "barcelona":  29,
-                          "cagua":  972,
+                          "cagua":  971,
                           "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
                           "barquisimeto":  66,
                           "bolivar":  59
@@ -864,7 +864,7 @@
                           "margarita":  22,
                           "capital":  15,
                           "barcelona":  14,
-                          "cagua":  1184,
+                          "cagua":  1183,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  9,
                           "bolivar":  8
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 08:20:46",
+    "ultima_actualizacion":  "07/12/2026 08:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3516,6 +3516,16 @@
                   },
                   {
                       "codigo":  "4MSA006",
+                      "cantidad":  800,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-281126",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
                       "cantidad":  29,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "CAPITAL",
@@ -5416,7 +5426,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  972,
+                      "cantidad":  971,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-301026",
@@ -5976,7 +5986,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  66,
+                      "cantidad":  65,
                       "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-250926",
@@ -6235,5 +6245,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  51192
+    "total_general_cajas":  51990
 };
