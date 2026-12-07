@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "07/12/2026 17:20:46",
+    "ultima_actualizacion":  "07/12/2026 17:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -956,17 +956,7 @@
                   },
                   {
                       "codigo":  "1VEG002",
-                      "cantidad":  2200,
-                      "fecha_fabricacion":  "01-06-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "MP 0628-050926-221",
-                      "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "30-06-2028"
-                  },
-                  {
-                      "codigo":  "1VEG002",
-                      "cantidad":  13585,
+                      "cantidad":  6930,
                       "fecha_fabricacion":  "14-07-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0728-141026-270",
