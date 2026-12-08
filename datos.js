@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1431
+                          "cajas":  1424
                       },
                       {
                           "almacen":  "ANDES",
@@ -550,7 +550,7 @@
                           "um":  "CJ",
                           "andes":  9,
                           "margarita":  8,
-                          "capital":  4,
+                          "capital":  2,
                           "barcelona":  0,
                           "cagua":  245,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
@@ -563,7 +563,7 @@
                           "um":  "CJ",
                           "andes":  22,
                           "margarita":  33,
-                          "capital":  11,
+                          "capital":  9,
                           "barcelona":  2,
                           "cagua":  68,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
@@ -576,7 +576,7 @@
                           "um":  "CJ",
                           "andes":  43,
                           "margarita":  3,
-                          "capital":  51,
+                          "capital":  49,
                           "barcelona":  2,
                           "cagua":  0,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
@@ -888,7 +888,7 @@
                           "um":  "CJ",
                           "andes":  7,
                           "margarita":  0,
-                          "capital":  1,
+                          "capital":  0,
                           "barcelona":  2,
                           "cagua":  0,
                           "descripcion":  "VINAGRE 4 X 3.785 L",
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 08:20:46",
+    "ultima_actualizacion":  "08/12/2026 08:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6345,5 +6345,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  52143
+    "total_general_cajas":  52136
 };
