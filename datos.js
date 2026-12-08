@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  37750
+                          "cajas":  37508
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -149,7 +149,7 @@
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  47,
-                          "cagua":  354,
+                          "cagua":  353,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  46,
                           "bolivar":  35
@@ -175,7 +175,7 @@
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  10,
-                          "cagua":  1122,
+                          "cagua":  1121,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  42,
                           "bolivar":  0
@@ -409,7 +409,7 @@
                           "margarita":  45,
                           "capital":  40,
                           "barcelona":  24,
-                          "cagua":  2333,
+                          "cagua":  2283,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  138,
                           "bolivar":  0
@@ -422,7 +422,7 @@
                           "margarita":  9,
                           "capital":  68,
                           "barcelona":  12,
-                          "cagua":  830,
+                          "cagua":  780,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  8
@@ -435,7 +435,7 @@
                           "margarita":  13,
                           "capital":  74,
                           "barcelona":  126,
-                          "cagua":  1015,
+                          "cagua":  985,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  176,
                           "bolivar":  16
@@ -461,7 +461,7 @@
                           "margarita":  15,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1160,
+                          "cagua":  1140,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  63,
                           "bolivar":  0
@@ -474,7 +474,7 @@
                           "margarita":  13,
                           "capital":  36,
                           "barcelona":  12,
-                          "cagua":  147,
+                          "cagua":  97,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  82,
                           "bolivar":  0
@@ -552,7 +552,7 @@
                           "margarita":  8,
                           "capital":  2,
                           "barcelona":  0,
-                          "cagua":  245,
+                          "cagua":  205,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  32,
                           "bolivar":  15
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 08:50:46",
+    "ultima_actualizacion":  "08/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2806,7 +2806,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  33,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-171126",
@@ -3963,16 +3963,6 @@
                       "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                       "um":  "CJ",
                       "fecha_vencimiento":  "08-10-2027"
-                  },
-                  {
-                      "codigo":  "4MSA013",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "17-09-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0927-17092026",
-                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "17-09-2027"
                   },
                   {
                       "codigo":  "4MSA013",
@@ -6345,5 +6335,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  52136
+    "total_general_cajas":  51894
 };
