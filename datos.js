@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1424
+                          "cajas":  1422
                       },
                       {
                           "almacen":  "ANDES",
@@ -160,7 +160,7 @@
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  8,
-                          "capital":  42,
+                          "capital":  40,
                           "barcelona":  39,
                           "cagua":  80,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 12:20:46",
+    "ultima_actualizacion":  "08/12/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1146,7 +1146,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  42,
+                      "cantidad":  40,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -6345,5 +6345,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  50443
+    "total_general_cajas":  50441
 };
