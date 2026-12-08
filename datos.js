@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  37508
+                          "cajas":  37328
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3913
+                          "cajas":  4093
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -688,14 +688,14 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  31,
+                          "zulia":  91,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  231,
                           "margarita":  200,
                           "capital":  141,
                           "barcelona":  8,
-                          "cagua":  861,
+                          "cagua":  801,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  0,
                           "bolivar":  8
@@ -740,27 +740,27 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  20,
+                          "zulia":  80,
                           "codigo":  "4MTO017",
                           "um":  "CJ",
                           "andes":  20,
                           "margarita":  23,
                           "capital":  3,
                           "barcelona":  6,
-                          "cagua":  639,
+                          "cagua":  579,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
                           "barquisimeto":  45,
                           "bolivar":  25
                       },
                       {
-                          "zulia":  34,
+                          "zulia":  94,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  54,
                           "margarita":  20,
                           "capital":  109,
                           "barcelona":  27,
-                          "cagua":  971,
+                          "cagua":  911,
                           "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
                           "barquisimeto":  66,
                           "bolivar":  58
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 09:20:46",
+    "ultima_actualizacion":  "08/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1046,7 +1046,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  311,
+                      "cantidad":  310,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1226,7 +1226,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  175,
+                      "cantidad":  174,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-120626",
@@ -2826,7 +2826,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  1192,
+                      "cantidad":  1142,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-20112026",
@@ -2946,7 +2946,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  830,
+                      "cantidad":  780,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-28112026NV",
@@ -3076,7 +3076,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  95,
+                      "cantidad":  65,
                       "fecha_fabricacion":  "11-03-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0328-110326",
@@ -3276,7 +3276,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  180,
+                      "cantidad":  160,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-26112026 NV",
@@ -3356,7 +3356,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  147,
+                      "cantidad":  97,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -4026,7 +4026,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  54,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1027-08102026",
@@ -5066,7 +5066,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  210,
+                      "cantidad":  150,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-14102026",
@@ -5133,6 +5133,16 @@
                       "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "30-06-2028"
+                  },
+                  {
+                      "codigo":  "4MTO013",
+                      "cantidad":  60,
+                      "fecha_fabricacion":  "14-10-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1028-14102026",
+                      "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-10-2028"
                   },
                   {
                       "codigo":  "4MTO014",
@@ -5426,7 +5436,7 @@
                   },
                   {
                       "codigo":  "4MTO017",
-                      "cantidad":  177,
+                      "cantidad":  117,
                       "fecha_fabricacion":  "25-08-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0828-25082026",
@@ -5476,7 +5486,7 @@
                   },
                   {
                       "codigo":  "4MTO017",
-                      "cantidad":  20,
+                      "cantidad":  80,
                       "fecha_fabricacion":  "25-08-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0828-25082026",
@@ -5536,7 +5546,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  971,
+                      "cantidad":  911,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-301026",
@@ -5583,6 +5593,16 @@
                       "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-09-2028"
+                  },
+                  {
+                      "codigo":  "4MTO018",
+                      "cantidad":  60,
+                      "fecha_fabricacion":  "30-10-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1028-301026",
+                      "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "30-10-2028"
                   },
                   {
                       "codigo":  "4MTO033",
