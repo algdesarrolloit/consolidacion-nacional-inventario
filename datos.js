@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  35923
+                          "cajas":  35847
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3452
+                          "cajas":  3455
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -409,7 +409,7 @@
                           "margarita":  45,
                           "capital":  40,
                           "barcelona":  24,
-                          "cagua":  2280,
+                          "cagua":  2230,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  138,
                           "bolivar":  0
@@ -461,7 +461,7 @@
                           "margarita":  15,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  1140,
+                          "cagua":  1114,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  64,
                           "bolivar":  0
@@ -561,7 +561,7 @@
                           "zulia":  44,
                           "codigo":  "4MSA015",
                           "um":  "CJ",
-                          "andes":  22,
+                          "andes":  25,
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  2,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 11:50:47",
+    "ultima_actualizacion":  "08/12/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1366,16 +1366,6 @@
                   },
                   {
                       "codigo":  "4CNA021",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "07-06-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0627-070626",
-                      "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "07-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA021",
                       "cantidad":  6,
                       "fecha_fabricacion":  "07-06-2026",
                       "ubicacion":  "CAPITAL",
@@ -1596,7 +1586,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  76,
+                      "cantidad":  36,
                       "fecha_fabricacion":  "16-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-160926",
@@ -1706,7 +1696,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  549,
+                      "cantidad":  509,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0328-140326",
@@ -1896,7 +1886,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  2262,
+                      "cantidad":  1842,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-111126",
@@ -2116,7 +2106,7 @@
                   },
                   {
                       "codigo":  "4MKE011",
-                      "cantidad":  25,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "01-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0327-01092026",
@@ -2236,7 +2226,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  246,
+                      "cantidad":  129,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-19112026",
@@ -2366,7 +2356,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  980,
+                      "cantidad":  665,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-23112026 NV",
@@ -3206,23 +3196,13 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  601,
+                      "cantidad":  575,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-051226",
                       "descripcion":  "ENCURTIDOS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "05-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA015",
-                      "cantidad":  34,
-                      "fecha_fabricacion":  "03-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "E-1128-03112026",
-                      "descripcion":  "ENCURTIDOS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "03-11-2028"
                   },
                   {
                       "codigo":  "4MNA015",
@@ -4136,7 +4116,7 @@
                   },
                   {
                       "codigo":  "4MSA015",
-                      "cantidad":  1,
+                      "cantidad":  4,
                       "fecha_fabricacion":  "02-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1027-021026",
@@ -5096,7 +5076,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  150,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-14102026",
@@ -5736,7 +5716,7 @@
                   },
                   {
                       "codigo":  "4MTO046",
-                      "cantidad":  123,
+                      "cantidad":  103,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -5866,7 +5846,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  136,
+                      "cantidad":  116,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-091126",
@@ -5936,7 +5916,7 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  337,
+                      "cantidad":  317,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -5996,7 +5976,7 @@
                   },
                   {
                       "codigo":  "4MTO054",
-                      "cantidad":  210,
+                      "cantidad":  190,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -6056,7 +6036,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  338,
+                      "cantidad":  318,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6126,17 +6106,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  64,
-                      "fecha_fabricacion":  "25-09-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0928-250926",
-                      "descripcion":  "VINAGRE 12 X 1000ML",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "25-09-2028"
-                  },
-                  {
-                      "codigo":  "4MVI002",
-                      "cantidad":  404,
+                      "cantidad":  388,
                       "fecha_fabricacion":  "28-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-280926",
@@ -6246,7 +6216,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  120,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-081026",
@@ -6375,5 +6345,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  50516
+    "total_general_cajas":  50443
 };
