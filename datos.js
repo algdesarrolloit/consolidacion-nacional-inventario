@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87602.4,
-                          "cajas":  37302
+                          "cajas":  35923
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -201,7 +201,7 @@
                           "margarita":  0,
                           "capital":  6,
                           "barcelona":  2,
-                          "cagua":  3,
+                          "cagua":  0,
                           "descripcion":  "GALLETAS CHOCOLATE RELLENA  CHOCOLATE BAUDUCCO 30 X 65GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -253,7 +253,7 @@
                           "margarita":  42,
                           "capital":  31,
                           "barcelona":  19,
-                          "cagua":  393,
+                          "cagua":  353,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  15,
                           "bolivar":  7
@@ -266,7 +266,7 @@
                           "margarita":  7,
                           "capital":  7,
                           "barcelona":  5,
-                          "cagua":  549,
+                          "cagua":  509,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  6,
                           "bolivar":  10
@@ -292,7 +292,7 @@
                           "margarita":  134,
                           "capital":  47,
                           "barcelona":  0,
-                          "cagua":  2980,
+                          "cagua":  2560,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  0,
                           "bolivar":  125
@@ -318,7 +318,7 @@
                           "margarita":  0,
                           "capital":  14,
                           "barcelona":  0,
-                          "cagua":  125,
+                          "cagua":  105,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 4 X 3.85 KG",
                           "barquisimeto":  7,
                           "bolivar":  20
@@ -331,7 +331,7 @@
                           "margarita":  80,
                           "capital":  53,
                           "barcelona":  181,
-                          "cagua":  955,
+                          "cagua":  838,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  85,
                           "bolivar":  59
@@ -344,7 +344,7 @@
                           "margarita":  122,
                           "capital":  127,
                           "barcelona":  258,
-                          "cagua":  3185,
+                          "cagua":  2870,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  0,
                           "bolivar":  186
@@ -448,7 +448,7 @@
                           "margarita":  16,
                           "capital":  55,
                           "barcelona":  14,
-                          "cagua":  635,
+                          "cagua":  575,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  0,
                           "bolivar":  23
@@ -695,7 +695,7 @@
                           "margarita":  200,
                           "capital":  141,
                           "barcelona":  8,
-                          "cagua":  801,
+                          "cagua":  681,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  4,
                           "bolivar":  8
@@ -786,7 +786,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  0,
-                          "cagua":  123,
+                          "cagua":  103,
                           "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
                           "barquisimeto":  0,
                           "bolivar":  12
@@ -812,7 +812,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  8,
-                          "cagua":  307,
+                          "cagua":  287,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  1,
                           "bolivar":  15
@@ -825,7 +825,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  337,
+                          "cagua":  317,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
                           "barquisimeto":  4,
                           "bolivar":  1
@@ -838,7 +838,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  6,
-                          "cagua":  210,
+                          "cagua":  190,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 12 X 490 GRS",
                           "barquisimeto":  0,
                           "bolivar":  16
@@ -851,7 +851,7 @@
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
-                          "cagua":  338,
+                          "cagua":  318,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                           "barquisimeto":  3,
                           "bolivar":  0
@@ -864,7 +864,7 @@
                           "margarita":  22,
                           "capital":  11,
                           "barcelona":  0,
-                          "cagua":  1182,
+                          "cagua":  1102,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  6,
                           "bolivar":  1
@@ -877,7 +877,7 @@
                           "margarita":  20,
                           "capital":  46,
                           "barcelona":  31,
-                          "cagua":  1354,
+                          "cagua":  1290,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  24,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 11:20:46",
+    "ultima_actualizacion":  "08/12/2026 11:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6375,5 +6375,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  51895
+    "total_general_cajas":  50516
 };
