@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3905
+                          "cajas":  3903
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -509,7 +509,7 @@
                           "zulia":  74,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
-                          "andes":  130,
+                          "andes":  129,
                           "margarita":  40,
                           "capital":  5,
                           "barcelona":  0,
@@ -847,7 +847,7 @@
                           "zulia":  15,
                           "codigo":  "4MTO056",
                           "um":  "CJ",
-                          "andes":  30,
+                          "andes":  29,
                           "margarita":  0,
                           "capital":  3,
                           "barcelona":  0,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "08/12/2026 16:50:47",
+    "ultima_actualizacion":  "08/12/2026 17:20:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3826,7 +3826,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  130,
+                      "cantidad":  129,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -6256,7 +6256,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  30,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-301126",
@@ -6615,5 +6615,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57095
+    "total_general_cajas":  57093
 };
