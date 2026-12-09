@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 17:20:47",
+    "ultima_actualizacion":  "09/12/2026 17:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1066,7 +1066,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  44,
+                      "cantidad":  33,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1156,7 +1156,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  53,
+                      "cantidad":  38,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1286,16 +1286,6 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  10,
-                      "fecha_fabricacion":  "12-06-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0627-120626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
                       "cantidad":  6,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "MARGARITA",
@@ -1366,7 +1356,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  28,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -2016,23 +2006,13 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  48,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
                       "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "10-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-13112026",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
                   },
                   {
                       "codigo":  "4MKE004",
@@ -2846,7 +2826,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  61,
+                      "cantidad":  53,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-060726",
@@ -3506,7 +3486,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  48,
+                      "cantidad":  44,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-1128-03112026",
@@ -3586,7 +3566,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  106,
+                      "cantidad":  84,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-26112026 NV",
@@ -3656,7 +3636,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  63,
+                      "cantidad":  47,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -3756,7 +3736,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  14,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-18112026",
@@ -3896,7 +3876,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  11,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-22102026",
@@ -4026,7 +4006,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  60,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -5936,7 +5916,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  17,
+                      "cantidad":  16,
                       "fecha_fabricacion":  "15-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-15072026",
