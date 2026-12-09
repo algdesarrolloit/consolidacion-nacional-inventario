@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  4140
+                          "cajas":  4148
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -285,7 +285,7 @@
                           "bolivar":  8
                       },
                       {
-                          "zulia":  141,
+                          "zulia":  143,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  229,
@@ -415,7 +415,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  141,
+                          "zulia":  142,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  67,
@@ -428,7 +428,7 @@
                           "bolivar":  8
                       },
                       {
-                          "zulia":  115,
+                          "zulia":  116,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
                           "andes":  27,
@@ -558,7 +558,7 @@
                           "bolivar":  15
                       },
                       {
-                          "zulia":  44,
+                          "zulia":  46,
                           "codigo":  "4MSA015",
                           "um":  "CJ",
                           "andes":  35,
@@ -844,7 +844,7 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  16,
+                          "zulia":  17,
                           "codigo":  "4MTO056",
                           "um":  "CJ",
                           "andes":  29,
@@ -870,7 +870,7 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  68,
+                          "zulia":  69,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  75,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 10:20:47",
+    "ultima_actualizacion":  "09/12/2026 10:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2037,6 +2037,16 @@
                   {
                       "codigo":  "4MKE004",
                       "cantidad":  1,
+                      "fecha_fabricacion":  "27-10-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1028-271026",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "27-10-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
+                      "cantidad":  2,
                       "fecha_fabricacion":  "29-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-291026",
@@ -3166,7 +3176,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  24,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-11126",
@@ -3329,6 +3339,16 @@
                       "cantidad":  13,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "MARGARITA",
+                      "lote":  "0628-180626",
+                      "descripcion":  "ENCURTIDOS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-06-2028"
+                  },
+                  {
+                      "codigo":  "4MNA014",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "18-06-2026",
+                      "ubicacion":  "ZULIA",
                       "lote":  "0628-180626",
                       "descripcion":  "ENCURTIDOS 12 X 500GR",
                       "um":  "CJ",
@@ -4456,7 +4476,7 @@
                   },
                   {
                       "codigo":  "4MSA015",
-                      "cantidad":  4,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "20-07-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0727-200726",
@@ -6376,6 +6396,16 @@
                   },
                   {
                       "codigo":  "4MTO056",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "21-10-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1028-211026",
+                      "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "21-10-2028"
+                  },
+                  {
+                      "codigo":  "4MTO056",
                       "cantidad":  16,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "ZULIA",
@@ -6636,7 +6666,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  8,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "14-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-140926",
@@ -6695,5 +6725,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57078
+    "total_general_cajas":  57086
 };
