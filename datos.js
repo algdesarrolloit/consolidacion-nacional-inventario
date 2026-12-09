@@ -87,7 +87,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  2752
+                          "cajas":  2750
                       },
                       {
                           "almacen":  "CAGUA",
@@ -450,7 +450,7 @@
                           "barcelona":  14,
                           "cagua":  512,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
-                          "barquisimeto":  52,
+                          "barquisimeto":  51,
                           "bolivar":  23
                       },
                       {
@@ -541,7 +541,7 @@
                           "barcelona":  0,
                           "cagua":  991,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                          "barquisimeto":  18,
+                          "barquisimeto":  17,
                           "bolivar":  3
                       },
                       {
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 08:20:47",
+    "ultima_actualizacion":  "09/12/2026 08:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3366,7 +3366,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  26,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "E-1128-03112026",
@@ -4086,7 +4086,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  18,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "16-10-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1028-16102026",
@@ -6635,5 +6635,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  60487
+    "total_general_cajas":  60485
 };
