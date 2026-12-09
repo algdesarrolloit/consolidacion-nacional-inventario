@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 17:50:47",
+    "ultima_actualizacion":  "09/12/2026 18:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6076,7 +6076,7 @@
                   },
                   {
                       "codigo":  "4MTO046",
-                      "cantidad":  9,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -6156,7 +6156,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  10,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-301126",
@@ -6246,7 +6246,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  9,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-091126",
@@ -6326,16 +6326,6 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "22-10-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1028-221026",
-                      "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "22-10-2028"
-                  },
-                  {
-                      "codigo":  "4MTO052",
                       "cantidad":  10,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "ZULIA",
@@ -6396,7 +6386,7 @@
                   },
                   {
                       "codigo":  "4MTO054",
-                      "cantidad":  9,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -6473,16 +6463,6 @@
                       "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                       "um":  "CJ",
                       "fecha_vencimiento":  "30-11-2028"
-                  },
-                  {
-                      "codigo":  "4MTO056",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "21-10-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1028-211026",
-                      "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "21-10-2028"
                   },
                   {
                       "codigo":  "4MTO056",
