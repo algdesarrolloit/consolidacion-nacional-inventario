@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87492.4,
-                          "cajas":  41057
+                          "cajas":  44451
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -292,7 +292,7 @@
                           "margarita":  134,
                           "capital":  42,
                           "barcelona":  0,
-                          "cagua":  5378,
+                          "cagua":  7858,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  297,
                           "bolivar":  125
@@ -344,7 +344,7 @@
                           "margarita":  122,
                           "capital":  97,
                           "barcelona":  258,
-                          "cagua":  5785,
+                          "cagua":  6699,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  118,
                           "bolivar":  186
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 07:50:59",
+    "ultima_actualizacion":  "09/12/2026 08:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1976,6 +1976,16 @@
                   },
                   {
                       "codigo":  "4MKE004",
+                      "cantidad":  2480,
+                      "fecha_fabricacion":  "04-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-04122026",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "04-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
                       "cantidad":  2,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2503,6 +2513,16 @@
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "27-05-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  914,
+                      "fecha_fabricacion":  "02-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-02122026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-06-2027"
                   },
                   {
                       "codigo":  "4MMA006",
@@ -6615,5 +6635,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57093
+    "total_general_cajas":  60487
 };
