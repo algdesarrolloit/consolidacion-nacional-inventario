@@ -94,14 +94,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87492.4,
-                          "cajas":  44451
+                          "cajas":  44321
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1659
+                          "cajas":  1779
                       },
                       {
                           "almacen":  "ANDES",
@@ -175,7 +175,7 @@
                           "margarita":  35,
                           "capital":  60,
                           "barcelona":  10,
-                          "cagua":  1045,
+                          "cagua":  1041,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  24,
                           "bolivar":  0
@@ -240,7 +240,7 @@
                           "margarita":  0,
                           "capital":  6,
                           "barcelona":  10,
-                          "cagua":  87,
+                          "cagua":  86,
                           "descripcion":  "GALLETAS WAFER RELLENA VAINILLA BAUDUCCO 12X14x30 GR",
                           "barquisimeto":  11,
                           "bolivar":  10
@@ -253,7 +253,7 @@
                           "margarita":  42,
                           "capital":  31,
                           "barcelona":  19,
-                          "cagua":  343,
+                          "cagua":  342,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  54,
                           "bolivar":  7
@@ -290,9 +290,9 @@
                           "um":  "CJ",
                           "andes":  229,
                           "margarita":  134,
-                          "capital":  42,
+                          "capital":  102,
                           "barcelona":  0,
-                          "cagua":  7858,
+                          "cagua":  7798,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  297,
                           "bolivar":  125
@@ -511,9 +511,9 @@
                           "um":  "CJ",
                           "andes":  129,
                           "margarita":  40,
-                          "capital":  5,
+                          "capital":  65,
                           "barcelona":  0,
-                          "cagua":  1256,
+                          "cagua":  1196,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  36,
                           "bolivar":  23
@@ -604,7 +604,7 @@
                           "margarita":  20,
                           "capital":  40,
                           "barcelona":  8,
-                          "cagua":  102,
+                          "cagua":  101,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                           "barquisimeto":  30,
                           "bolivar":  13
@@ -786,7 +786,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  0,
-                          "cagua":  100,
+                          "cagua":  99,
                           "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
                           "barquisimeto":  18,
                           "bolivar":  12
@@ -812,7 +812,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  8,
-                          "cagua":  283,
+                          "cagua":  282,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  21,
                           "bolivar":  15
@@ -838,7 +838,7 @@
                           "margarita":  10,
                           "capital":  9,
                           "barcelona":  6,
-                          "cagua":  187,
+                          "cagua":  186,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 12 X 490 GRS",
                           "barquisimeto":  19,
                           "bolivar":  16
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 08:50:47",
+    "ultima_actualizacion":  "09/12/2026 09:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1626,7 +1626,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  26,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "16-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-160926",
@@ -1946,7 +1946,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  1775,
+                      "cantidad":  1715,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-111126",
@@ -1983,6 +1983,16 @@
                       "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "04-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
+                      "cantidad":  60,
+                      "fecha_fabricacion":  "11-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-111126",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "10-11-2028"
                   },
                   {
                       "codigo":  "4MKE004",
@@ -3876,7 +3886,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  163,
+                      "cantidad":  103,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -3906,7 +3916,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  5,
+                      "cantidad":  65,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -4726,7 +4736,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  52,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-30102026",
@@ -6635,5 +6645,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  60485
+    "total_general_cajas":  60475
 };
