@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 09:20:47",
+    "ultima_actualizacion":  "09/12/2026 09:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1236,7 +1236,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  98,
+                      "cantidad":  94,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-120626",
@@ -1546,7 +1546,7 @@
                   },
                   {
                       "codigo":  "4CNA074",
-                      "cantidad":  87,
+                      "cantidad":  86,
                       "fecha_fabricacion":  "08-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-080627",
@@ -5956,7 +5956,7 @@
                   },
                   {
                       "codigo":  "4MTO046",
-                      "cantidad":  100,
+                      "cantidad":  99,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -6106,7 +6106,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  112,
+                      "cantidad":  111,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-091126",
@@ -6246,7 +6246,7 @@
                   },
                   {
                       "codigo":  "4MTO054",
-                      "cantidad":  187,
+                      "cantidad":  186,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
