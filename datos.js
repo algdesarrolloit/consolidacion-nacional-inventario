@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87372.4,
-                          "cajas":  35666
+                          "cajas":  35646
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -539,7 +539,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  991,
+                          "cagua":  971,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  4,
                           "bolivar":  3
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "09/12/2026 20:50:46",
+    "ultima_actualizacion":  "09/12/2026 21:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6795,5 +6795,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54214
+    "total_general_cajas":  54194
 };
