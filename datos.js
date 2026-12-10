@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3636
+                          "cajas":  3637
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -454,7 +454,7 @@
                           "bolivar":  66
                       },
                       {
-                          "zulia":  186,
+                          "zulia":  187,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  63,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 11:20:46",
+    "ultima_actualizacion":  "10/12/2026 11:30:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1066,7 +1066,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  255,
+                      "cantidad":  254,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1266,7 +1266,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  36,
+                      "cantidad":  35,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-120626",
@@ -1356,7 +1356,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  259,
+                      "cantidad":  258,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -3666,7 +3666,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  70,
+                      "cantidad":  71,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-25112026",
@@ -6855,5 +6855,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56130
+    "total_general_cajas":  56131
 };
