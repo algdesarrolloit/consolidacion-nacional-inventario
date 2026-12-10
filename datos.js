@@ -101,7 +101,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1690
+                          "cajas":  1326
                       },
                       {
                           "almacen":  "ANDES",
@@ -136,7 +136,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  2340
+                          "cajas":  1777
                       }
                   ],
     "total_general_kg":  88747.4,
@@ -178,7 +178,7 @@
                           "cagua":  952,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  23,
-                          "bolivar":  20
+                          "bolivar":  19
                       },
                       {
                           "zulia":  27,
@@ -256,7 +256,7 @@
                           "cagua":  292,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  53,
-                          "bolivar":  40
+                          "bolivar":  0
                       },
                       {
                           "zulia":  39,
@@ -264,7 +264,7 @@
                           "um":  "CJ",
                           "andes":  59,
                           "margarita":  7,
-                          "capital":  7,
+                          "capital":  5,
                           "barcelona":  2,
                           "cagua":  385,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
@@ -282,7 +282,7 @@
                           "cagua":  2049,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  41,
-                          "bolivar":  36
+                          "bolivar":  23
                       },
                       {
                           "zulia":  0,
@@ -290,12 +290,12 @@
                           "um":  "CJ",
                           "andes":  229,
                           "margarita":  134,
-                          "capital":  38,
+                          "capital":  0,
                           "barcelona":  101,
                           "cagua":  4893,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  220,
-                          "bolivar":  95
+                          "bolivar":  75
                       },
                       {
                           "zulia":  60,
@@ -303,7 +303,7 @@
                           "um":  "CJ",
                           "andes":  63,
                           "margarita":  12,
-                          "capital":  27,
+                          "capital":  23,
                           "barcelona":  39,
                           "cagua":  148,
                           "descripcion":  "SALSA DE TOMATE KETCHUP HOT 24 X 397GR",
@@ -329,7 +329,7 @@
                           "um":  "CJ",
                           "andes":  429,
                           "margarita":  80,
-                          "capital":  18,
+                          "capital":  0,
                           "barcelona":  135,
                           "cagua":  1264,
                           "descripcion":  "MAYONESA 24 X 175GR",
@@ -342,7 +342,7 @@
                           "um":  "CJ",
                           "andes":  508,
                           "margarita":  122,
-                          "capital":  33,
+                          "capital":  0,
                           "barcelona":  217,
                           "cagua":  6353,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
@@ -355,7 +355,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  13,
-                          "capital":  7,
+                          "capital":  6,
                           "barcelona":  10,
                           "cagua":  71,
                           "descripcion":  "MAYONESA 4 X 3.35 KG",
@@ -381,12 +381,12 @@
                           "um":  "CJ",
                           "andes":  115,
                           "margarita":  24,
-                          "capital":  79,
+                          "capital":  70,
                           "barcelona":  73,
                           "cagua":  890,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
-                          "bolivar":  105
+                          "bolivar":  44
                       },
                       {
                           "zulia":  108,
@@ -394,12 +394,12 @@
                           "um":  "CJ",
                           "andes":  177,
                           "margarita":  17,
-                          "capital":  159,
+                          "capital":  149,
                           "barcelona":  135,
                           "cagua":  769,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  58,
-                          "bolivar":  117
+                          "bolivar":  46
                       },
                       {
                           "zulia":  85,
@@ -407,12 +407,12 @@
                           "um":  "CJ",
                           "andes":  105,
                           "margarita":  45,
-                          "capital":  207,
+                          "capital":  198,
                           "barcelona":  103,
                           "cagua":  1434,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  35,
-                          "bolivar":  200
+                          "bolivar":  149
                       },
                       {
                           "zulia":  125,
@@ -420,12 +420,12 @@
                           "um":  "CJ",
                           "andes":  37,
                           "margarita":  9,
-                          "capital":  49,
+                          "capital":  39,
                           "barcelona":  86,
                           "cagua":  1592,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  0,
-                          "bolivar":  61
+                          "bolivar":  12
                       },
                       {
                           "zulia":  97,
@@ -433,12 +433,12 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  13,
-                          "capital":  71,
+                          "capital":  64,
                           "barcelona":  125,
                           "cagua":  837,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  176,
-                          "bolivar":  60
+                          "bolivar":  46
                       },
                       {
                           "zulia":  41,
@@ -446,12 +446,12 @@
                           "um":  "CJ",
                           "andes":  67,
                           "margarita":  16,
-                          "capital":  44,
+                          "capital":  42,
                           "barcelona":  67,
                           "cagua":  285,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  51,
-                          "bolivar":  66
+                          "bolivar":  61
                       },
                       {
                           "zulia":  173,
@@ -459,12 +459,12 @@
                           "um":  "CJ",
                           "andes":  63,
                           "margarita":  15,
-                          "capital":  64,
+                          "capital":  53,
                           "barcelona":  28,
                           "cagua":  1811,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  59,
-                          "bolivar":  111
+                          "bolivar":  55
                       },
                       {
                           "zulia":  16,
@@ -472,7 +472,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  13,
-                          "capital":  37,
+                          "capital":  23,
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
@@ -490,7 +490,7 @@
                           "cagua":  290,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  11,
-                          "bolivar":  60
+                          "bolivar":  50
                       },
                       {
                           "zulia":  141,
@@ -511,7 +511,7 @@
                           "um":  "CJ",
                           "andes":  129,
                           "margarita":  40,
-                          "capital":  41,
+                          "capital":  20,
                           "barcelona":  97,
                           "cagua":  1018,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
@@ -524,12 +524,12 @@
                           "um":  "CJ",
                           "andes":  189,
                           "margarita":  14,
-                          "capital":  32,
+                          "capital":  23,
                           "barcelona":  33,
                           "cagua":  546,
                           "descripcion":  "SALSA PICANTE 24 X 150 CC",
                           "barquisimeto":  27,
-                          "bolivar":  50
+                          "bolivar":  49
                       },
                       {
                           "zulia":  53,
@@ -542,7 +542,7 @@
                           "cagua":  971,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  4,
-                          "bolivar":  3
+                          "bolivar":  0
                       },
                       {
                           "zulia":  45,
@@ -589,7 +589,7 @@
                           "um":  "CJ",
                           "andes":  76,
                           "margarita":  30,
-                          "capital":  36,
+                          "capital":  29,
                           "barcelona":  7,
                           "cagua":  1725,
                           "descripcion":  "SALSA BARBECUE 24 X 198 GR",
@@ -602,7 +602,7 @@
                           "um":  "CJ",
                           "andes":  31,
                           "margarita":  20,
-                          "capital":  27,
+                          "capital":  3,
                           "barcelona":  1,
                           "cagua":  88,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
@@ -628,12 +628,12 @@
                           "um":  "CJ",
                           "andes":  80,
                           "margarita":  84,
-                          "capital":  35,
+                          "capital":  18,
                           "barcelona":  93,
                           "cagua":  740,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  47,
-                          "bolivar":  40
+                          "bolivar":  17
                       },
                       {
                           "zulia":  14,
@@ -667,12 +667,12 @@
                           "um":  "CJ",
                           "andes":  54,
                           "margarita":  34,
-                          "capital":  37,
+                          "capital":  29,
                           "barcelona":  22,
                           "cagua":  2094,
                           "descripcion":  "PURE DE TOMATE PASSATA TOMATODO 12 X 490GR",
                           "barquisimeto":  47,
-                          "bolivar":  30
+                          "bolivar":  20
                       },
                       {
                           "zulia":  0,
@@ -693,12 +693,12 @@
                           "um":  "CJ",
                           "andes":  231,
                           "margarita":  200,
-                          "capital":  141,
+                          "capital":  98,
                           "barcelona":  0,
                           "cagua":  548,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  0,
-                          "bolivar":  48
+                          "bolivar":  1
                       },
                       {
                           "zulia":  30,
@@ -706,7 +706,7 @@
                           "um":  "CJ",
                           "andes":  43,
                           "margarita":  12,
-                          "capital":  10,
+                          "capital":  0,
                           "barcelona":  14,
                           "cagua":  330,
                           "descripcion":  "SALSA BOLOGNESA 12 X 490GR",
@@ -732,7 +732,7 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  19,
-                          "capital":  8,
+                          "capital":  0,
                           "barcelona":  0,
                           "cagua":  1130,
                           "descripcion":  "SALSA NAPOLITANA 12X490GR",
@@ -758,7 +758,7 @@
                           "um":  "CJ",
                           "andes":  54,
                           "margarita":  20,
-                          "capital":  94,
+                          "capital":  84,
                           "barcelona":  21,
                           "cagua":  891,
                           "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
@@ -802,7 +802,7 @@
                           "cagua":  184,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  16,
-                          "bolivar":  18
+                          "bolivar":  12
                       },
                       {
                           "zulia":  9,
@@ -828,7 +828,7 @@
                           "cagua":  252,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
                           "barquisimeto":  24,
-                          "bolivar":  20
+                          "bolivar":  18
                       },
                       {
                           "zulia":  5,
@@ -854,7 +854,7 @@
                           "cagua":  254,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                           "barquisimeto":  23,
-                          "bolivar":  20
+                          "bolivar":  17
                       },
                       {
                           "zulia":  34,
@@ -862,12 +862,12 @@
                           "um":  "CJ",
                           "andes":  83,
                           "margarita":  22,
-                          "capital":  25,
+                          "capital":  0,
                           "barcelona":  25,
                           "cagua":  824,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  75,
-                          "bolivar":  56
+                          "bolivar":  11
                       },
                       {
                           "zulia":  32,
@@ -875,12 +875,12 @@
                           "um":  "CJ",
                           "andes":  75,
                           "margarita":  20,
-                          "capital":  36,
+                          "capital":  22,
                           "barcelona":  81,
                           "cagua":  1099,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  79,
-                          "bolivar":  54
+                          "bolivar":  22
                       },
                       {
                           "zulia":  0,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 15:20:46",
+    "ultima_actualizacion":  "10/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6715,5 +6715,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57547
+    "total_general_cajas":  56620
 };
