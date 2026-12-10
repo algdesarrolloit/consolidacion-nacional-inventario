@@ -27,8 +27,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  36177.4,
-                                                              "bidones":  602.96
+                                                              "kg":  36057.4,
+                                                              "bidones":  600.96
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -93,8 +93,8 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  87492.4,
-                          "cajas":  37741
+                          "kg":  87372.4,
+                          "cajas":  37736
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -139,7 +139,7 @@
                           "cajas":  2405
                       }
                   ],
-    "total_general_kg":  87492.4,
+    "total_general_kg":  87372.4,
     "productos":  [
                       {
                           "zulia":  9,
@@ -279,7 +279,7 @@
                           "margarita":  27,
                           "capital":  23,
                           "barcelona":  87,
-                          "cagua":  257,
+                          "cagua":  256,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  41,
                           "bolivar":  36
@@ -292,7 +292,7 @@
                           "margarita":  134,
                           "capital":  83,
                           "barcelona":  180,
-                          "cagua":  3970,
+                          "cagua":  3969,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  220,
                           "bolivar":  95
@@ -331,7 +331,7 @@
                           "margarita":  80,
                           "capital":  33,
                           "barcelona":  181,
-                          "cagua":  584,
+                          "cagua":  583,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  197,
                           "bolivar":  166
@@ -344,7 +344,7 @@
                           "margarita":  122,
                           "capital":  93,
                           "barcelona":  258,
-                          "cagua":  6364,
+                          "cagua":  6363,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  58,
                           "bolivar":  223
@@ -630,7 +630,7 @@
                           "margarita":  84,
                           "capital":  50,
                           "barcelona":  120,
-                          "cagua":  743,
+                          "cagua":  742,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  47,
                           "bolivar":  40
@@ -903,7 +903,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  36177.4,
+                          "cagua":  36057.4,
                           "descripcion":  "ACEITUNAS ENTERAS",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 09:20:58",
+    "ultima_actualizacion":  "10/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -4726,16 +4726,6 @@
                   },
                   {
                       "codigo":  "4MSA017",
-                      "cantidad":  14,
-                      "fecha_fabricacion":  "25-08-2026",
-                      "ubicacion":  "ZULIA",
-                      "lote":  "0827-250826",
-                      "descripcion":  "SALSA DE AJO 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "25-08-2028"
-                  },
-                  {
-                      "codigo":  "4MSA017",
                       "cantidad":  15,
                       "fecha_fabricacion":  "10-09-2026",
                       "ubicacion":  "ZULIA",
@@ -6865,5 +6855,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56272
+    "total_general_cajas":  56267
 };
