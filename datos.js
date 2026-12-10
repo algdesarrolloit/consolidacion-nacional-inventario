@@ -67,8 +67,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  51315,
-                                                              "bidones":  933
+                                                              "kg":  52690,
+                                                              "bidones":  958
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -93,8 +93,8 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  87372.4,
-                          "cajas":  37627
+                          "kg":  88747.4,
+                          "cajas":  37624
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3641
+                          "cajas":  3636
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -139,7 +139,7 @@
                           "cajas":  2405
                       }
                   ],
-    "total_general_kg":  87372.4,
+    "total_general_kg":  88747.4,
     "productos":  [
                       {
                           "zulia":  9,
@@ -149,7 +149,7 @@
                           "margarita":  33,
                           "capital":  33,
                           "barcelona":  47,
-                          "cagua":  298,
+                          "cagua":  297,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  42,
                           "bolivar":  28
@@ -175,7 +175,7 @@
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  40,
-                          "cagua":  983,
+                          "cagua":  982,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  23,
                           "bolivar":  20
@@ -188,7 +188,7 @@
                           "margarita":  1,
                           "capital":  13,
                           "barcelona":  44,
-                          "cagua":  259,
+                          "cagua":  258,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  55,
                           "bolivar":  5
@@ -285,7 +285,7 @@
                           "bolivar":  36
                       },
                       {
-                          "zulia":  95,
+                          "zulia":  94,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  229,
@@ -337,7 +337,7 @@
                           "bolivar":  166
                       },
                       {
-                          "zulia":  369,
+                          "zulia":  366,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  508,
@@ -480,7 +480,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  98,
+                          "zulia":  97,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  62,
@@ -916,13 +916,13 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  51315,
+                          "cagua":  52690,
                           "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                           "barquisimeto":  0,
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 10:50:46",
+    "ultima_actualizacion":  "10/12/2026 11:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -953,6 +953,16 @@
                       "descripcion":  "ACEITUNAS ENTERAS",
                       "um":  "CJ",
                       "fecha_vencimiento":  "31-10-2027"
+                  },
+                  {
+                      "codigo":  "1VEG002",
+                      "cantidad":  1375,
+                      "fecha_fabricacion":  "01-06-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "MP 0628-050926-221",
+                      "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "30-06-2028"
                   },
                   {
                       "codigo":  "1VEG002",
@@ -2056,7 +2066,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  35,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-13112026",
@@ -2596,7 +2606,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  54,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0427-061026",
@@ -3826,7 +3836,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  8,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "20-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-20102026",
@@ -6845,5 +6855,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56138
+    "total_general_cajas":  56130
 };
