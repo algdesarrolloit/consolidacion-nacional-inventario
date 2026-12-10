@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3830
+                          "cajas":  3827
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -122,14 +122,14 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3637
+                          "cajas":  3544
                       },
                       {
                           "almacen":  "BARCELONA",
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2836
+                          "cajas":  2832
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -330,14 +330,14 @@
                           "andes":  429,
                           "margarita":  80,
                           "capital":  33,
-                          "barcelona":  181,
+                          "barcelona":  179,
                           "cagua":  576,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  197,
                           "bolivar":  166
                       },
                       {
-                          "zulia":  366,
+                          "zulia":  316,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  508,
@@ -460,7 +460,7 @@
                           "andes":  63,
                           "margarita":  15,
                           "capital":  84,
-                          "barcelona":  117,
+                          "barcelona":  115,
                           "cagua":  1815,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  59,
@@ -480,7 +480,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  97,
+                          "zulia":  92,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  62,
@@ -506,7 +506,7 @@
                           "bolivar":  31
                       },
                       {
-                          "zulia":  53,
+                          "zulia":  46,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  129,
@@ -519,7 +519,7 @@
                           "bolivar":  46
                       },
                       {
-                          "zulia":  77,
+                          "zulia":  75,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
                           "andes":  189,
@@ -532,7 +532,7 @@
                           "bolivar":  50
                       },
                       {
-                          "zulia":  89,
+                          "zulia":  84,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
@@ -548,7 +548,7 @@
                           "zulia":  45,
                           "codigo":  "4MSA013",
                           "um":  "CJ",
-                          "andes":  39,
+                          "andes":  38,
                           "margarita":  8,
                           "capital":  2,
                           "barcelona":  30,
@@ -561,7 +561,7 @@
                           "zulia":  46,
                           "codigo":  "4MSA015",
                           "um":  "CJ",
-                          "andes":  35,
+                          "andes":  34,
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  2,
@@ -639,7 +639,7 @@
                           "zulia":  14,
                           "codigo":  "4MSU017",
                           "um":  "CJ",
-                          "andes":  28,
+                          "andes":  27,
                           "margarita":  23,
                           "capital":  5,
                           "barcelona":  6,
@@ -688,7 +688,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  87,
+                          "zulia":  86,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  231,
@@ -701,7 +701,7 @@
                           "bolivar":  60
                       },
                       {
-                          "zulia":  36,
+                          "zulia":  34,
                           "codigo":  "4MTO014",
                           "um":  "CJ",
                           "andes":  43,
@@ -727,7 +727,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  43,
+                          "zulia":  41,
                           "codigo":  "4MTO016",
                           "um":  "CJ",
                           "andes":  27,
@@ -779,7 +779,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  4,
+                          "zulia":  3,
                           "codigo":  "4MTO046",
                           "um":  "CJ",
                           "andes":  63,
@@ -805,7 +805,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  10,
+                          "zulia":  9,
                           "codigo":  "4MTO050",
                           "um":  "CJ",
                           "andes":  55,
@@ -831,7 +831,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  6,
+                          "zulia":  5,
                           "codigo":  "4MTO054",
                           "um":  "CJ",
                           "andes":  44,
@@ -857,7 +857,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  73,
+                          "zulia":  63,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
                           "andes":  83,
@@ -870,7 +870,7 @@
                           "bolivar":  80
                       },
                       {
-                          "zulia":  59,
+                          "zulia":  53,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  75,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 11:30:47",
+    "ultima_actualizacion":  "10/12/2026 11:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -5566,7 +5566,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  27,
+                      "cantidad":  26,
                       "fecha_fabricacion":  "30-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0628-300626",
@@ -6855,5 +6855,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56131
+    "total_general_cajas":  56031
 };
