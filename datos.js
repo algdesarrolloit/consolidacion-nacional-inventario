@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3157
+                          "cajas":  3057
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -155,7 +155,7 @@
                           "bolivar":  28
                       },
                       {
-                          "zulia":  39,
+                          "zulia":  37,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
                           "andes":  15,
@@ -220,7 +220,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  7,
+                          "zulia":  6,
                           "codigo":  "4CNA057",
                           "um":  "CJ",
                           "andes":  0,
@@ -272,7 +272,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  105,
+                          "zulia":  100,
                           "codigo":  "4MKE003",
                           "um":  "CJ",
                           "andes":  82,
@@ -285,7 +285,7 @@
                           "bolivar":  36
                       },
                       {
-                          "zulia":  3,
+                          "zulia":  0,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  229,
@@ -324,7 +324,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  454,
+                          "zulia":  449,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
                           "andes":  429,
@@ -337,7 +337,7 @@
                           "bolivar":  166
                       },
                       {
-                          "zulia":  291,
+                          "zulia":  281,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  508,
@@ -376,7 +376,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  176,
+                          "zulia":  175,
                           "codigo":  "4MNA008",
                           "um":  "CJ",
                           "andes":  115,
@@ -402,7 +402,7 @@
                           "bolivar":  117
                       },
                       {
-                          "zulia":  90,
+                          "zulia":  85,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
                           "andes":  105,
@@ -415,7 +415,7 @@
                           "bolivar":  210
                       },
                       {
-                          "zulia":  130,
+                          "zulia":  125,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  37,
@@ -428,7 +428,7 @@
                           "bolivar":  61
                       },
                       {
-                          "zulia":  101,
+                          "zulia":  97,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
                           "andes":  27,
@@ -441,7 +441,7 @@
                           "bolivar":  60
                       },
                       {
-                          "zulia":  43,
+                          "zulia":  41,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
                           "andes":  67,
@@ -454,7 +454,7 @@
                           "bolivar":  66
                       },
                       {
-                          "zulia":  175,
+                          "zulia":  173,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  63,
@@ -467,7 +467,7 @@
                           "bolivar":  117
                       },
                       {
-                          "zulia":  21,
+                          "zulia":  16,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
@@ -480,7 +480,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  83,
+                          "zulia":  82,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  62,
@@ -506,7 +506,7 @@
                           "bolivar":  31
                       },
                       {
-                          "zulia":  31,
+                          "zulia":  26,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  129,
@@ -532,7 +532,7 @@
                           "bolivar":  50
                       },
                       {
-                          "zulia":  61,
+                          "zulia":  53,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
@@ -584,7 +584,7 @@
                           "bolivar":  15
                       },
                       {
-                          "zulia":  112,
+                          "zulia":  109,
                           "codigo":  "4MSU002",
                           "um":  "CJ",
                           "andes":  76,
@@ -597,7 +597,7 @@
                           "bolivar":  67
                       },
                       {
-                          "zulia":  10,
+                          "zulia":  7,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
                           "andes":  31,
@@ -623,7 +623,7 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  24,
+                          "zulia":  19,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  80,
@@ -662,7 +662,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  36,
+                          "zulia":  32,
                           "codigo":  "4MTO011",
                           "um":  "CJ",
                           "andes":  54,
@@ -688,7 +688,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  76,
+                          "zulia":  75,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  231,
@@ -701,7 +701,7 @@
                           "bolivar":  60
                       },
                       {
-                          "zulia":  34,
+                          "zulia":  30,
                           "codigo":  "4MTO014",
                           "um":  "CJ",
                           "andes":  43,
@@ -740,7 +740,7 @@
                           "bolivar":  66
                       },
                       {
-                          "zulia":  67,
+                          "zulia":  66,
                           "codigo":  "4MTO017",
                           "um":  "CJ",
                           "andes":  20,
@@ -753,7 +753,7 @@
                           "bolivar":  13
                       },
                       {
-                          "zulia":  18,
+                          "zulia":  15,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  54,
@@ -857,7 +857,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  43,
+                          "zulia":  34,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
                           "andes":  83,
@@ -870,7 +870,7 @@
                           "bolivar":  80
                       },
                       {
-                          "zulia":  35,
+                          "zulia":  32,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  75,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 13:50:46",
+    "ultima_actualizacion":  "10/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6905,5 +6905,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  58171
+    "total_general_cajas":  58071
 };
