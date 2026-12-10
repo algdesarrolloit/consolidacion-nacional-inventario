@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  87492.4,
-                          "cajas":  37830
+                          "cajas":  37741
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -108,7 +108,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3853
+                          "cajas":  3850
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -145,7 +145,7 @@
                           "zulia":  9,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  25,
+                          "andes":  24,
                           "margarita":  33,
                           "capital":  33,
                           "barcelona":  47,
@@ -158,7 +158,7 @@
                           "zulia":  41,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
-                          "andes":  16,
+                          "andes":  15,
                           "margarita":  8,
                           "capital":  38,
                           "barcelona":  39,
@@ -171,7 +171,7 @@
                           "zulia":  0,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
-                          "andes":  37,
+                          "andes":  36,
                           "margarita":  35,
                           "capital":  0,
                           "barcelona":  40,
@@ -279,7 +279,7 @@
                           "margarita":  27,
                           "capital":  23,
                           "barcelona":  87,
-                          "cagua":  262,
+                          "cagua":  257,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  41,
                           "bolivar":  36
@@ -292,7 +292,7 @@
                           "margarita":  134,
                           "capital":  83,
                           "barcelona":  180,
-                          "cagua":  3980,
+                          "cagua":  3970,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  220,
                           "bolivar":  95
@@ -331,7 +331,7 @@
                           "margarita":  80,
                           "capital":  33,
                           "barcelona":  181,
-                          "cagua":  594,
+                          "cagua":  584,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  197,
                           "bolivar":  166
@@ -344,7 +344,7 @@
                           "margarita":  122,
                           "capital":  93,
                           "barcelona":  258,
-                          "cagua":  6394,
+                          "cagua":  6364,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  58,
                           "bolivar":  223
@@ -370,7 +370,7 @@
                           "margarita":  0,
                           "capital":  20,
                           "barcelona":  2,
-                          "cagua":  66,
+                          "cagua":  64,
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -552,7 +552,7 @@
                           "margarita":  8,
                           "capital":  2,
                           "barcelona":  30,
-                          "cagua":  133,
+                          "cagua":  132,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  32,
                           "bolivar":  15
@@ -565,7 +565,7 @@
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  2,
-                          "cagua":  26,
+                          "cagua":  25,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
                           "barquisimeto":  31,
                           "bolivar":  12
@@ -630,7 +630,7 @@
                           "margarita":  84,
                           "capital":  50,
                           "barcelona":  120,
-                          "cagua":  748,
+                          "cagua":  743,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  47,
                           "bolivar":  40
@@ -864,7 +864,7 @@
                           "margarita":  22,
                           "capital":  40,
                           "barcelona":  80,
-                          "cagua":  842,
+                          "cagua":  827,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  76,
                           "bolivar":  80
@@ -877,7 +877,7 @@
                           "margarita":  20,
                           "capital":  41,
                           "barcelona":  95,
-                          "cagua":  1112,
+                          "cagua":  1102,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  79,
                           "bolivar":  65
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 08:50:46",
+    "ultima_actualizacion":  "10/12/2026 09:20:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -996,7 +996,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  25,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-230526",
@@ -1106,7 +1106,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1186,7 +1186,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  37,
+                      "cantidad":  36,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-200526",
@@ -6865,5 +6865,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56364
+    "total_general_cajas":  56272
 };
