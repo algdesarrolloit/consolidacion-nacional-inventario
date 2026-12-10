@@ -27,8 +27,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  36057.4,
-                                                              "bidones":  600.96
+                                                              "kg":  36177.4,
+                                                              "bidones":  602.96
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -93,8 +93,8 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  87372.4,
-                          "cajas":  35646
+                          "kg":  87492.4,
+                          "cajas":  37830
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -139,7 +139,7 @@
                           "cajas":  2405
                       }
                   ],
-    "total_general_kg":  87372.4,
+    "total_general_kg":  87492.4,
     "productos":  [
                       {
                           "zulia":  9,
@@ -370,7 +370,7 @@
                           "margarita":  0,
                           "capital":  20,
                           "barcelona":  2,
-                          "cagua":  3,
+                          "cagua":  66,
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -422,7 +422,7 @@
                           "margarita":  9,
                           "capital":  62,
                           "barcelona":  129,
-                          "cagua":  567,
+                          "cagua":  1600,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  0,
                           "bolivar":  61
@@ -461,7 +461,7 @@
                           "margarita":  15,
                           "capital":  84,
                           "barcelona":  117,
-                          "cagua":  732,
+                          "cagua":  1820,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  59,
                           "bolivar":  117
@@ -903,7 +903,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  36057.4,
+                          "cagua":  36177.4,
                           "descripcion":  "ACEITUNAS ENTERAS",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 07:20:46",
+    "ultima_actualizacion":  "10/12/2026 07:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2736,6 +2736,16 @@
                   },
                   {
                       "codigo":  "4MMA014",
+                      "cantidad":  63,
+                      "fecha_fabricacion":  "05-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0327-05112026",
+                      "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "05-03-2027"
+                  },
+                  {
+                      "codigo":  "4MMA014",
                       "cantidad":  3,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
@@ -3186,6 +3196,36 @@
                   },
                   {
                       "codigo":  "4MNA011",
+                      "cantidad":  104,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-281126",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  899,
+                      "fecha_fabricacion":  "01-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-011226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  30,
+                      "fecha_fabricacion":  "03-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-031226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "03-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
                       "cantidad":  62,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -3563,6 +3603,36 @@
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "27-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  234,
+                      "fecha_fabricacion":  "01-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-011226",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  254,
+                      "fecha_fabricacion":  "02-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-021226",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  600,
+                      "fecha_fabricacion":  "08-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-081226",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "07-12-2028"
                   },
                   {
                       "codigo":  "4MNA025",
@@ -6795,5 +6865,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54194
+    "total_general_cajas":  56378
 };
