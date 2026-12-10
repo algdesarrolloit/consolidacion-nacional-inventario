@@ -122,7 +122,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3655
+                          "cajas":  3641
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -571,7 +571,7 @@
                           "bolivar":  12
                       },
                       {
-                          "zulia":  59,
+                          "zulia":  45,
                           "codigo":  "4MSA017",
                           "um":  "CJ",
                           "andes":  43,
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 07:50:46",
+    "ultima_actualizacion":  "10/12/2026 08:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6865,5 +6865,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56378
+    "total_general_cajas":  56364
 };
