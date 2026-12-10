@@ -94,7 +94,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  88747.4,
-                          "cajas":  37624
+                          "cajas":  37616
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -422,7 +422,7 @@
                           "margarita":  9,
                           "capital":  62,
                           "barcelona":  99,
-                          "cagua":  1596,
+                          "cagua":  1592,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  0,
                           "bolivar":  61
@@ -461,7 +461,7 @@
                           "margarita":  15,
                           "capital":  84,
                           "barcelona":  57,
-                          "cagua":  1815,
+                          "cagua":  1811,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  59,
                           "bolivar":  117
@@ -922,7 +922,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "10/12/2026 12:20:46",
+    "ultima_actualizacion":  "10/12/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6845,5 +6845,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55296
+    "total_general_cajas":  55288
 };
