@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1201
+                          "cajas":  1181
                       },
                       {
                           "almacen":  "ANDES",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  36,
                           "margarita":  35,
-                          "capital":  28,
+                          "capital":  8,
                           "barcelona":  0,
                           "cagua":  907,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 14:20:47",
+    "ultima_actualizacion":  "11/12/2026 14:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1059,6 +1059,16 @@
                   },
                   {
                       "codigo":  "4BOL001",
+                      "cantidad":  27137,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "MP 1229-071226",
+                      "descripcion":  "BOLSA PARA PAN DE JAMON ALG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
+                  },
+                  {
+                      "codigo":  "4BOL001",
                       "cantidad":  10100,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
@@ -1119,7 +1129,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  43,
+                      "cantidad":  41,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-230526",
@@ -1279,23 +1289,13 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  71,
+                      "cantidad":  70,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-200526",
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  13,
-                      "fecha_fabricacion":  "12-06-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0627-120626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -1319,7 +1319,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  28,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -2719,7 +2719,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  233,
+                      "cantidad":  153,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-191126",
@@ -2829,7 +2829,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  753,
+                      "cantidad":  730,
                       "fecha_fabricacion":  "03-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-031226",
@@ -2949,7 +2949,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  79,
+                      "cantidad":  19,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-231126 NV",
@@ -3409,7 +3409,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  600,
+                      "cantidad":  577,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-081226",
@@ -3979,7 +3979,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  971,
+                      "cantidad":  880,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -6288,5 +6288,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53789
+    "total_general_cajas":  53769
 };
