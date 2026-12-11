@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  101472.4,
-                          "cajas":  38739
+                          "cajas":  40073
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  0,
                           "barcelona":  29,
-                          "cagua":  1016,
+                          "cagua":  1304,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  25,
                           "bolivar":  52
@@ -904,7 +904,7 @@
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  24,
-                          "cagua":  820,
+                          "cagua":  1866,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  68,
                           "bolivar":  0
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 14:50:47",
+    "ultima_actualizacion":  "11/12/2026 15:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3416,6 +3416,16 @@
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "07-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  288,
+                      "fecha_fabricacion":  "10-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-101226",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "10-12-2028"
                   },
                   {
                       "codigo":  "4MNA025",
@@ -6099,6 +6109,16 @@
                   },
                   {
                       "codigo":  "4MVI002",
+                      "cantidad":  1046,
+                      "fecha_fabricacion":  "26-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-261126",
+                      "descripcion":  "VINAGRE 12 X 1000ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "26-11-2028"
+                  },
+                  {
+                      "codigo":  "4MVI002",
                       "cantidad":  8,
                       "fecha_fabricacion":  "22-07-2026",
                       "ubicacion":  "MARGARITA",
@@ -6288,5 +6308,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53769
+    "total_general_cajas":  55103
 };
