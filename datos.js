@@ -27,8 +27,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  36057.4,
-                                                              "bidones":  600.96
+                                                              "kg":  33717.4,
+                                                              "bidones":  561.96
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -67,8 +67,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  52690,
-                                                              "bidones":  958
+                                                              "kg":  52635,
+                                                              "bidones":  957
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -133,15 +133,15 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  103867.4,
-                          "cajas":  39032
+                          "kg":  101472.4,
+                          "cajas":  38739
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1204
+                          "cajas":  1201
                       },
                       {
                           "almacen":  "ANDES",
@@ -179,7 +179,7 @@
                           "cajas":  1671
                       }
                   ],
-    "total_general_kg":  103867.4,
+    "total_general_kg":  101472.4,
     "productos":  [
                       {
                           "zulia":  7,
@@ -189,7 +189,7 @@
                           "margarita":  33,
                           "capital":  32,
                           "barcelona":  32,
-                          "cagua":  271,
+                          "cagua":  269,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  41,
                           "bolivar":  21
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  28,
                           "barcelona":  0,
-                          "cagua":  921,
+                          "cagua":  907,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
                           "bolivar":  13
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  70,
                           "barcelona":  72,
-                          "cagua":  233,
+                          "cagua":  153,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  41
@@ -436,7 +436,7 @@
                           "margarita":  17,
                           "capital":  149,
                           "barcelona":  134,
-                          "cagua":  753,
+                          "cagua":  730,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  25,
                           "bolivar":  43
@@ -449,7 +449,7 @@
                           "margarita":  45,
                           "capital":  198,
                           "barcelona":  102,
-                          "cagua":  79,
+                          "cagua":  19,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  32,
                           "bolivar":  147
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  0,
                           "barcelona":  29,
-                          "cagua":  1039,
+                          "cagua":  1016,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  25,
                           "bolivar":  52
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  971,
+                          "cagua":  880,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -642,7 +642,7 @@
                           "um":  "CJ",
                           "andes":  31,
                           "margarita":  20,
-                          "capital":  3,
+                          "capital":  2,
                           "barcelona":  0,
                           "cagua":  86,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
@@ -707,7 +707,7 @@
                           "um":  "CJ",
                           "andes":  54,
                           "margarita":  34,
-                          "capital":  29,
+                          "capital":  28,
                           "barcelona":  21,
                           "cagua":  2091,
                           "descripcion":  "PURE DE TOMATE PASSATA TOMATODO 12 X 490GR",
@@ -915,7 +915,7 @@
                           "um":  "CJ",
                           "andes":  75,
                           "margarita":  20,
-                          "capital":  22,
+                          "capital":  21,
                           "barcelona":  81,
                           "cagua":  1098,
                           "descripcion":  "VINAGRE 24 X 500ML",
@@ -943,7 +943,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  36057.4,
+                          "cagua":  33717.4,
                           "descripcion":  "ACEITUNAS ENTERAS",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -956,7 +956,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  52690,
+                          "cagua":  52635,
                           "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -975,11 +975,11 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 13:50:47",
+    "ultima_actualizacion":  "11/12/2026 14:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
-                      "cantidad":  4077.4,
+                      "cantidad":  1737.4,
                       "fecha_fabricacion":  "11-11-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0927-111125-396",
@@ -1009,7 +1009,7 @@
                   },
                   {
                       "codigo":  "1VEG002",
-                      "cantidad":  1375,
+                      "cantidad":  1320,
                       "fecha_fabricacion":  "01-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0628-050926-221",
@@ -3979,7 +3979,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  991,
+                      "cantidad":  971,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -4569,7 +4569,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  3,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-30102026",
@@ -4989,7 +4989,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  29,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0828-12082026",
@@ -6229,7 +6229,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  22,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-061026",
@@ -6288,5 +6288,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54085
+    "total_general_cajas":  53789
 };
