@@ -134,14 +134,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  103867.4,
-                          "cajas":  37527
+                          "cajas":  39040
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1326
+                          "cajas":  1306
                       },
                       {
                           "almacen":  "ANDES",
@@ -200,7 +200,7 @@
                           "um":  "CJ",
                           "andes":  15,
                           "margarita":  8,
-                          "capital":  38,
+                          "capital":  28,
                           "barcelona":  36,
                           "cagua":  23,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  26,
                           "margarita":  1,
-                          "capital":  13,
+                          "capital":  3,
                           "barcelona":  30,
                           "cagua":  226,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -540,7 +540,7 @@
                           "margarita":  12,
                           "capital":  0,
                           "barcelona":  103,
-                          "cagua":  1398,
+                          "cagua":  2023,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  44,
                           "bolivar":  31
@@ -670,7 +670,7 @@
                           "margarita":  84,
                           "capital":  18,
                           "barcelona":  93,
-                          "cagua":  725,
+                          "cagua":  1613,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  47,
                           "bolivar":  16
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 09:50:47",
+    "ultima_actualizacion":  "11/12/2026 10:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3799,6 +3799,16 @@
                   },
                   {
                       "codigo":  "4MSA006",
+                      "cantidad":  625,
+                      "fecha_fabricacion":  "09-12-2302",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-09122026",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "09-12-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
                       "cantidad":  2,
                       "fecha_fabricacion":  "30-09-2026",
                       "ubicacion":  "MARGARITA",
@@ -4846,6 +4856,16 @@
                       "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                       "um":  "CJ",
                       "fecha_vencimiento":  "28-11-2027"
+                  },
+                  {
+                      "codigo":  "4MSU015",
+                      "cantidad":  888,
+                      "fecha_fabricacion":  "10-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1227-101226",
+                      "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "10-12-2027"
                   },
                   {
                       "codigo":  "4MSU015",
@@ -6488,5 +6508,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53134
+    "total_general_cajas":  54627
 };
