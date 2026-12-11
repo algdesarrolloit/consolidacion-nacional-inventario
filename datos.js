@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  2431
+                          "cajas":  2008
                       },
                       {
                           "almacen":  "CAGUA",
@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1306
+                          "cajas":  1214
                       },
                       {
                           "almacen":  "ANDES",
@@ -217,7 +217,7 @@
                           "barcelona":  0,
                           "cagua":  921,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  23,
+                          "barquisimeto":  0,
                           "bolivar":  13
                       },
                       {
@@ -230,7 +230,7 @@
                           "barcelona":  30,
                           "cagua":  226,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                          "barquisimeto":  55,
+                          "barquisimeto":  53,
                           "bolivar":  2
                       },
                       {
@@ -295,7 +295,7 @@
                           "barcelona":  0,
                           "cagua":  291,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
-                          "barquisimeto":  53,
+                          "barquisimeto":  52,
                           "bolivar":  0
                       },
                       {
@@ -308,7 +308,7 @@
                           "barcelona":  2,
                           "cagua":  385,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                          "barquisimeto":  45,
+                          "barquisimeto":  24,
                           "bolivar":  49
                       },
                       {
@@ -321,7 +321,7 @@
                           "barcelona":  82,
                           "cagua":  2048,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
-                          "barquisimeto":  41,
+                          "barquisimeto":  20,
                           "bolivar":  19
                       },
                       {
@@ -334,7 +334,7 @@
                           "barcelona":  101,
                           "cagua":  4879,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                          "barquisimeto":  220,
+                          "barquisimeto":  208,
                           "bolivar":  52
                       },
                       {
@@ -347,7 +347,7 @@
                           "barcelona":  39,
                           "cagua":  148,
                           "descripcion":  "SALSA DE TOMATE KETCHUP HOT 24 X 397GR",
-                          "barquisimeto":  52,
+                          "barquisimeto":  50,
                           "bolivar":  22
                       },
                       {
@@ -373,7 +373,7 @@
                           "barcelona":  136,
                           "cagua":  1259,
                           "descripcion":  "MAYONESA 24 X 175GR",
-                          "barquisimeto":  197,
+                          "barquisimeto":  190,
                           "bolivar":  166
                       },
                       {
@@ -386,7 +386,7 @@
                           "barcelona":  217,
                           "cagua":  6322,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                          "barquisimeto":  58,
+                          "barquisimeto":  0,
                           "bolivar":  219
                       },
                       {
@@ -438,7 +438,7 @@
                           "barcelona":  135,
                           "cagua":  753,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
-                          "barquisimeto":  58,
+                          "barquisimeto":  25,
                           "bolivar":  43
                       },
                       {
@@ -460,7 +460,7 @@
                           "um":  "CJ",
                           "andes":  37,
                           "margarita":  9,
-                          "capital":  39,
+                          "capital":  0,
                           "barcelona":  86,
                           "cagua":  1281,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
@@ -477,7 +477,7 @@
                           "barcelona":  125,
                           "cagua":  837,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
-                          "barquisimeto":  176,
+                          "barquisimeto":  126,
                           "bolivar":  42
                       },
                       {
@@ -499,11 +499,11 @@
                           "um":  "CJ",
                           "andes":  63,
                           "margarita":  15,
-                          "capital":  53,
+                          "capital":  0,
                           "barcelona":  29,
                           "cagua":  1039,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
-                          "barquisimeto":  59,
+                          "barquisimeto":  25,
                           "bolivar":  52
                       },
                       {
@@ -516,7 +516,7 @@
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
-                          "barquisimeto":  77,
+                          "barquisimeto":  0,
                           "bolivar":  0
                       },
                       {
@@ -529,7 +529,7 @@
                           "barcelona":  63,
                           "cagua":  288,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
-                          "barquisimeto":  11,
+                          "barquisimeto":  0,
                           "bolivar":  50
                       },
                       {
@@ -542,7 +542,7 @@
                           "barcelona":  103,
                           "cagua":  2023,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
-                          "barquisimeto":  44,
+                          "barquisimeto":  37,
                           "bolivar":  31
                       },
                       {
@@ -555,7 +555,7 @@
                           "barcelona":  97,
                           "cagua":  1016,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
-                          "barquisimeto":  31,
+                          "barquisimeto":  24,
                           "bolivar":  46
                       },
                       {
@@ -568,7 +568,7 @@
                           "barcelona":  33,
                           "cagua":  545,
                           "descripcion":  "SALSA PICANTE 24 X 150 CC",
-                          "barquisimeto":  27,
+                          "barquisimeto":  21,
                           "bolivar":  49
                       },
                       {
@@ -581,7 +581,7 @@
                           "barcelona":  0,
                           "cagua":  971,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                          "barquisimeto":  4,
+                          "barquisimeto":  0,
                           "bolivar":  0
                       },
                       {
@@ -594,7 +594,7 @@
                           "barcelona":  0,
                           "cagua":  132,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                          "barquisimeto":  32,
+                          "barquisimeto":  31,
                           "bolivar":  15
                       },
                       {
@@ -607,7 +607,7 @@
                           "barcelona":  0,
                           "cagua":  25,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                          "barquisimeto":  31,
+                          "barquisimeto":  28,
                           "bolivar":  12
                       },
                       {
@@ -620,7 +620,7 @@
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
-                          "barquisimeto":  12,
+                          "barquisimeto":  10,
                           "bolivar":  15
                       },
                       {
@@ -633,7 +633,7 @@
                           "barcelona":  7,
                           "cagua":  1725,
                           "descripcion":  "SALSA BARBECUE 24 X 198 GR",
-                          "barquisimeto":  46,
+                          "barquisimeto":  41,
                           "bolivar":  64
                       },
                       {
@@ -646,7 +646,7 @@
                           "barcelona":  1,
                           "cagua":  86,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
-                          "barquisimeto":  29,
+                          "barquisimeto":  27,
                           "bolivar":  0
                       },
                       {
@@ -672,7 +672,7 @@
                           "barcelona":  93,
                           "cagua":  1613,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
-                          "barquisimeto":  47,
+                          "barquisimeto":  43,
                           "bolivar":  16
                       },
                       {
@@ -711,7 +711,7 @@
                           "barcelona":  22,
                           "cagua":  2091,
                           "descripcion":  "PURE DE TOMATE PASSATA TOMATODO 12 X 490GR",
-                          "barquisimeto":  47,
+                          "barquisimeto":  46,
                           "bolivar":  18
                       },
                       {
@@ -750,7 +750,7 @@
                           "barcelona":  14,
                           "cagua":  327,
                           "descripcion":  "SALSA BOLOGNESA 12 X 490GR",
-                          "barquisimeto":  38,
+                          "barquisimeto":  37,
                           "bolivar":  31
                       },
                       {
@@ -763,7 +763,7 @@
                           "barcelona":  5,
                           "cagua":  0,
                           "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
-                          "barquisimeto":  3,
+                          "barquisimeto":  2,
                           "bolivar":  0
                       },
                       {
@@ -776,7 +776,7 @@
                           "barcelona":  0,
                           "cagua":  1129,
                           "descripcion":  "SALSA NAPOLITANA 12X490GR",
-                          "barquisimeto":  59,
+                          "barquisimeto":  53,
                           "bolivar":  65
                       },
                       {
@@ -789,7 +789,7 @@
                           "barcelona":  5,
                           "cagua":  563,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
-                          "barquisimeto":  42,
+                          "barquisimeto":  38,
                           "bolivar":  12
                       },
                       {
@@ -802,7 +802,7 @@
                           "barcelona":  21,
                           "cagua":  890,
                           "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
-                          "barquisimeto":  64,
+                          "barquisimeto":  62,
                           "bolivar":  54
                       },
                       {
@@ -906,7 +906,7 @@
                           "barcelona":  25,
                           "cagua":  820,
                           "descripcion":  "VINAGRE 12 X 1000ML",
-                          "barquisimeto":  75,
+                          "barquisimeto":  68,
                           "bolivar":  0
                       },
                       {
@@ -919,7 +919,7 @@
                           "barcelona":  81,
                           "cagua":  1098,
                           "descripcion":  "VINAGRE 24 X 500ML",
-                          "barquisimeto":  79,
+                          "barquisimeto":  72,
                           "bolivar":  14
                       },
                       {
@@ -932,7 +932,7 @@
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "VINAGRE 4 X 3.785 L",
-                          "barquisimeto":  9,
+                          "barquisimeto":  8,
                           "bolivar":  0
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 10:50:47",
+    "ultima_actualizacion":  "11/12/2026 11:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1229,7 +1229,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  38,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1419,7 +1419,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  13,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -6508,5 +6508,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54619
+    "total_general_cajas":  54104
 };
