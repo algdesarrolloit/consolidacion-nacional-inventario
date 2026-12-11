@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 12:20:47",
+    "ultima_actualizacion":  "11/12/2026 12:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1229,7 +1229,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  28,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1319,7 +1319,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  29,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -1392,16 +1392,6 @@
                       "cantidad":  226,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
                       "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                       "um":  "CJ",
