@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  101472.4,
-                          "cajas":  40073
+                          "cajas":  43573
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3822
+                          "cajas":  3788
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  880,
+                          "cagua":  1720,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -601,7 +601,7 @@
                           "zulia":  46,
                           "codigo":  "4MSA015",
                           "um":  "CJ",
-                          "andes":  34,
+                          "andes":  0,
                           "margarita":  33,
                           "capital":  9,
                           "barcelona":  0,
@@ -657,7 +657,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  307,
+                          "cagua":  2967,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 15:20:47",
+    "ultima_actualizacion":  "11/12/2026 15:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3989,6 +3989,16 @@
                   },
                   {
                       "codigo":  "4MSA009",
+                      "cantidad":  840,
+                      "fecha_fabricacion":  "20-10-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1028-201026",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-10-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
                       "cantidad":  880,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAGUA",
@@ -4166,36 +4176,6 @@
                       "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                       "um":  "CJ",
                       "fecha_vencimiento":  "08-10-2027"
-                  },
-                  {
-                      "codigo":  "4MSA015",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "14-01-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0127-14012026",
-                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-01-2027"
-                  },
-                  {
-                      "codigo":  "4MSA015",
-                      "cantidad":  18,
-                      "fecha_fabricacion":  "19-02-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0227-19022026",
-                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "19-02-2027"
-                  },
-                  {
-                      "codigo":  "4MSA015",
-                      "cantidad":  13,
-                      "fecha_fabricacion":  "02-10-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1027-021026",
-                      "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "02-10-2027"
                   },
                   {
                       "codigo":  "4MSA015",
@@ -4616,6 +4596,16 @@
                       "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-04-2027"
+                  },
+                  {
+                      "codigo":  "4MSU014",
+                      "cantidad":  2660,
+                      "fecha_fabricacion":  "20-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "E-0527-201126",
+                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-05-2027"
                   },
                   {
                       "codigo":  "4MSU015",
@@ -6308,5 +6298,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  55103
+    "total_general_cajas":  58569
 };
