@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  103867.4,
-                          "cajas":  39040
+                          "cajas":  39032
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  29,
                           "barcelona":  0,
-                          "cagua":  925,
+                          "cagua":  921,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  23,
                           "bolivar":  13
@@ -254,7 +254,7 @@
                           "margarita":  0,
                           "capital":  5,
                           "barcelona":  1,
-                          "cagua":  14,
+                          "cagua":  10,
                           "descripcion":  "GALLETAS WAFER RELLENA  FRESA BAUDUCCO 12X14X30GR",
                           "barquisimeto":  4,
                           "bolivar":  0
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "11/12/2026 10:20:47",
+    "ultima_actualizacion":  "11/12/2026 10:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1319,7 +1319,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  626,
+                      "cantidad":  622,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1499,7 +1499,7 @@
                   },
                   {
                       "codigo":  "4CNA026",
-                      "cantidad":  14,
+                      "cantidad":  10,
                       "fecha_fabricacion":  "09-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-090626",
@@ -6508,5 +6508,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  54627
+    "total_general_cajas":  54619
 };
