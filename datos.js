@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "13/12/2026 15:20:57",
+    "ultima_actualizacion":  "13/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
