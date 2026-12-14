@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3453
+                          "cajas":  3431
                       },
                       {
                           "almacen":  "CAGUA",
@@ -451,7 +451,7 @@
                           "barcelona":  100,
                           "cagua":  19,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
-                          "barquisimeto":  27,
+                          "barquisimeto":  25,
                           "bolivar":  147
                       },
                       {
@@ -581,7 +581,7 @@
                           "barcelona":  0,
                           "cagua":  1360,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                          "barquisimeto":  118,
+                          "barquisimeto":  98,
                           "bolivar":  0
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 14:20:46",
+    "ultima_actualizacion":  "14/12/2026 14:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6648,5 +6648,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56238
+    "total_general_cajas":  56216
 };
