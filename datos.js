@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3677
+                          "cajas":  3673
                       },
                       {
                           "almacen":  "CAGUA",
@@ -464,7 +464,7 @@
                           "barcelona":  86,
                           "cagua":  1047,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                          "barquisimeto":  117,
+                          "barquisimeto":  113,
                           "bolivar":  9
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 09:20:46",
+    "ultima_actualizacion":  "14/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6618,5 +6618,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57147
+    "total_general_cajas":  57143
 };
