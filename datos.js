@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3595
+                          "cajas":  3453
                       },
                       {
                           "almacen":  "CAGUA",
@@ -191,7 +191,7 @@
                           "barcelona":  32,
                           "cagua":  229,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                          "barquisimeto":  41,
+                          "barquisimeto":  31,
                           "bolivar":  21
                       },
                       {
@@ -204,7 +204,7 @@
                           "barcelona":  36,
                           "cagua":  23,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                          "barquisimeto":  84,
+                          "barquisimeto":  74,
                           "bolivar":  40
                       },
                       {
@@ -217,7 +217,7 @@
                           "barcelona":  0,
                           "cagua":  527,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  90,
+                          "barquisimeto":  50,
                           "bolivar":  13
                       },
                       {
@@ -230,7 +230,7 @@
                           "barcelona":  30,
                           "cagua":  186,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                          "barquisimeto":  53,
+                          "barquisimeto":  23,
                           "bolivar":  2
                       },
                       {
@@ -334,7 +334,7 @@
                           "barcelona":  90,
                           "cagua":  4519,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                          "barquisimeto":  329,
+                          "barquisimeto":  299,
                           "bolivar":  52
                       },
                       {
@@ -347,7 +347,7 @@
                           "barcelona":  39,
                           "cagua":  148,
                           "descripcion":  "SALSA DE TOMATE KETCHUP HOT 24 X 397GR",
-                          "barquisimeto":  50,
+                          "barquisimeto":  49,
                           "bolivar":  22
                       },
                       {
@@ -386,7 +386,7 @@
                           "barcelona":  206,
                           "cagua":  5272,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                          "barquisimeto":  618,
+                          "barquisimeto":  603,
                           "bolivar":  219
                       },
                       {
@@ -451,7 +451,7 @@
                           "barcelona":  100,
                           "cagua":  19,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
-                          "barquisimeto":  32,
+                          "barquisimeto":  27,
                           "bolivar":  147
                       },
                       {
@@ -646,7 +646,7 @@
                           "barcelona":  0,
                           "cagua":  66,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
-                          "barquisimeto":  27,
+                          "barquisimeto":  26,
                           "bolivar":  0
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 13:50:46",
+    "ultima_actualizacion":  "14/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6648,5 +6648,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56380
+    "total_general_cajas":  56238
 };
