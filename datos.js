@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 15:50:46",
+    "ultima_actualizacion":  "14/12/2026 16:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2049,7 +2049,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  120,
+                      "cantidad":  103,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-02122026",
@@ -2599,7 +2599,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  208,
+                      "cantidad":  102,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-26112026",
@@ -3499,7 +3499,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  42,
+                      "cantidad":  41,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-1128-03112026",
@@ -3759,7 +3759,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  120,
+                      "cantidad":  105,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -3889,7 +3889,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  120,
+                      "cantidad":  101,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-021226",
@@ -4259,7 +4259,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  225,
+                      "cantidad":  103,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -4879,7 +4879,7 @@
                   },
                   {
                       "codigo":  "4MSU014",
-                      "cantidad":  120,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0427-061026",
@@ -6189,7 +6189,7 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  20,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-301126",
@@ -6339,7 +6339,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  20,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-301126",
