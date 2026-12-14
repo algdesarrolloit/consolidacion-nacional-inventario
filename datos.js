@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2420
+                          "cajas":  2431
                       },
                       {
                           "almacen":  "ANDES",
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  1,
-                          "capital":  28,
+                          "capital":  29,
                           "barcelona":  30,
                           "cagua":  186,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -577,7 +577,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  50,
+                          "capital":  60,
                           "barcelona":  0,
                           "cagua":  1360,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 16:50:47",
+    "ultima_actualizacion":  "14/12/2026 17:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1409,7 +1409,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  28,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -4309,6 +4309,16 @@
                   },
                   {
                       "codigo":  "4MSA009",
+                      "cantidad":  10,
+                      "fecha_fabricacion":  "16-10-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1028-16102026",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-10-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
                       "cantidad":  50,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAPITAL",
@@ -6698,5 +6708,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56219
+    "total_general_cajas":  56230
 };
