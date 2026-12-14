@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3788
+                          "cajas":  3648
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3941
+                          "cajas":  3859
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -198,7 +198,7 @@
                           "zulia":  36,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
-                          "andes":  15,
+                          "andes":  13,
                           "margarita":  8,
                           "capital":  22,
                           "barcelona":  36,
@@ -208,7 +208,7 @@
                           "bolivar":  40
                       },
                       {
-                          "zulia":  90,
+                          "zulia":  51,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  36,
@@ -224,7 +224,7 @@
                           "zulia":  26,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
-                          "andes":  26,
+                          "andes":  24,
                           "margarita":  1,
                           "capital":  40,
                           "barcelona":  30,
@@ -325,10 +325,10 @@
                           "bolivar":  19
                       },
                       {
-                          "zulia":  120,
+                          "zulia":  82,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  229,
+                          "andes":  224,
                           "margarita":  134,
                           "capital":  120,
                           "barcelona":  100,
@@ -367,7 +367,7 @@
                           "zulia":  449,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
-                          "andes":  429,
+                          "andes":  424,
                           "margarita":  80,
                           "capital":  117,
                           "barcelona":  136,
@@ -403,7 +403,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  20,
+                          "zulia":  17,
                           "codigo":  "4MMA014",
                           "um":  "CJ",
                           "andes":  0,
@@ -445,7 +445,7 @@
                           "zulia":  72,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
-                          "andes":  105,
+                          "andes":  85,
                           "margarita":  45,
                           "capital":  198,
                           "barcelona":  102,
@@ -458,7 +458,7 @@
                           "zulia":  115,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  37,
+                          "andes":  17,
                           "margarita":  9,
                           "capital":  117,
                           "barcelona":  86,
@@ -497,7 +497,7 @@
                           "zulia":  171,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  63,
+                          "andes":  23,
                           "margarita":  15,
                           "capital":  117,
                           "barcelona":  29,
@@ -549,7 +549,7 @@
                           "zulia":  146,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
-                          "andes":  129,
+                          "andes":  124,
                           "margarita":  40,
                           "capital":  140,
                           "barcelona":  97,
@@ -637,7 +637,7 @@
                           "bolivar":  64
                       },
                       {
-                          "zulia":  20,
+                          "zulia":  18,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
                           "andes":  31,
@@ -666,7 +666,7 @@
                           "zulia":  139,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
-                          "andes":  80,
+                          "andes":  75,
                           "margarita":  84,
                           "capital":  18,
                           "barcelona":  93,
@@ -679,7 +679,7 @@
                           "zulia":  14,
                           "codigo":  "4MSU017",
                           "um":  "CJ",
-                          "andes":  27,
+                          "andes":  25,
                           "margarita":  23,
                           "capital":  5,
                           "barcelona":  6,
@@ -731,7 +731,7 @@
                           "zulia":  71,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
-                          "andes":  231,
+                          "andes":  214,
                           "margarita":  200,
                           "capital":  98,
                           "barcelona":  0,
@@ -900,7 +900,7 @@
                           "zulia":  54,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
-                          "andes":  83,
+                          "andes":  78,
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  24,
@@ -913,7 +913,7 @@
                           "zulia":  52,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
-                          "andes":  75,
+                          "andes":  70,
                           "margarita":  20,
                           "capital":  21,
                           "barcelona":  81,
@@ -926,7 +926,7 @@
                           "zulia":  0,
                           "codigo":  "4MVI006",
                           "um":  "CJ",
-                          "andes":  7,
+                          "andes":  0,
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 08:50:46",
+    "ultima_actualizacion":  "14/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1189,7 +1189,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  15,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1369,7 +1369,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  26,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-31052026",
@@ -1939,7 +1939,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  49,
+                      "cantidad":  44,
                       "fecha_fabricacion":  "29-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-291026",
@@ -2299,7 +2299,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  78,
+                      "cantidad":  73,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-181126",
@@ -3059,7 +3059,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  105,
+                      "cantidad":  85,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-20112026",
@@ -3139,7 +3139,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  37,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-28112026NV",
@@ -3519,7 +3519,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  63,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-26112026 NV",
@@ -3939,7 +3939,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  129,
+                      "cantidad":  124,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -4879,7 +4879,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  80,
+                      "cantidad":  75,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-121126",
@@ -4989,7 +4989,7 @@
                   },
                   {
                       "codigo":  "4MSU017",
-                      "cantidad":  7,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "15-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1027-151026",
@@ -5329,7 +5329,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  85,
+                      "cantidad":  68,
                       "fecha_fabricacion":  "19-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-19082026",
@@ -6329,7 +6329,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  83,
+                      "cantidad":  78,
                       "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-250926",
@@ -6469,7 +6469,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  75,
+                      "cantidad":  70,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-081026",
@@ -6609,16 +6609,6 @@
                   },
                   {
                       "codigo":  "4MVI006",
-                      "cantidad":  7,
-                      "fecha_fabricacion":  "18-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1128-181126",
-                      "descripcion":  "VINAGRE 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-11-2028"
-                  },
-                  {
-                      "codigo":  "4MVI006",
                       "cantidad":  8,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -6628,5 +6618,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57369
+    "total_general_cajas":  57147
 };
