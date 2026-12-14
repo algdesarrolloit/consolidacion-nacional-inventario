@@ -107,8 +107,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  15120,
-                                                              "bidones":  84
+                                                              "kg":  10800,
+                                                              "bidones":  60
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -133,7 +133,7 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  101472.4,
+                          "kg":  97152.4,
                           "cajas":  38031
                       },
                       {
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3871
+                          "cajas":  3872
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -179,7 +179,7 @@
                           "cajas":  1671
                       }
                   ],
-    "total_general_kg":  101472.4,
+    "total_general_kg":  97152.4,
     "productos":  [
                       {
                           "zulia":  48,
@@ -572,7 +572,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  53,
+                          "zulia":  54,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
@@ -969,13 +969,13 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  15120,
+                          "cagua":  10800,
                           "descripcion":  "ALCAPARRAS",
                           "barquisimeto":  0,
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 11:50:47",
+    "ultima_actualizacion":  "14/12/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1049,7 +1049,7 @@
                   },
                   {
                       "codigo":  "1VEG003",
-                      "cantidad":  15120,
+                      "cantidad":  10800,
                       "fecha_fabricacion":  "10-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0929-100926-316",
@@ -4269,7 +4269,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  53,
+                      "cantidad":  54,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-24112026",
@@ -6648,5 +6648,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56440
+    "total_general_cajas":  56441
 };
