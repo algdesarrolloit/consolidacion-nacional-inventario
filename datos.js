@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3548
+                          "cajas":  3595
                       },
                       {
                           "almacen":  "CAGUA",
@@ -334,7 +334,7 @@
                           "barcelona":  100,
                           "cagua":  4519,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                          "barquisimeto":  328,
+                          "barquisimeto":  329,
                           "bolivar":  52
                       },
                       {
@@ -737,7 +737,7 @@
                           "barcelona":  0,
                           "cagua":  426,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
-                          "barquisimeto":  80,
+                          "barquisimeto":  126,
                           "bolivar":  1
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 11:20:46",
+    "ultima_actualizacion":  "14/12/2026 11:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1279,7 +1279,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  70,
+                      "cantidad":  60,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-200526",
@@ -1989,7 +1989,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  4,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-131126",
@@ -2519,7 +2519,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  630,
+                      "cantidad":  618,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-26112026",
@@ -2669,7 +2669,7 @@
                   },
                   {
                       "codigo":  "4MMA011",
-                      "cantidad":  24,
+                      "cantidad":  19,
                       "fecha_fabricacion":  "05-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0327-05112026",
@@ -3169,7 +3169,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  117,
+                      "cantidad":  57,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-28112026NV",
@@ -4229,7 +4229,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  120,
+                      "cantidad":  118,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-24112026",
@@ -5369,7 +5369,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  52,
+                      "cantidad":  12,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-17112026",
@@ -5386,6 +5386,16 @@
                       "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "24-11-2028"
+                  },
+                  {
+                      "codigo":  "4MTO013",
+                      "cantidad":  46,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "2026",
+                      "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MTO013",
@@ -6638,5 +6648,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56393
+    "total_general_cajas":  56440
 };
