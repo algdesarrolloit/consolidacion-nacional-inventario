@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3673
+                          "cajas":  3548
                       },
                       {
                           "almacen":  "CAGUA",
@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3648
+                          "cajas":  3540
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -217,7 +217,7 @@
                           "barcelona":  0,
                           "cagua":  517,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  100,
+                          "barquisimeto":  90,
                           "bolivar":  13
                       },
                       {
@@ -302,7 +302,7 @@
                           "zulia":  39,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  59,
+                          "andes":  39,
                           "margarita":  7,
                           "capital":  5,
                           "barcelona":  2,
@@ -380,13 +380,13 @@
                           "zulia":  491,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  508,
+                          "andes":  428,
                           "margarita":  122,
                           "capital":  210,
                           "barcelona":  216,
                           "cagua":  5272,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                          "barquisimeto":  630,
+                          "barquisimeto":  618,
                           "bolivar":  219
                       },
                       {
@@ -399,7 +399,7 @@
                           "barcelona":  10,
                           "cagua":  47,
                           "descripcion":  "MAYONESA 4 X 3.35 KG",
-                          "barquisimeto":  24,
+                          "barquisimeto":  19,
                           "bolivar":  20
                       },
                       {
@@ -464,7 +464,7 @@
                           "barcelona":  86,
                           "cagua":  1047,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                          "barquisimeto":  113,
+                          "barquisimeto":  57,
                           "bolivar":  9
                       },
                       {
@@ -497,7 +497,7 @@
                           "zulia":  171,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  23,
+                          "andes":  15,
                           "margarita":  15,
                           "capital":  117,
                           "barcelona":  29,
@@ -581,7 +581,7 @@
                           "barcelona":  0,
                           "cagua":  1360,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                          "barquisimeto":  120,
+                          "barquisimeto":  118,
                           "bolivar":  0
                       },
                       {
@@ -737,7 +737,7 @@
                           "barcelona":  0,
                           "cagua":  426,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
-                          "barquisimeto":  120,
+                          "barquisimeto":  80,
                           "bolivar":  1
                       },
                       {
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 09:50:46",
+    "ultima_actualizacion":  "14/12/2026 10:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1729,7 +1729,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  59,
+                      "cantidad":  39,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0328-140326",
@@ -2459,7 +2459,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  403,
+                      "cantidad":  323,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-20112026NV",
@@ -6618,5 +6618,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  57143
+    "total_general_cajas":  56910
 };
