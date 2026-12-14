@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2932
+                          "cajas":  2399
                       },
                       {
                           "almacen":  "ANDES",
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  1,
-                          "capital":  40,
+                          "capital":  28,
                           "barcelona":  30,
                           "cagua":  186,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -330,7 +330,7 @@
                           "um":  "CJ",
                           "andes":  224,
                           "margarita":  134,
-                          "capital":  118,
+                          "capital":  103,
                           "barcelona":  100,
                           "cagua":  4519,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
@@ -382,7 +382,7 @@
                           "um":  "CJ",
                           "andes":  428,
                           "margarita":  122,
-                          "capital":  206,
+                          "capital":  104,
                           "barcelona":  216,
                           "cagua":  5272,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
@@ -460,7 +460,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  9,
-                          "capital":  117,
+                          "capital":  56,
                           "barcelona":  86,
                           "cagua":  1047,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
@@ -499,7 +499,7 @@
                           "um":  "CJ",
                           "andes":  15,
                           "margarita":  15,
-                          "capital":  117,
+                          "capital":  90,
                           "barcelona":  29,
                           "cagua":  1093,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -525,7 +525,7 @@
                           "um":  "CJ",
                           "andes":  62,
                           "margarita":  30,
-                          "capital":  120,
+                          "capital":  98,
                           "barcelona":  63,
                           "cagua":  108,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
@@ -538,7 +538,7 @@
                           "um":  "CJ",
                           "andes":  80,
                           "margarita":  12,
-                          "capital":  120,
+                          "capital":  91,
                           "barcelona":  103,
                           "cagua":  1243,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
@@ -577,7 +577,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  213,
+                          "capital":  48,
                           "barcelona":  0,
                           "cagua":  1360,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
@@ -655,7 +655,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  120,
+                          "capital":  20,
                           "barcelona":  0,
                           "cagua":  2847,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 10:50:46",
+    "ultima_actualizacion":  "14/12/2026 11:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6638,5 +6638,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56926
+    "total_general_cajas":  56393
 };
