@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2397
+                          "cajas":  2420
                       },
                       {
                           "almacen":  "ANDES",
@@ -382,7 +382,7 @@
                           "um":  "CJ",
                           "andes":  428,
                           "margarita":  122,
-                          "capital":  102,
+                          "capital":  107,
                           "barcelona":  206,
                           "cagua":  5272,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
@@ -421,7 +421,7 @@
                           "um":  "CJ",
                           "andes":  115,
                           "margarita":  24,
-                          "capital":  70,
+                          "capital":  71,
                           "barcelona":  70,
                           "cagua":  153,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
@@ -434,7 +434,7 @@
                           "um":  "CJ",
                           "andes":  177,
                           "margarita":  17,
-                          "capital":  149,
+                          "capital":  150,
                           "barcelona":  132,
                           "cagua":  636,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
@@ -447,7 +447,7 @@
                           "um":  "CJ",
                           "andes":  85,
                           "margarita":  45,
-                          "capital":  198,
+                          "capital":  199,
                           "barcelona":  100,
                           "cagua":  19,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -460,7 +460,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  9,
-                          "capital":  56,
+                          "capital":  57,
                           "barcelona":  84,
                           "cagua":  1047,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
@@ -473,7 +473,7 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  13,
-                          "capital":  64,
+                          "capital":  65,
                           "barcelona":  125,
                           "cagua":  828,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
@@ -486,7 +486,7 @@
                           "um":  "CJ",
                           "andes":  67,
                           "margarita":  16,
-                          "capital":  41,
+                          "capital":  42,
                           "barcelona":  67,
                           "cagua":  284,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
@@ -499,7 +499,7 @@
                           "um":  "CJ",
                           "andes":  15,
                           "margarita":  15,
-                          "capital":  90,
+                          "capital":  91,
                           "barcelona":  27,
                           "cagua":  1088,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -512,7 +512,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  13,
-                          "capital":  23,
+                          "capital":  24,
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
@@ -525,7 +525,7 @@
                           "um":  "CJ",
                           "andes":  62,
                           "margarita":  30,
-                          "capital":  98,
+                          "capital":  100,
                           "barcelona":  61,
                           "cagua":  108,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
@@ -538,7 +538,7 @@
                           "um":  "CJ",
                           "andes":  80,
                           "margarita":  12,
-                          "capital":  91,
+                          "capital":  93,
                           "barcelona":  101,
                           "cagua":  1243,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
@@ -551,7 +551,7 @@
                           "um":  "CJ",
                           "andes":  124,
                           "margarita":  40,
-                          "capital":  140,
+                          "capital":  142,
                           "barcelona":  95,
                           "cagua":  116,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
@@ -577,7 +577,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  48,
+                          "capital":  50,
                           "barcelona":  0,
                           "cagua":  1360,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
@@ -915,7 +915,7 @@
                           "um":  "CJ",
                           "andes":  70,
                           "margarita":  20,
-                          "capital":  21,
+                          "capital":  23,
                           "barcelona":  76,
                           "cagua":  1078,
                           "descripcion":  "VINAGRE 24 X 500ML",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 16:20:46",
+    "ultima_actualizacion":  "14/12/2026 16:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1099,23 +1099,13 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  41,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0627-150626",
                       "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA016",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "01-01-1900",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "2026",
-                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4CNA016",
@@ -1209,7 +1199,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  88,
+                      "cantidad":  78,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-31052026",
@@ -1279,23 +1269,13 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  60,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "20-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-200526",
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  30,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -1399,7 +1379,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  53,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-31052026",
@@ -1429,7 +1409,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  40,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1979,7 +1959,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  204,
+                      "cantidad":  174,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-111126",
@@ -2119,7 +2099,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  50,
+                      "cantidad":  49,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0728-300726",
@@ -2519,7 +2499,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  618,
+                      "cantidad":  603,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-26112026",
@@ -2596,6 +2576,16 @@
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "02-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  5,
+                      "fecha_fabricacion":  "28-10-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "0427-28102026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-04-2027"
                   },
                   {
                       "codigo":  "4MMA006",
@@ -2879,6 +2869,16 @@
                   },
                   {
                       "codigo":  "4MNA008",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "18-06-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "0628-180626",
+                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-06-2028"
+                  },
+                  {
+                      "codigo":  "4MNA008",
                       "cantidad":  44,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
@@ -2999,7 +2999,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  85,
+                      "cantidad":  86,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -3089,7 +3089,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  35,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-171126",
@@ -3116,6 +3116,16 @@
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "23-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA010",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "16-10-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1028-161026",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-10-2028"
                   },
                   {
                       "codigo":  "4MNA010",
@@ -3229,7 +3239,17 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  117,
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "13-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-131126",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "13-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  56,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-28112026NV",
@@ -3359,7 +3379,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  8,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0628-180626",
@@ -3499,7 +3519,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  41,
+                      "cantidad":  42,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-1128-03112026",
@@ -3619,7 +3639,17 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  117,
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "25-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-251126 NV",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "25-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  90,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-081226",
@@ -3659,7 +3689,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  23,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -3759,7 +3789,17 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  105,
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "18-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-18112026",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  98,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -3889,7 +3929,17 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  101,
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "22-10-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1028-22102026",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-10-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
+                      "cantidad":  91,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-021226",
@@ -4009,7 +4059,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  20,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-09112026",
@@ -4229,7 +4279,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  118,
+                      "cantidad":  98,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-24112026",
@@ -4259,7 +4309,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  103,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -4789,7 +4839,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  27,
+                      "cantidad":  26,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0928-18092026",
@@ -6589,7 +6639,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  21,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-061026",
@@ -6648,5 +6698,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56196
+    "total_general_cajas":  56219
 };
