@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  97152.4,
-                          "cajas":  38031
+                          "cajas":  38011
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  208,
                           "barcelona":  0,
-                          "cagua":  527,
+                          "cagua":  521,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  50,
                           "bolivar":  13
@@ -475,7 +475,7 @@
                           "margarita":  13,
                           "capital":  64,
                           "barcelona":  125,
-                          "cagua":  837,
+                          "cagua":  828,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  126,
                           "bolivar":  42
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  90,
                           "barcelona":  27,
-                          "cagua":  1093,
+                          "cagua":  1088,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  142,
                           "bolivar":  52
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "14/12/2026 15:20:46",
+    "ultima_actualizacion":  "14/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1319,7 +1319,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  302,
+                      "cantidad":  296,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -3339,7 +3339,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  247,
+                      "cantidad":  238,
                       "fecha_fabricacion":  "02-12-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-021225",
@@ -3599,7 +3599,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  366,
+                      "cantidad":  361,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-081226",
@@ -4259,7 +4259,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  229,
+                      "cantidad":  225,
                       "fecha_fabricacion":  "01-01-1900",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-24112026",
@@ -6648,5 +6648,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56216
+    "total_general_cajas":  56196
 };
