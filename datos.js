@@ -169,7 +169,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2647
+                          "cajas":  2661
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -331,7 +331,7 @@
                           "andes":  219,
                           "margarita":  134,
                           "capital":  88,
-                          "barcelona":  261,
+                          "barcelona":  262,
                           "cagua":  3697,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  41,
@@ -500,7 +500,7 @@
                           "andes":  0,
                           "margarita":  15,
                           "capital":  0,
-                          "barcelona":  57,
+                          "barcelona":  59,
                           "cagua":  482,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  62,
@@ -552,7 +552,7 @@
                           "andes":  124,
                           "margarita":  40,
                           "capital":  142,
-                          "barcelona":  92,
+                          "barcelona":  93,
                           "cagua":  604,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  78,
@@ -591,7 +591,7 @@
                           "andes":  38,
                           "margarita":  8,
                           "capital":  2,
-                          "barcelona":  20,
+                          "barcelona":  21,
                           "cagua":  112,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  26,
@@ -734,7 +734,7 @@
                           "andes":  214,
                           "margarita":  200,
                           "capital":  98,
-                          "barcelona":  60,
+                          "barcelona":  66,
                           "cagua":  82,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  124,
@@ -825,7 +825,7 @@
                           "andes":  63,
                           "margarita":  10,
                           "capital":  6,
-                          "barcelona":  16,
+                          "barcelona":  17,
                           "cagua":  29,
                           "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
                           "barquisimeto":  16,
@@ -903,7 +903,7 @@
                           "andes":  78,
                           "margarita":  22,
                           "capital":  0,
-                          "barcelona":  96,
+                          "barcelona":  97,
                           "cagua":  1684,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  68,
@@ -929,7 +929,7 @@
                           "andes":  0,
                           "margarita":  0,
                           "capital":  0,
-                          "barcelona":  0,
+                          "barcelona":  1,
                           "cagua":  0,
                           "descripcion":  "VINAGRE 4 X 3.785 L",
                           "barquisimeto":  8,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 15:50:46",
+    "ultima_actualizacion":  "15/12/2026 16:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1949,7 +1949,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  261,
+                      "cantidad":  262,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-02122026",
@@ -3549,6 +3549,16 @@
                   },
                   {
                       "codigo":  "4MNA025",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "27-11-2026",
+                      "ubicacion":  "BARCELONA",
+                      "lote":  "1128-27112026",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "27-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
                       "cantidad":  57,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "BARCELONA",
@@ -3949,7 +3959,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  92,
+                      "cantidad":  93,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-121126",
@@ -4339,7 +4349,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  20,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "09-10-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1027-091026",
@@ -5409,6 +5419,16 @@
                   },
                   {
                       "codigo":  "4MTO013",
+                      "cantidad":  6,
+                      "fecha_fabricacion":  "17-09-2026",
+                      "ubicacion":  "BARCELONA",
+                      "lote":  "0928-170926",
+                      "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-09-2028"
+                  },
+                  {
+                      "codigo":  "4MTO013",
                       "cantidad":  60,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARCELONA",
@@ -5979,7 +5999,7 @@
                   },
                   {
                       "codigo":  "4MTO046",
-                      "cantidad":  16,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-09112026",
@@ -6439,7 +6459,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  72,
+                      "cantidad":  73,
                       "fecha_fabricacion":  "28-09-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "0928-280926",
@@ -6709,6 +6729,16 @@
                   },
                   {
                       "codigo":  "4MVI006",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "17-11-2026",
+                      "ubicacion":  "BARCELONA",
+                      "lote":  "1128-17112026",
+                      "descripcion":  "VINAGRE 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-11-2028"
+                  },
+                  {
+                      "codigo":  "4MVI006",
                       "cantidad":  8,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -6718,5 +6748,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49942
+    "total_general_cajas":  49956
 };
