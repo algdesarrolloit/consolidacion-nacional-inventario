@@ -67,8 +67,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  52635,
-                                                              "bidones":  957
+                                                              "kg":  49940,
+                                                              "bidones":  908
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -127,14 +127,14 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  3431
+                          "cajas":  3440
                       },
                       {
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  97152.4,
-                          "cajas":  35098
+                          "kg":  94457.4,
+                          "cajas":  34640
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -176,10 +176,10 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  2301
+                          "cajas":  2341
                       }
                   ],
-    "total_general_kg":  97152.4,
+    "total_general_kg":  94457.4,
     "productos":  [
                       {
                           "zulia":  48,
@@ -215,10 +215,10 @@
                           "margarita":  35,
                           "capital":  208,
                           "barcelona":  0,
-                          "cagua":  521,
+                          "cagua":  501,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  50,
-                          "bolivar":  13
+                          "barquisimeto":  51,
+                          "bolivar":  33
                       },
                       {
                           "zulia":  26,
@@ -228,10 +228,10 @@
                           "margarita":  1,
                           "capital":  29,
                           "barcelona":  30,
-                          "cagua":  186,
+                          "cagua":  166,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                          "barquisimeto":  23,
-                          "bolivar":  2
+                          "barquisimeto":  27,
+                          "bolivar":  22
                       },
                       {
                           "zulia":  8,
@@ -293,7 +293,7 @@
                           "margarita":  42,
                           "capital":  31,
                           "barcelona":  0,
-                          "cagua":  231,
+                          "cagua":  222,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  60
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  71,
                           "barcelona":  70,
-                          "cagua":  738,
+                          "cagua":  719,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  41
@@ -449,7 +449,7 @@
                           "margarita":  45,
                           "capital":  199,
                           "barcelona":  100,
-                          "cagua":  19,
+                          "cagua":  6,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  25,
                           "bolivar":  147
@@ -462,9 +462,9 @@
                           "margarita":  9,
                           "capital":  57,
                           "barcelona":  84,
-                          "cagua":  987,
+                          "cagua":  862,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                          "barquisimeto":  57,
+                          "barquisimeto":  60,
                           "bolivar":  69
                       },
                       {
@@ -475,7 +475,7 @@
                           "margarita":  13,
                           "capital":  65,
                           "barcelona":  125,
-                          "cagua":  828,
+                          "cagua":  825,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  126,
                           "bolivar":  42
@@ -488,7 +488,7 @@
                           "margarita":  16,
                           "capital":  42,
                           "barcelona":  67,
-                          "cagua":  862,
+                          "cagua":  853,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  51,
                           "bolivar":  58
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  91,
                           "barcelona":  27,
-                          "cagua":  1048,
+                          "cagua":  931,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  142,
                           "bolivar":  92
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  24,
                           "barcelona":  0,
-                          "cagua":  758,
+                          "cagua":  755,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -540,7 +540,7 @@
                           "margarita":  12,
                           "capital":  93,
                           "barcelona":  101,
-                          "cagua":  943,
+                          "cagua":  823,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  97,
                           "bolivar":  31
@@ -698,7 +698,7 @@
                           "barcelona":  2,
                           "cagua":  8,
                           "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
-                          "barquisimeto":  15,
+                          "barquisimeto":  16,
                           "bolivar":  15
                       },
                       {
@@ -956,7 +956,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  52635,
+                          "cagua":  49940,
                           "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 08:20:47",
+    "ultima_actualizacion":  "15/12/2026 08:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1019,7 +1019,7 @@
                   },
                   {
                       "codigo":  "1VEG002",
-                      "cantidad":  6930,
+                      "cantidad":  4235,
                       "fecha_fabricacion":  "14-07-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0728-141026-270",
@@ -1099,7 +1099,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  32,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0627-150626",
@@ -1199,7 +1199,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  78,
+                      "cantidad":  74,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-31052026",
@@ -1279,7 +1279,17 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  13,
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "0627-150626",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  23,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0627-120626",
@@ -1290,16 +1300,16 @@
                   {
                       "codigo":  "4CNA018",
                       "cantidad":  10,
-                      "fecha_fabricacion":  "12-06-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0627-120626",
+                      "fecha_fabricacion":  "13-06-2026",
+                      "ubicacion":  "BOLIVAR",
+                      "lote":  "0627-130626",
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "12-06-2027"
+                      "fecha_vencimiento":  "13-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  296,
+                      "cantidad":  286,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1379,7 +1389,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  23,
+                      "cantidad":  27,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-31052026",
@@ -1389,7 +1399,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  2,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0527-31052026",
@@ -1399,7 +1409,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  186,
+                      "cantidad":  166,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -2889,7 +2899,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  153,
+                      "cantidad":  150,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-191126",
@@ -3129,7 +3139,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  28,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-171126",
@@ -3216,6 +3226,16 @@
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  3,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1128-17112026",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MNA011",
@@ -3409,7 +3429,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  238,
+                      "cantidad":  235,
                       "fecha_fabricacion":  "02-12-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-021225",
@@ -3769,7 +3789,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  233,
+                      "cantidad":  230,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-14122026NV",
@@ -5219,7 +5239,7 @@
                   },
                   {
                       "codigo":  "4MSU017",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "15-10-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1027-151026",
@@ -5316,6 +5336,16 @@
                       "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
                       "um":  "CJ",
                       "fecha_vencimiento":  "02-08-2027"
+                  },
+                  {
+                      "codigo":  "4MSU018",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1027-151026",
+                      "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MSU018",
@@ -6239,7 +6269,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  183,
+                      "cantidad":  174,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6399,7 +6429,7 @@
                   },
                   {
                       "codigo":  "4MTO052",
-                      "cantidad":  211,
+                      "cantidad":  202,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6549,7 +6579,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  214,
+                      "cantidad":  205,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6878,5 +6908,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53947
+    "total_general_cajas":  53538
 };
