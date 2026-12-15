@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  30825
+                          "cajas":  31205
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -176,7 +176,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1986
+                          "cajas":  1951
                       }
                   ],
     "total_general_kg":  94457.4,
@@ -296,7 +296,7 @@
                           "cagua":  181,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  52,
-                          "bolivar":  27
+                          "bolivar":  17
                       },
                       {
                           "zulia":  39,
@@ -452,7 +452,7 @@
                           "cagua":  6,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  23,
-                          "bolivar":  133
+                          "bolivar":  130
                       },
                       {
                           "zulia":  158,
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  30,
                           "barcelona":  0,
-                          "cagua":  305,
+                          "cagua":  685,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -582,7 +582,7 @@
                           "cagua":  177,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  85,
-                          "bolivar":  67
+                          "bolivar":  47
                       },
                       {
                           "zulia":  35,
@@ -699,7 +699,7 @@
                           "cagua":  0,
                           "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
                           "barquisimeto":  16,
-                          "bolivar":  13
+                          "bolivar":  11
                       },
                       {
                           "zulia":  31,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 16:50:46",
+    "ultima_actualizacion":  "15/12/2026 17:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3689,10 +3689,20 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  305,
+                      "cantidad":  495,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-14122026",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  190,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-14122026NV",
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-12-2028"
@@ -6838,5 +6848,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49329
+    "total_general_cajas":  49674
 };
