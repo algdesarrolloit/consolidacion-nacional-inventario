@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  32433
+                          "cajas":  31755
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,14 +162,14 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3243
+                          "cajas":  3921
                       },
                       {
                           "almacen":  "BARCELONA",
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  3405
+                          "cajas":  3105
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -182,14 +182,14 @@
     "total_general_kg":  94457.4,
     "productos":  [
                       {
-                          "zulia":  26,
+                          "zulia":  46,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  22,
                           "margarita":  33,
                           "capital":  0,
                           "barcelona":  32,
-                          "cagua":  229,
+                          "cagua":  209,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  26,
                           "bolivar":  21
@@ -208,27 +208,27 @@
                           "bolivar":  40
                       },
                       {
-                          "zulia":  19,
+                          "zulia":  39,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  34,
                           "margarita":  35,
                           "capital":  156,
                           "barcelona":  10,
-                          "cagua":  491,
+                          "cagua":  471,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  43,
                           "bolivar":  33
                       },
                       {
-                          "zulia":  26,
+                          "zulia":  46,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  1,
                           "capital":  0,
                           "barcelona":  30,
-                          "cagua":  166,
+                          "cagua":  146,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  22,
                           "bolivar":  22
@@ -325,14 +325,14 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  31,
+                          "zulia":  151,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  219,
                           "margarita":  134,
                           "capital":  88,
                           "barcelona":  271,
-                          "cagua":  3817,
+                          "cagua":  3697,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  41,
                           "bolivar":  92
@@ -377,14 +377,14 @@
                           "bolivar":  166
                       },
                       {
-                          "zulia":  467,
+                          "zulia":  572,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  276,
                           "margarita":  122,
                           "capital":  82,
                           "barcelona":  521,
-                          "cagua":  4005,
+                          "cagua":  3900,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  553,
                           "bolivar":  219
@@ -455,14 +455,14 @@
                           "bolivar":  147
                       },
                       {
-                          "zulia":  98,
+                          "zulia":  158,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  2,
                           "margarita":  9,
                           "capital":  0,
                           "barcelona":  84,
-                          "cagua":  979,
+                          "cagua":  919,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  60,
                           "bolivar":  69
@@ -481,14 +481,14 @@
                           "bolivar":  42
                       },
                       {
-                          "zulia":  37,
+                          "zulia":  97,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
                           "andes":  67,
                           "margarita":  16,
                           "capital":  21,
                           "barcelona":  67,
-                          "cagua":  853,
+                          "cagua":  793,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  42,
                           "bolivar":  58
@@ -507,14 +507,14 @@
                           "bolivar":  92
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  40,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  13,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  755,
+                          "cagua":  715,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -572,14 +572,14 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  80,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
                           "capital":  46,
-                          "barcelona":  360,
-                          "cagua":  257,
+                          "barcelona":  132,
+                          "cagua":  177,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  85,
                           "bolivar":  120
@@ -604,7 +604,7 @@
                           "andes":  0,
                           "margarita":  33,
                           "capital":  9,
-                          "barcelona":  25,
+                          "barcelona":  16,
                           "cagua":  0,
                           "descripcion":  "SALSA DE SOYA 4 X 3.785 L",
                           "barquisimeto":  18,
@@ -637,14 +637,14 @@
                           "bolivar":  64
                       },
                       {
-                          "zulia":  6,
+                          "zulia":  21,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
                           "andes":  31,
                           "margarita":  20,
                           "capital":  1,
                           "barcelona":  20,
-                          "cagua":  35,
+                          "cagua":  20,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                           "barquisimeto":  25,
                           "bolivar":  10
@@ -689,14 +689,14 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  8,
                           "codigo":  "4MSU018",
                           "um":  "CJ",
                           "andes":  5,
                           "margarita":  0,
                           "capital":  9,
                           "barcelona":  2,
-                          "cagua":  8,
+                          "cagua":  0,
                           "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
                           "barquisimeto":  16,
                           "bolivar":  15
@@ -734,7 +734,7 @@
                           "andes":  214,
                           "margarita":  200,
                           "capital":  98,
-                          "barcelona":  240,
+                          "barcelona":  177,
                           "cagua":  82,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  124,
@@ -767,14 +767,14 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  37,
+                          "zulia":  77,
                           "codigo":  "4MTO016",
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  19,
                           "capital":  0,
                           "barcelona":  40,
-                          "cagua":  1089,
+                          "cagua":  1049,
                           "descripcion":  "SALSA NAPOLITANA 12X490GR",
                           "barquisimeto":  51,
                           "bolivar":  65
@@ -819,40 +819,40 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  40,
                           "codigo":  "4MTO046",
                           "um":  "CJ",
                           "andes":  63,
                           "margarita":  10,
                           "capital":  6,
                           "barcelona":  17,
-                          "cagua":  69,
+                          "cagua":  29,
                           "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
                           "barquisimeto":  16,
                           "bolivar":  17
                       },
                       {
-                          "zulia":  4,
+                          "zulia":  24,
                           "codigo":  "4MTO048",
                           "um":  "CJ",
                           "andes":  30,
                           "margarita":  0,
                           "capital":  5,
                           "barcelona":  20,
-                          "cagua":  154,
+                          "cagua":  134,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  16,
                           "bolivar":  11
                       },
                       {
-                          "zulia":  3,
+                          "zulia":  13,
                           "codigo":  "4MTO050",
                           "um":  "CJ",
                           "andes":  55,
                           "margarita":  10,
                           "capital":  5,
                           "barcelona":  26,
-                          "cagua":  68,
+                          "cagua":  58,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  21,
                           "bolivar":  30
@@ -871,14 +871,14 @@
                           "bolivar":  17
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  20,
                           "codigo":  "4MTO054",
                           "um":  "CJ",
                           "andes":  44,
                           "margarita":  10,
                           "capital":  6,
                           "barcelona":  24,
-                          "cagua":  146,
+                          "cagua":  126,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 12 X 490 GRS",
                           "barquisimeto":  19,
                           "bolivar":  31
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 14:20:46",
+    "ultima_actualizacion":  "15/12/2026 14:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1119,7 +1119,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  41,
+                      "cantidad":  39,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-230526",
@@ -1129,7 +1129,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  188,
+                      "cantidad":  170,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1159,7 +1159,17 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  26,
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "23-05-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "0527-230526",
+                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "23-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA016",
+                      "cantidad":  44,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-150626",
@@ -1289,7 +1299,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  276,
+                      "cantidad":  256,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1339,7 +1349,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  19,
+                      "cantidad":  39,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-130626",
@@ -1389,7 +1399,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  166,
+                      "cantidad":  146,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1409,7 +1419,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  26,
+                      "cantidad":  46,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-31052026",
@@ -1989,7 +1999,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  475,
+                      "cantidad":  275,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-02122026",
@@ -2059,7 +2069,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  31,
+                      "cantidad":  151,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1228-02122026",
@@ -2389,7 +2399,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  454,
+                      "cantidad":  354,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "E-0527-191126",
@@ -2549,17 +2559,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  211,
-                      "fecha_fabricacion":  "26-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0527-26112026",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
-                      "cantidad":  3030,
+                      "cantidad":  2986,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-27112026",
@@ -2629,13 +2629,23 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  210,
+                      "cantidad":  271,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-26112026",
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "26-05-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  44,
+                      "fecha_fabricacion":  "27-11-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "0527-27112026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "27-05-2027"
                   },
                   {
                       "codigo":  "4MMA011",
@@ -3239,27 +3249,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  14,
-                      "fecha_fabricacion":  "28-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-28112026NV",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "28-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  44,
-                      "fecha_fabricacion":  "28-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-281126",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "28-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  891,
+                      "cantidad":  889,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-011226",
@@ -3289,13 +3279,33 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  98,
+                      "cantidad":  112,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-28112026NV",
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  44,
+                      "fecha_fabricacion":  "28-11-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1128-281126",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "01-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-011226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-12-2028"
                   },
                   {
                       "codigo":  "4MNA014",
@@ -3519,7 +3529,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  275,
+                      "cantidad":  215,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-051226",
@@ -3556,6 +3566,16 @@
                       "descripcion":  "ENCURTIDOS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "27-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA015",
+                      "cantidad":  60,
+                      "fecha_fabricacion":  "05-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-051226",
+                      "descripcion":  "ENCURTIDOS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "05-12-2028"
                   },
                   {
                       "codigo":  "4MNA015",
@@ -3679,7 +3699,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  230,
+                      "cantidad":  190,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-14122026NV",
@@ -3696,6 +3716,16 @@
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  40,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-14122026NV",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
                   },
                   {
                       "codigo":  "4MSA005",
@@ -3749,17 +3779,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  18,
-                      "fecha_fabricacion":  "18-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-18112026",
-                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA005",
-                      "cantidad":  90,
+                      "cantidad":  88,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -3879,7 +3899,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  311,
+                      "cantidad":  291,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-021226",
@@ -4019,7 +4039,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  624,
+                      "cantidad":  604,
                       "fecha_fabricacion":  "11-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-11122026",
@@ -4279,7 +4299,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  717,
+                      "cantidad":  617,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-061126",
@@ -4306,6 +4326,16 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "01-01-1900"
+                  },
+                  {
+                      "codigo":  "4MSA009",
+                      "cantidad":  80,
+                      "fecha_fabricacion":  "06-11-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1128-061126",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "06-11-2028"
                   },
                   {
                       "codigo":  "4MSA013",
@@ -4849,7 +4879,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  35,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-18092026",
@@ -4872,6 +4902,16 @@
                       "cantidad":  20,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "MARGARITA",
+                      "lote":  "0928-18092026",
+                      "descripcion":  "SALSA BARBECUE 24 X 400 GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-09-2028"
+                  },
+                  {
+                      "codigo":  "4MSU005",
+                      "cantidad":  15,
+                      "fecha_fabricacion":  "18-09-2026",
+                      "ubicacion":  "ZULIA",
                       "lote":  "0928-18092026",
                       "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                       "um":  "CJ",
@@ -5199,16 +5239,6 @@
                   },
                   {
                       "codigo":  "4MSU018",
-                      "cantidad":  8,
-                      "fecha_fabricacion":  "02-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0827-021126",
-                      "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "02-08-2027"
-                  },
-                  {
-                      "codigo":  "4MSU018",
                       "cantidad":  9,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAPITAL",
@@ -5216,6 +5246,16 @@
                       "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
                       "um":  "CJ",
                       "fecha_vencimiento":  "13-07-2027"
+                  },
+                  {
+                      "codigo":  "4MSU018",
+                      "cantidad":  8,
+                      "fecha_fabricacion":  "02-11-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "0827-021126",
+                      "descripcion":  "PREPARADO DE MOSTAZA 4 X 3.785 KG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-08-2027"
                   },
                   {
                       "codigo":  "4MTO011",
@@ -5679,7 +5719,7 @@
                   },
                   {
                       "codigo":  "4MTO016",
-                      "cantidad":  314,
+                      "cantidad":  274,
                       "fecha_fabricacion":  "21-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-210926",
@@ -5709,7 +5749,7 @@
                   },
                   {
                       "codigo":  "4MTO016",
-                      "cantidad":  37,
+                      "cantidad":  77,
                       "fecha_fabricacion":  "21-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-210926",
@@ -6019,7 +6059,7 @@
                   },
                   {
                       "codigo":  "4MTO046",
-                      "cantidad":  69,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -6042,6 +6082,16 @@
                       "cantidad":  10,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "MARGARITA",
+                      "lote":  "1128-09112026",
+                      "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "09-11-2028"
+                  },
+                  {
+                      "codigo":  "4MTO046",
+                      "cantidad":  40,
+                      "fecha_fabricacion":  "09-11-2026",
+                      "ubicacion":  "ZULIA",
                       "lote":  "1128-09112026",
                       "descripcion":  "SALSA PARA PIZZAS 12 X 490 GRS",
                       "um":  "CJ",
@@ -6089,7 +6139,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  154,
+                      "cantidad":  134,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6109,7 +6159,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  4,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-301126",
@@ -6169,7 +6219,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  68,
+                      "cantidad":  58,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-091126",
@@ -6199,7 +6249,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  3,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-091126",
@@ -6319,7 +6369,7 @@
                   },
                   {
                       "codigo":  "4MTO054",
-                      "cantidad":  146,
+                      "cantidad":  126,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-09112026",
@@ -6342,6 +6392,16 @@
                       "cantidad":  10,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "MARGARITA",
+                      "lote":  "1128-09112026",
+                      "descripcion":  "SALSA DE TOMATE CON ALBAHACA 12 X 490 GRS",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "09-11-2028"
+                  },
+                  {
+                      "codigo":  "4MTO054",
+                      "cantidad":  20,
+                      "fecha_fabricacion":  "09-11-2026",
+                      "ubicacion":  "ZULIA",
                       "lote":  "1128-09112026",
                       "descripcion":  "SALSA DE TOMATE CON ALBAHACA 12 X 490 GRS",
                       "um":  "CJ",
@@ -6479,7 +6539,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  376,
+                      "cantidad":  326,
                       "fecha_fabricacion":  "29-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-290926",
@@ -6629,7 +6689,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  499,
+                      "cantidad":  449,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-131026",
@@ -6718,5 +6778,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  50852
+    "total_general_cajas":  50552
 };
