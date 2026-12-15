@@ -134,14 +134,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  33458
+                          "cajas":  33509
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2245
+                          "cajas":  2116
                       },
                       {
                           "almacen":  "ANDES",
@@ -187,7 +187,7 @@
                           "um":  "CJ",
                           "andes":  22,
                           "margarita":  33,
-                          "capital":  10,
+                          "capital":  0,
                           "barcelona":  32,
                           "cagua":  229,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  34,
                           "margarita":  35,
-                          "capital":  176,
+                          "capital":  159,
                           "barcelona":  10,
                           "cagua":  491,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -226,9 +226,9 @@
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  1,
-                          "capital":  4,
+                          "capital":  0,
                           "barcelona":  30,
-                          "cagua":  166,
+                          "cagua":  216,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  27,
                           "bolivar":  22
@@ -330,7 +330,7 @@
                           "um":  "CJ",
                           "andes":  219,
                           "margarita":  134,
-                          "capital":  87,
+                          "capital":  88,
                           "barcelona":  270,
                           "cagua":  3899,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
@@ -421,7 +421,7 @@
                           "um":  "CJ",
                           "andes":  115,
                           "margarita":  24,
-                          "capital":  70,
+                          "capital":  56,
                           "barcelona":  70,
                           "cagua":  719,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
@@ -447,7 +447,7 @@
                           "um":  "CJ",
                           "andes":  80,
                           "margarita":  45,
-                          "capital":  198,
+                          "capital":  181,
                           "barcelona":  100,
                           "cagua":  6,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -460,7 +460,7 @@
                           "um":  "CJ",
                           "andes":  2,
                           "margarita":  9,
-                          "capital":  56,
+                          "capital":  39,
                           "barcelona":  84,
                           "cagua":  979,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
@@ -473,7 +473,7 @@
                           "um":  "CJ",
                           "andes":  27,
                           "margarita":  13,
-                          "capital":  64,
+                          "capital":  47,
                           "barcelona":  125,
                           "cagua":  825,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
@@ -486,7 +486,7 @@
                           "um":  "CJ",
                           "andes":  67,
                           "margarita":  16,
-                          "capital":  41,
+                          "capital":  24,
                           "barcelona":  67,
                           "cagua":  853,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
@@ -499,7 +499,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  15,
-                          "capital":  85,
+                          "capital":  68,
                           "barcelona":  87,
                           "cagua":  982,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -917,7 +917,7 @@
                           "margarita":  20,
                           "capital":  20,
                           "barcelona":  76,
-                          "cagua":  1048,
+                          "cagua":  1049,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  72,
                           "bolivar":  44
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 09:50:47",
+    "ultima_actualizacion":  "15/12/2026 10:20:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1409,7 +1409,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  166,
+                      "cantidad":  216,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -2056,6 +2056,16 @@
                       "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "05-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "13-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-131126",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "13-11-2028"
                   },
                   {
                       "codigo":  "4MKE004",
@@ -2966,6 +2976,16 @@
                       "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-10-2028"
+                  },
+                  {
+                      "codigo":  "4MNA008",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-111126",
+                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MNA008",
@@ -6909,6 +6929,16 @@
                   },
                   {
                       "codigo":  "4MVI004",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "08-10-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1028-081026",
+                      "descripcion":  "VINAGRE 24 X 500ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "08-10-2028"
+                  },
+                  {
+                      "codigo":  "4MVI004",
                       "cantidad":  499,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
@@ -6998,5 +7028,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  53414
+    "total_general_cajas":  53336
 };
