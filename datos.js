@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  97152.4,
-                          "cajas":  38011
+                          "cajas":  35755
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -332,7 +332,7 @@
                           "margarita":  134,
                           "capital":  103,
                           "barcelona":  90,
-                          "cagua":  4519,
+                          "cagua":  4119,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  299,
                           "bolivar":  52
@@ -384,7 +384,7 @@
                           "margarita":  122,
                           "capital":  107,
                           "barcelona":  206,
-                          "cagua":  5272,
+                          "cagua":  4472,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  603,
                           "bolivar":  219
@@ -410,7 +410,7 @@
                           "margarita":  0,
                           "capital":  20,
                           "barcelona":  0,
-                          "cagua":  20,
+                          "cagua":  32,
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                           "barquisimeto":  24,
                           "bolivar":  0
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  71,
                           "barcelona":  70,
-                          "cagua":  153,
+                          "cagua":  738,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  41
@@ -488,7 +488,7 @@
                           "margarita":  16,
                           "capital":  42,
                           "barcelona":  67,
-                          "cagua":  284,
+                          "cagua":  862,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  51,
                           "bolivar":  58
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  24,
                           "barcelona":  0,
-                          "cagua":  0,
+                          "cagua":  758,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -540,7 +540,7 @@
                           "margarita":  12,
                           "capital":  93,
                           "barcelona":  101,
-                          "cagua":  1243,
+                          "cagua":  943,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  97,
                           "bolivar":  31
@@ -553,7 +553,7 @@
                           "margarita":  40,
                           "capital":  142,
                           "barcelona":  95,
-                          "cagua":  116,
+                          "cagua":  627,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  84,
                           "bolivar":  46
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  60,
                           "barcelona":  0,
-                          "cagua":  1360,
+                          "cagua":  760,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  98,
                           "bolivar":  0
@@ -657,7 +657,7 @@
                           "margarita":  0,
                           "capital":  20,
                           "barcelona":  0,
-                          "cagua":  2847,
+                          "cagua":  247,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 06:50:47",
+    "ultima_actualizacion":  "15/12/2026 07:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1999,7 +1999,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  1097,
+                      "cantidad":  697,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-02122026",
@@ -2549,7 +2549,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  1013,
+                      "cantidad":  213,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-26112026",
@@ -2779,6 +2779,16 @@
                   },
                   {
                       "codigo":  "4MMA014",
+                      "cantidad":  12,
+                      "fecha_fabricacion":  "02-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-02122026",
+                      "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA014",
                       "cantidad":  20,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2866,6 +2876,16 @@
                       "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "19-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA008",
+                      "cantidad":  585,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-141226",
+                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
                   },
                   {
                       "codigo":  "4MNA008",
@@ -3519,6 +3539,16 @@
                   },
                   {
                       "codigo":  "4MNA015",
+                      "cantidad":  578,
+                      "fecha_fabricacion":  "11-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-111226",
+                      "descripcion":  "ENCURTIDOS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "11-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA015",
                       "cantidad":  42,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -3686,6 +3716,26 @@
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "26-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  525,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-14122026",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  233,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-14122026NV",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
                   },
                   {
                       "codigo":  "4MNA027",
@@ -3909,7 +3959,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  618,
+                      "cantidad":  318,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-021226",
@@ -4049,13 +4099,13 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  116,
-                      "fecha_fabricacion":  "23-11-2026",
+                      "cantidad":  627,
+                      "fecha_fabricacion":  "11-12-2026",
                       "ubicacion":  "CAGUA",
-                      "lote":  "1128-23112026",
+                      "lote":  "1228-11122026",
                       "descripcion":  "SALSA INGLESA 24 X 150 CC",
                       "um":  "CJ",
-                      "fecha_vencimiento":  "23-11-2028"
+                      "fecha_vencimiento":  "11-12-2028"
                   },
                   {
                       "codigo":  "4MSA007",
@@ -4296,6 +4346,16 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "20-10-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
+                      "cantidad":  1200,
+                      "fecha_fabricacion":  "06-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-061126",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "06-11-2028"
                   },
                   {
                       "codigo":  "4MSA009",
@@ -6708,5 +6768,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  56230
+    "total_general_cajas":  53974
 };
