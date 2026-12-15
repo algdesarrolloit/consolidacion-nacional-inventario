@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  33509
+                          "cajas":  33459
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3397
+                          "cajas":  3265
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -228,7 +228,7 @@
                           "margarita":  1,
                           "capital":  0,
                           "barcelona":  30,
-                          "cagua":  216,
+                          "cagua":  166,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  27,
                           "bolivar":  22
@@ -325,7 +325,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  55,
+                          "zulia":  31,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  219,
@@ -351,7 +351,7 @@
                           "bolivar":  22
                       },
                       {
-                          "zulia":  47,
+                          "zulia":  42,
                           "codigo":  "4MKE011",
                           "um":  "CJ",
                           "andes":  21,
@@ -364,7 +364,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  448,
+                          "zulia":  446,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
                           "andes":  424,
@@ -377,7 +377,7 @@
                           "bolivar":  166
                       },
                       {
-                          "zulia":  485,
+                          "zulia":  467,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  276,
@@ -403,7 +403,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  17,
+                          "zulia":  16,
                           "codigo":  "4MMA014",
                           "um":  "CJ",
                           "andes":  0,
@@ -442,7 +442,7 @@
                           "bolivar":  43
                       },
                       {
-                          "zulia":  45,
+                          "zulia":  44,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
                           "andes":  80,
@@ -520,7 +520,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  69,
+                          "zulia":  64,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  62,
@@ -546,7 +546,7 @@
                           "bolivar":  31
                       },
                       {
-                          "zulia":  129,
+                          "zulia":  121,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  124,
@@ -572,7 +572,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  15,
+                          "zulia":  0,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
@@ -585,7 +585,7 @@
                           "bolivar":  120
                       },
                       {
-                          "zulia":  40,
+                          "zulia":  35,
                           "codigo":  "4MSA013",
                           "um":  "CJ",
                           "andes":  38,
@@ -611,7 +611,7 @@
                           "bolivar":  12
                       },
                       {
-                          "zulia":  41,
+                          "zulia":  36,
                           "codigo":  "4MSA017",
                           "um":  "CJ",
                           "andes":  43,
@@ -663,7 +663,7 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  112,
+                          "zulia":  106,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  75,
@@ -689,7 +689,7 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  6,
+                          "zulia":  0,
                           "codigo":  "4MSU018",
                           "um":  "CJ",
                           "andes":  5,
@@ -728,7 +728,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  47,
+                          "zulia":  43,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  214,
@@ -793,7 +793,7 @@
                           "bolivar":  12
                       },
                       {
-                          "zulia":  109,
+                          "zulia":  101,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  54,
@@ -806,7 +806,7 @@
                           "bolivar":  54
                       },
                       {
-                          "zulia":  16,
+                          "zulia":  15,
                           "codigo":  "4MTO033",
                           "um":  "CJ",
                           "andes":  9,
@@ -897,7 +897,7 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  37,
+                          "zulia":  25,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
                           "andes":  78,
@@ -910,7 +910,7 @@
                           "bolivar":  30
                       },
                       {
-                          "zulia":  42,
+                          "zulia":  36,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  70,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 10:50:47",
+    "ultima_actualizacion":  "15/12/2026 11:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1139,7 +1139,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  11,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1329,7 +1329,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  177,
+                      "cantidad":  169,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -1409,19 +1409,9 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  216,
+                      "cantidad":  166,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
-                      "cantidad":  5,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
                       "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                       "um":  "CJ",
@@ -2939,17 +2929,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "18-06-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "0628-180626",
-                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-06-2028"
-                  },
-                  {
-                      "codigo":  "4MNA008",
-                      "cantidad":  44,
+                      "cantidad":  39,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-060726",
@@ -2959,7 +2939,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  26,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1028-141026",
@@ -3199,17 +3179,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "16-10-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1028-161026",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "16-10-2028"
-                  },
-                  {
-                      "codigo":  "4MNA010",
-                      "cantidad":  198,
+                      "cantidad":  191,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3339,17 +3309,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-131126",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  56,
+                      "cantidad":  49,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-28112026NV",
@@ -3479,7 +3439,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  9,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0628-180626",
@@ -3629,7 +3589,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  42,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-1128-03112026",
@@ -3759,7 +3719,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  86,
+                      "cantidad":  78,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-081226",
@@ -6988,5 +6948,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  52596
+    "total_general_cajas":  52414
 };
