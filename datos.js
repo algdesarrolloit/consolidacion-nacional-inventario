@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 12:50:47",
+    "ultima_actualizacion":  "15/12/2026 13:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2599,7 +2599,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  102,
+                      "cantidad":  82,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-26112026",
@@ -2919,23 +2919,13 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  28,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-060726",
                       "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-07-2028"
-                  },
-                  {
-                      "codigo":  "4MNA008",
-                      "cantidad":  25,
-                      "fecha_fabricacion":  "14-10-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1028-141026",
-                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-10-2028"
                   },
                   {
                       "codigo":  "4MNA008",
@@ -3039,7 +3029,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  78,
+                      "cantidad":  68,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -3159,7 +3149,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  178,
+                      "cantidad":  118,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3286,16 +3276,6 @@
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "03-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA011",
-                      "cantidad":  36,
-                      "fecha_fabricacion":  "28-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-28112026NV",
-                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "28-11-2028"
                   },
                   {
                       "codigo":  "4MNA011",
@@ -3689,16 +3669,6 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  65,
-                      "fecha_fabricacion":  "08-12-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1228-081226",
-                      "descripcion":  "ALCAPARRAS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "07-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA025",
                       "cantidad":  15,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "MARGARITA",
@@ -3746,16 +3716,6 @@
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
-                      "cantidad":  23,
-                      "fecha_fabricacion":  "24-11-2026",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1128-24112026",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "24-11-2028"
                   },
                   {
                       "codigo":  "4MNA027",
