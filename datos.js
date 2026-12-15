@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  33443
+                          "cajas":  32943
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  0,
                           "barcelona":  87,
-                          "cagua":  982,
+                          "cagua":  482,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  62,
                           "bolivar":  92
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "15/12/2026 12:20:47",
+    "ultima_actualizacion":  "15/12/2026 12:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6908,5 +6908,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  51879
+    "total_general_cajas":  51379
 };
