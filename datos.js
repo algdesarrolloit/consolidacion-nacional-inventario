@@ -176,7 +176,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1951
+                          "cajas":  1912
                       }
                   ],
     "total_general_kg":  94457.4,
@@ -374,7 +374,7 @@
                           "cagua":  1041,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  188,
-                          "bolivar":  166
+                          "bolivar":  164
                       },
                       {
                           "zulia":  572,
@@ -387,7 +387,7 @@
                           "cagua":  3900,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  553,
-                          "bolivar":  209
+                          "bolivar":  200
                       },
                       {
                           "zulia":  42,
@@ -426,7 +426,7 @@
                           "cagua":  519,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
-                          "bolivar":  36
+                          "bolivar":  34
                       },
                       {
                           "zulia":  96,
@@ -452,7 +452,7 @@
                           "cagua":  6,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  23,
-                          "bolivar":  130
+                          "bolivar":  126
                       },
                       {
                           "zulia":  158,
@@ -465,7 +465,7 @@
                           "cagua":  829,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  60,
-                          "bolivar":  58
+                          "bolivar":  55
                       },
                       {
                           "zulia":  86,
@@ -504,7 +504,7 @@
                           "cagua":  365,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  62,
-                          "bolivar":  86
+                          "bolivar":  84
                       },
                       {
                           "zulia":  40,
@@ -530,7 +530,7 @@
                           "cagua":  88,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  50,
-                          "bolivar":  44
+                          "bolivar":  41
                       },
                       {
                           "zulia":  134,
@@ -582,7 +582,7 @@
                           "cagua":  177,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  85,
-                          "bolivar":  47
+                          "bolivar":  42
                       },
                       {
                           "zulia":  35,
@@ -673,7 +673,7 @@
                           "cagua":  1452,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  32,
-                          "bolivar":  52
+                          "bolivar":  51
                       },
                       {
                           "zulia":  14,
@@ -738,7 +738,7 @@
                           "cagua":  82,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  124,
-                          "bolivar":  6
+                          "bolivar":  4
                       },
                       {
                           "zulia":  23,
@@ -790,7 +790,7 @@
                           "cagua":  543,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
                           "barquisimeto":  37,
-                          "bolivar":  11
+                          "bolivar":  10
                       },
                       {
                           "zulia":  101,
@@ -907,7 +907,7 @@
                           "cagua":  1594,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  68,
-                          "bolivar":  13
+                          "bolivar":  11
                       },
                       {
                           "zulia":  36,
@@ -920,7 +920,7 @@
                           "cagua":  979,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  70,
-                          "bolivar":  37
+                          "bolivar":  34
                       },
                       {
                           "zulia":  0,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 11:20:46",
+    "ultima_actualizacion":  "16/12/2026 11:50:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1299,7 +1299,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  254,
+                      "cantidad":  253,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1409,7 +1409,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  58,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -1639,7 +1639,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  17,
+                      "cantidad":  16,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "0928-180926",
@@ -1839,7 +1839,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  79,
+                      "cantidad":  77,
                       "fecha_fabricacion":  "30-09-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "0928-300926",
@@ -1999,7 +1999,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  275,
+                      "cantidad":  274,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-02122026",
@@ -2366,16 +2366,6 @@
                       "descripcion":  "MAYONESA 24 X 175GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "19-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA003",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "19-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0427-191026",
-                      "descripcion":  "MAYONESA 24 X 175GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "19-04-2027"
                   },
                   {
                       "codigo":  "4MMA003",
@@ -2859,7 +2849,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  65,
+                      "cantidad":  64,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-191126",
@@ -3099,7 +3089,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  95,
+                      "cantidad":  94,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-20112026",
@@ -3319,7 +3309,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  68,
+                      "cantidad":  67,
                       "fecha_fabricacion":  "07-10-2025",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1028-071025",
@@ -3469,7 +3459,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  58,
+                      "cantidad":  57,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-051226",
@@ -3569,7 +3559,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  4,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-27112026",
@@ -3999,7 +3989,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  94,
+                      "cantidad":  93,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-121126",
@@ -4266,16 +4256,6 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA009",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "01-01-1900",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "1128-24112026",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MSA009",
@@ -4959,7 +4939,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  88,
+                      "cantidad":  87,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1127-12112026",
@@ -5879,7 +5859,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  20,
+                      "cantidad":  19,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "0928-18092026",
@@ -6159,7 +6139,7 @@
                   },
                   {
                       "codigo":  "4MTO048",
-                      "cantidad":  134,
+                      "cantidad":  133,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-301126",
@@ -6818,5 +6798,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  48778
+    "total_general_cajas":  48739
 };
