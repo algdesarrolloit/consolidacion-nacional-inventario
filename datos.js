@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 09:20:46",
+    "ultima_actualizacion":  "16/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2899,17 +2899,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  134,
-                      "fecha_fabricacion":  "19-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-191126",
-                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "19-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA008",
-                      "cantidad":  585,
+                      "cantidad":  519,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-141226",
@@ -3689,7 +3679,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  495,
+                      "cantidad":  295,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-14122026",
