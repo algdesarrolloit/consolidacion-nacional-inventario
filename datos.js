@@ -134,14 +134,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  30794
+                          "cajas":  30774
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1963
+                          "cajas":  1983
                       },
                       {
                           "almacen":  "ANDES",
@@ -304,9 +304,9 @@
                           "um":  "CJ",
                           "andes":  1,
                           "margarita":  7,
-                          "capital":  5,
+                          "capital":  25,
                           "barcelona":  2,
-                          "cagua":  378,
+                          "cagua":  358,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  24,
                           "bolivar":  49
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 11:50:58",
+    "ultima_actualizacion":  "16/12/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1789,7 +1789,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  378,
+                      "cantidad":  358,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0328-140326",
@@ -1799,7 +1799,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  5,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0328-140326",
