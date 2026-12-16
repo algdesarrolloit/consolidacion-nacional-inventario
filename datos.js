@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2399
+                          "cajas":  2311
                       },
                       {
                           "almacen":  "ANDES",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  34,
                           "margarita":  35,
-                          "capital":  156,
+                          "capital":  146,
                           "barcelona":  5,
                           "cagua":  471,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  1,
-                          "capital":  60,
+                          "capital":  57,
                           "barcelona":  25,
                           "cagua":  83,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -447,7 +447,7 @@
                           "um":  "CJ",
                           "andes":  79,
                           "margarita":  45,
-                          "capital":  118,
+                          "capital":  73,
                           "barcelona":  94,
                           "cagua":  6,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -499,7 +499,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  15,
-                          "capital":  117,
+                          "capital":  87,
                           "barcelona":  59,
                           "cagua":  365,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 09:50:46",
+    "ultima_actualizacion":  "16/12/2026 10:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6848,5 +6848,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49258
+    "total_general_cajas":  49170
 };
