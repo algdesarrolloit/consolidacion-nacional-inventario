@@ -134,14 +134,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  30802
+                          "cajas":  30798
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2311
+                          "cajas":  2224
                       },
                       {
                           "almacen":  "ANDES",
@@ -187,9 +187,9 @@
                           "um":  "CJ",
                           "andes":  22,
                           "margarita":  33,
-                          "capital":  60,
+                          "capital":  50,
                           "barcelona":  28,
-                          "cagua":  149,
+                          "cagua":  147,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  26,
                           "bolivar":  19
@@ -200,7 +200,7 @@
                           "um":  "CJ",
                           "andes":  5,
                           "margarita":  8,
-                          "capital":  23,
+                          "capital":  1,
                           "barcelona":  31,
                           "cagua":  0,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  146,
                           "barcelona":  5,
-                          "cagua":  471,
+                          "cagua":  469,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  43,
                           "bolivar":  23
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  1,
-                          "capital":  57,
+                          "capital":  44,
                           "barcelona":  25,
                           "cagua":  83,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -746,7 +746,7 @@
                           "um":  "CJ",
                           "andes":  42,
                           "margarita":  12,
-                          "capital":  20,
+                          "capital":  18,
                           "barcelona":  8,
                           "cagua":  305,
                           "descripcion":  "SALSA BOLOGNESA 12 X 490GR",
@@ -772,7 +772,7 @@
                           "um":  "CJ",
                           "andes":  26,
                           "margarita":  19,
-                          "capital":  20,
+                          "capital":  17,
                           "barcelona":  33,
                           "cagua":  1029,
                           "descripcion":  "SALSA NAPOLITANA 12X490GR",
@@ -785,7 +785,7 @@
                           "um":  "CJ",
                           "andes":  20,
                           "margarita":  23,
-                          "capital":  20,
+                          "capital":  8,
                           "barcelona":  1,
                           "cagua":  543,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
@@ -902,7 +902,7 @@
                           "um":  "CJ",
                           "andes":  78,
                           "margarita":  22,
-                          "capital":  90,
+                          "capital":  65,
                           "barcelona":  97,
                           "cagua":  1594,
                           "descripcion":  "VINAGRE 12 X 1000ML",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 10:20:46",
+    "ultima_actualizacion":  "16/12/2026 10:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6848,5 +6848,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49170
+    "total_general_cajas":  49079
 };
