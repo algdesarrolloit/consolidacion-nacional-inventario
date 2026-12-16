@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  31205
+                          "cajas":  31202
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3285
+                          "cajas":  3271
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -169,7 +169,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2661
+                          "cajas":  2662
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -228,7 +228,7 @@
                           "margarita":  1,
                           "capital":  60,
                           "barcelona":  25,
-                          "cagua":  86,
+                          "cagua":  83,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  22,
                           "bolivar":  6
@@ -328,7 +328,7 @@
                           "zulia":  151,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  219,
+                          "andes":  218,
                           "margarita":  134,
                           "capital":  88,
                           "barcelona":  262,
@@ -380,7 +380,7 @@
                           "zulia":  572,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  276,
+                          "andes":  273,
                           "margarita":  122,
                           "capital":  82,
                           "barcelona":  513,
@@ -419,7 +419,7 @@
                           "zulia":  162,
                           "codigo":  "4MNA008",
                           "um":  "CJ",
-                          "andes":  115,
+                          "andes":  114,
                           "margarita":  24,
                           "capital":  23,
                           "barcelona":  64,
@@ -432,7 +432,7 @@
                           "zulia":  96,
                           "codigo":  "4MNA009",
                           "um":  "CJ",
-                          "andes":  177,
+                          "andes":  176,
                           "margarita":  17,
                           "capital":  132,
                           "barcelona":  112,
@@ -445,7 +445,7 @@
                           "zulia":  44,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
-                          "andes":  80,
+                          "andes":  79,
                           "margarita":  45,
                           "capital":  118,
                           "barcelona":  94,
@@ -458,7 +458,7 @@
                           "zulia":  158,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  2,
+                          "andes":  1,
                           "margarita":  9,
                           "capital":  90,
                           "barcelona":  66,
@@ -471,7 +471,7 @@
                           "zulia":  86,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
-                          "andes":  27,
+                          "andes":  26,
                           "margarita":  13,
                           "capital":  44,
                           "barcelona":  121,
@@ -562,7 +562,7 @@
                           "zulia":  69,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
-                          "andes":  189,
+                          "andes":  188,
                           "margarita":  14,
                           "capital":  22,
                           "barcelona":  31,
@@ -578,7 +578,7 @@
                           "andes":  0,
                           "margarita":  0,
                           "capital":  46,
-                          "barcelona":  42,
+                          "barcelona":  43,
                           "cagua":  177,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  85,
@@ -705,7 +705,7 @@
                           "zulia":  31,
                           "codigo":  "4MTO011",
                           "um":  "CJ",
-                          "andes":  54,
+                          "andes":  53,
                           "margarita":  34,
                           "capital":  28,
                           "barcelona":  20,
@@ -731,7 +731,7 @@
                           "zulia":  43,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
-                          "andes":  214,
+                          "andes":  213,
                           "margarita":  200,
                           "capital":  98,
                           "barcelona":  66,
@@ -744,7 +744,7 @@
                           "zulia":  23,
                           "codigo":  "4MTO014",
                           "um":  "CJ",
-                          "andes":  43,
+                          "andes":  42,
                           "margarita":  12,
                           "capital":  20,
                           "barcelona":  8,
@@ -770,7 +770,7 @@
                           "zulia":  77,
                           "codigo":  "4MTO016",
                           "um":  "CJ",
-                          "andes":  27,
+                          "andes":  26,
                           "margarita":  19,
                           "capital":  20,
                           "barcelona":  33,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 08:20:46",
+    "ultima_actualizacion":  "16/12/2026 08:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1399,7 +1399,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  86,
+                      "cantidad":  83,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1949,7 +1949,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  39,
+                      "cantidad":  38,
                       "fecha_fabricacion":  "29-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-291026",
@@ -2459,7 +2459,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  171,
+                      "cantidad":  168,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-20112026NV",
@@ -2839,7 +2839,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  10,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "15-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-151026",
@@ -2959,7 +2959,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  57,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "10-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-101126",
@@ -3099,7 +3099,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  80,
+                      "cantidad":  79,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-20112026",
@@ -3179,7 +3179,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  2,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-28112026NV",
@@ -3309,7 +3309,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  7,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "18-06-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0628-180626",
@@ -4139,7 +4139,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  22,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "04-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-041126",
@@ -4276,6 +4276,16 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "06-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARCELONA",
+                      "lote":  "1128-24112026",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MSA009",
@@ -5279,7 +5289,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  47,
+                      "cantidad":  46,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-12082026",
@@ -5439,7 +5449,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  68,
+                      "cantidad":  67,
                       "fecha_fabricacion":  "19-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-19082026",
@@ -5579,7 +5589,7 @@
                   },
                   {
                       "codigo":  "4MTO014",
-                      "cantidad":  43,
+                      "cantidad":  42,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -5699,7 +5709,7 @@
                   },
                   {
                       "codigo":  "4MTO016",
-                      "cantidad":  14,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "21-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-210926",
@@ -6848,5 +6858,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49674
+    "total_general_cajas":  49658
 };
