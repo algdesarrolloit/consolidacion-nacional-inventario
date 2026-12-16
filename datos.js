@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  31202
+                          "cajas":  30802
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  23,
                           "barcelona":  64,
-                          "cagua":  719,
+                          "cagua":  519,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  36
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  30,
                           "barcelona":  0,
-                          "cagua":  685,
+                          "cagua":  485,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 08:50:46",
+    "ultima_actualizacion":  "16/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6858,5 +6858,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49658
+    "total_general_cajas":  49258
 };
