@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  31480
+                          "cajas":  31351
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -189,7 +189,7 @@
                           "margarita":  33,
                           "capital":  48,
                           "barcelona":  28,
-                          "cagua":  131,
+                          "cagua":  127,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  26,
                           "bolivar":  19
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  144,
                           "barcelona":  5,
-                          "cagua":  449,
+                          "cagua":  444,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  43,
                           "bolivar":  23
@@ -293,7 +293,7 @@
                           "margarita":  42,
                           "capital":  31,
                           "barcelona":  16,
-                          "cagua":  176,
+                          "cagua":  166,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  52,
                           "bolivar":  17
@@ -306,7 +306,7 @@
                           "margarita":  7,
                           "capital":  25,
                           "barcelona":  2,
-                          "cagua":  358,
+                          "cagua":  328,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  24,
                           "bolivar":  49
@@ -319,7 +319,7 @@
                           "margarita":  27,
                           "capital":  131,
                           "barcelona":  77,
-                          "cagua":  1910,
+                          "cagua":  1907,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  15,
                           "bolivar":  49
@@ -332,7 +332,7 @@
                           "margarita":  134,
                           "capital":  62,
                           "barcelona":  262,
-                          "cagua":  3686,
+                          "cagua":  3676,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  39,
                           "bolivar":  89
@@ -345,7 +345,7 @@
                           "margarita":  12,
                           "capital":  23,
                           "barcelona":  40,
-                          "cagua":  148,
+                          "cagua":  147,
                           "descripcion":  "SALSA DE TOMATE KETCHUP HOT 24 X 397GR",
                           "barquisimeto":  47,
                           "bolivar":  20
@@ -371,7 +371,7 @@
                           "margarita":  80,
                           "capital":  114,
                           "barcelona":  126,
-                          "cagua":  1026,
+                          "cagua":  1121,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  188,
                           "bolivar":  164
@@ -384,7 +384,7 @@
                           "margarita":  122,
                           "capital":  82,
                           "barcelona":  513,
-                          "cagua":  3890,
+                          "cagua":  3780,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  553,
                           "bolivar":  200
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  22,
                           "barcelona":  64,
-                          "cagua":  649,
+                          "cagua":  608,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  34
@@ -436,7 +436,7 @@
                           "margarita":  17,
                           "capital":  126,
                           "barcelona":  112,
-                          "cagua":  626,
+                          "cagua":  616,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  142,
                           "bolivar":  36
@@ -449,7 +449,7 @@
                           "margarita":  45,
                           "capital":  72,
                           "barcelona":  94,
-                          "cagua":  505,
+                          "cagua":  464,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  23,
                           "bolivar":  126
@@ -462,7 +462,7 @@
                           "margarita":  9,
                           "capital":  27,
                           "barcelona":  66,
-                          "cagua":  818,
+                          "cagua":  798,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  60,
                           "bolivar":  55
@@ -475,7 +475,7 @@
                           "margarita":  13,
                           "capital":  43,
                           "barcelona":  121,
-                          "cagua":  824,
+                          "cagua":  813,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  118,
                           "bolivar":  42
@@ -488,7 +488,7 @@
                           "margarita":  16,
                           "capital":  21,
                           "barcelona":  57,
-                          "cagua":  793,
+                          "cagua":  772,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  41,
                           "bolivar":  56
@@ -501,7 +501,7 @@
                           "margarita":  15,
                           "capital":  51,
                           "barcelona":  59,
-                          "cagua":  357,
+                          "cagua":  343,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  62,
                           "bolivar":  84
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  2,
                           "barcelona":  0,
-                          "cagua":  807,
+                          "cagua":  759,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -527,7 +527,7 @@
                           "margarita":  30,
                           "capital":  91,
                           "barcelona":  55,
-                          "cagua":  12,
+                          "cagua":  25,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  50,
                           "bolivar":  41
@@ -540,7 +540,7 @@
                           "margarita":  12,
                           "capital":  87,
                           "barcelona":  98,
-                          "cagua":  916,
+                          "cagua":  943,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  95,
                           "bolivar":  27
@@ -553,7 +553,7 @@
                           "margarita":  40,
                           "capital":  138,
                           "barcelona":  93,
-                          "cagua":  604,
+                          "cagua":  624,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  78,
                           "bolivar":  40
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  46,
                           "barcelona":  43,
-                          "cagua":  177,
+                          "cagua":  192,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  85,
                           "bolivar":  42
@@ -670,7 +670,7 @@
                           "margarita":  84,
                           "capital":  11,
                           "barcelona":  87,
-                          "cagua":  1452,
+                          "cagua":  1438,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  32,
                           "bolivar":  51
@@ -735,7 +735,7 @@
                           "margarita":  200,
                           "capital":  98,
                           "barcelona":  66,
-                          "cagua":  79,
+                          "cagua":  77,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  124,
                           "bolivar":  4
@@ -800,7 +800,7 @@
                           "margarita":  20,
                           "capital":  82,
                           "barcelona":  19,
-                          "cagua":  761,
+                          "cagua":  760,
                           "descripcion":  "SALSA PARA CARNES 79 24 X 380GR",
                           "barquisimeto":  60,
                           "bolivar":  54
@@ -904,7 +904,7 @@
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  97,
-                          "cagua":  1564,
+                          "cagua":  1612,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  68,
                           "bolivar":  11
@@ -917,7 +917,7 @@
                           "margarita":  20,
                           "capital":  35,
                           "barcelona":  63,
-                          "cagua":  969,
+                          "cagua":  1018,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  70,
                           "bolivar":  34
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 14:20:46",
+    "ultima_actualizacion":  "16/12/2026 14:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1999,7 +1999,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  274,
+                      "cantidad":  354,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-02122026",
@@ -2379,7 +2379,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  354,
+                      "cantidad":  454,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "E-0527-191126",
@@ -2522,6 +2522,16 @@
                       "cantidad":  70,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "BOLIVAR",
+                      "lote":  "0527-26112026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "26-05-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  150,
+                      "fecha_fabricacion":  "26-11-2026",
+                      "ubicacion":  "CAGUA",
                       "lote":  "0527-26112026",
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
@@ -3749,7 +3759,27 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  12,
+                      "cantidad":  18,
+                      "fecha_fabricacion":  "18-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-18112026",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "24-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-24112026",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "24-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  5,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-15122026",
@@ -3859,13 +3889,23 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  291,
+                      "cantidad":  311,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-021226",
                       "descripcion":  "SALSA DE SOYA 24 X 150CC",
                       "um":  "CJ",
                       "fecha_vencimiento":  "02-12-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
+                      "cantidad":  7,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-051226",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MSA006",
@@ -3999,7 +4039,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  604,
+                      "cantidad":  624,
                       "fecha_fabricacion":  "11-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-11122026",
@@ -4259,7 +4299,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  617,
+                      "cantidad":  637,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-061126",
@@ -6499,7 +6539,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  236,
+                      "cantidad":  286,
                       "fecha_fabricacion":  "29-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-290926",
@@ -6649,7 +6689,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  429,
+                      "cantidad":  479,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-131026",
@@ -6758,5 +6798,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  49445
+    "total_general_cajas":  49316
 };
