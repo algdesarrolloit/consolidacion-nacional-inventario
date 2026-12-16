@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  30774
+                          "cajas":  32738
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -189,7 +189,7 @@
                           "margarita":  33,
                           "capital":  48,
                           "barcelona":  28,
-                          "cagua":  147,
+                          "cagua":  135,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  26,
                           "bolivar":  19
@@ -215,7 +215,7 @@
                           "margarita":  35,
                           "capital":  144,
                           "barcelona":  5,
-                          "cagua":  468,
+                          "cagua":  456,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  43,
                           "bolivar":  23
@@ -423,7 +423,7 @@
                           "margarita":  24,
                           "capital":  22,
                           "barcelona":  64,
-                          "cagua":  519,
+                          "cagua":  662,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  187,
                           "bolivar":  34
@@ -449,7 +449,7 @@
                           "margarita":  45,
                           "capital":  72,
                           "barcelona":  94,
-                          "cagua":  6,
+                          "cagua":  546,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  23,
                           "bolivar":  126
@@ -514,7 +514,7 @@
                           "margarita":  13,
                           "capital":  2,
                           "barcelona":  0,
-                          "cagua":  485,
+                          "cagua":  966,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -527,7 +527,7 @@
                           "margarita":  30,
                           "capital":  91,
                           "barcelona":  55,
-                          "cagua":  88,
+                          "cagua":  912,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  50,
                           "bolivar":  41
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "16/12/2026 13:20:46",
+    "ultima_actualizacion":  "16/12/2026 13:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2889,7 +2889,17 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  519,
+                      "cantidad":  17,
+                      "fecha_fabricacion":  "19-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-191126",
+                      "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "19-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA008",
+                      "cantidad":  645,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-141226",
@@ -3126,6 +3136,16 @@
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "23-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA010",
+                      "cantidad":  540,
+                      "fecha_fabricacion":  "16-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-161226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-12-2028"
                   },
                   {
                       "codigo":  "4MNA010",
@@ -3689,6 +3709,16 @@
                   },
                   {
                       "codigo":  "4MNA027",
+                      "cantidad":  487,
+                      "fecha_fabricacion":  "15-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-151226",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
                       "cantidad":  30,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAPITAL",
@@ -3776,6 +3806,16 @@
                       "descripcion":  "SALSA DE AJO 24 X 150 CC",
                       "um":  "CJ",
                       "fecha_vencimiento":  "24-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  824,
+                      "fecha_fabricacion":  "15-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-15122026",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "15-12-2028"
                   },
                   {
                       "codigo":  "4MSA005",
@@ -6798,5 +6838,5 @@
                       "fecha_vencimiento":  "18-11-2028"
                   }
               ],
-    "total_general_cajas":  48739
+    "total_general_cajas":  50703
 };
