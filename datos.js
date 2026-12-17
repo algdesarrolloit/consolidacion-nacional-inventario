@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2423
+                          "cajas":  2264
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -162,14 +162,14 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3474
+                          "cajas":  3288
                       },
                       {
                           "almacen":  "BARCELONA",
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2632
+                          "cajas":  2502
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -182,7 +182,7 @@
     "total_general_kg":  94457.4,
     "productos":  [
                       {
-                          "zulia":  30,
+                          "zulia":  18,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  0,
@@ -195,7 +195,7 @@
                           "bolivar":  19
                       },
                       {
-                          "zulia":  25,
+                          "zulia":  23,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
                           "andes":  1,
@@ -208,7 +208,7 @@
                           "bolivar":  33
                       },
                       {
-                          "zulia":  23,
+                          "zulia":  9,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  5,
@@ -221,7 +221,7 @@
                           "bolivar":  23
                       },
                       {
-                          "zulia":  30,
+                          "zulia":  28,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
                           "andes":  10,
@@ -286,20 +286,20 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  22,
+                          "zulia":  21,
                           "codigo":  "4MES002",
                           "um":  "CJ",
-                          "andes":  1,
+                          "andes":  0,
                           "margarita":  42,
                           "capital":  31,
-                          "barcelona":  15,
+                          "barcelona":  10,
                           "cagua":  158,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  47,
                           "bolivar":  17
                       },
                       {
-                          "zulia":  36,
+                          "zulia":  32,
                           "codigo":  "4MES003",
                           "um":  "CJ",
                           "andes":  0,
@@ -312,33 +312,33 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  81,
+                          "zulia":  78,
                           "codigo":  "4MKE003",
                           "um":  "CJ",
                           "andes":  67,
                           "margarita":  27,
                           "capital":  131,
-                          "barcelona":  77,
+                          "barcelona":  74,
                           "cagua":  1767,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
                           "barquisimeto":  45,
                           "bolivar":  49
                       },
                       {
-                          "zulia":  139,
+                          "zulia":  134,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  116,
+                          "andes":  66,
                           "margarita":  134,
                           "capital":  62,
-                          "barcelona":  260,
+                          "barcelona":  254,
                           "cagua":  3216,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  118,
                           "bolivar":  89
                       },
                       {
-                          "zulia":  57,
+                          "zulia":  55,
                           "codigo":  "4MKE009",
                           "um":  "CJ",
                           "andes":  56,
@@ -367,23 +367,23 @@
                           "zulia":  380,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
-                          "andes":  370,
+                          "andes":  359,
                           "margarita":  80,
                           "capital":  114,
-                          "barcelona":  126,
+                          "barcelona":  125,
                           "cagua":  921,
                           "descripcion":  "MAYONESA 24 X 175GR",
                           "barquisimeto":  150,
                           "bolivar":  164
                       },
                       {
-                          "zulia":  503,
+                          "zulia":  491,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  158,
+                          "andes":  88,
                           "margarita":  122,
                           "capital":  82,
-                          "barcelona":  509,
+                          "barcelona":  499,
                           "cagua":  3570,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  353,
@@ -416,59 +416,59 @@
                           "bolivar":  7
                       },
                       {
-                          "zulia":  141,
+                          "zulia":  136,
                           "codigo":  "4MNA008",
                           "um":  "CJ",
                           "andes":  88,
                           "margarita":  24,
                           "capital":  21,
-                          "barcelona":  62,
+                          "barcelona":  60,
                           "cagua":  608,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  173,
                           "bolivar":  34
                       },
                       {
-                          "zulia":  70,
+                          "zulia":  68,
                           "codigo":  "4MNA009",
                           "um":  "CJ",
                           "andes":  158,
                           "margarita":  17,
                           "capital":  126,
-                          "barcelona":  110,
+                          "barcelona":  107,
                           "cagua":  616,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  134,
                           "bolivar":  36
                       },
                       {
-                          "zulia":  45,
+                          "zulia":  22,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
-                          "andes":  24,
+                          "andes":  21,
                           "margarita":  45,
                           "capital":  71,
-                          "barcelona":  92,
+                          "barcelona":  89,
                           "cagua":  334,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  44,
                           "bolivar":  126
                       },
                       {
-                          "zulia":  139,
+                          "zulia":  128,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  9,
                           "capital":  27,
-                          "barcelona":  62,
+                          "barcelona":  59,
                           "cagua":  737,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  105,
                           "bolivar":  55
                       },
                       {
-                          "zulia":  71,
+                          "zulia":  57,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
                           "andes":  22,
@@ -481,33 +481,33 @@
                           "bolivar":  42
                       },
                       {
-                          "zulia":  80,
+                          "zulia":  76,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
                           "andes":  50,
                           "margarita":  16,
                           "capital":  21,
-                          "barcelona":  56,
+                          "barcelona":  55,
                           "cagua":  712,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  81,
                           "bolivar":  56
                       },
                       {
-                          "zulia":  111,
+                          "zulia":  107,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  15,
                           "capital":  51,
-                          "barcelona":  56,
+                          "barcelona":  46,
                           "cagua":  319,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  36,
                           "bolivar":  84
                       },
                       {
-                          "zulia":  106,
+                          "zulia":  92,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
@@ -520,13 +520,13 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  42,
+                          "zulia":  39,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
-                          "andes":  53,
+                          "andes":  48,
                           "margarita":  30,
                           "capital":  90,
-                          "barcelona":  55,
+                          "barcelona":  51,
                           "cagua":  0,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  31,
@@ -536,49 +536,49 @@
                           "zulia":  128,
                           "codigo":  "4MSA006",
                           "um":  "CJ",
-                          "andes":  48,
+                          "andes":  43,
                           "margarita":  12,
                           "capital":  86,
-                          "barcelona":  98,
+                          "barcelona":  95,
                           "cagua":  908,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  82,
                           "bolivar":  27
                       },
                       {
-                          "zulia":  101,
+                          "zulia":  99,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
-                          "andes":  105,
+                          "andes":  99,
                           "margarita":  40,
                           "capital":  137,
-                          "barcelona":  93,
+                          "barcelona":  90,
                           "cagua":  549,
                           "descripcion":  "SALSA INGLESA 24 X 150 CC",
                           "barquisimeto":  57,
                           "bolivar":  40
                       },
                       {
-                          "zulia":  68,
+                          "zulia":  65,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
                           "andes":  185,
                           "margarita":  14,
                           "capital":  21,
-                          "barcelona":  31,
+                          "barcelona":  28,
                           "cagua":  525,
                           "descripcion":  "SALSA PICANTE 24 X 150 CC",
                           "barquisimeto":  10,
                           "bolivar":  47
                       },
                       {
-                          "zulia":  64,
+                          "zulia":  44,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
                           "capital":  46,
-                          "barcelona":  41,
+                          "barcelona":  26,
                           "cagua":  22,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  0,
@@ -624,26 +624,26 @@
                           "bolivar":  14
                       },
                       {
-                          "zulia":  88,
+                          "zulia":  86,
                           "codigo":  "4MSU002",
                           "um":  "CJ",
-                          "andes":  75,
+                          "andes":  72,
                           "margarita":  30,
                           "capital":  27,
-                          "barcelona":  42,
+                          "barcelona":  39,
                           "cagua":  1635,
                           "descripcion":  "SALSA BARBECUE 24 X 198 GR",
                           "barquisimeto":  33,
                           "bolivar":  62
                       },
                       {
-                          "zulia":  14,
+                          "zulia":  12,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
-                          "andes":  24,
+                          "andes":  19,
                           "margarita":  20,
                           "capital":  0,
-                          "barcelona":  18,
+                          "barcelona":  14,
                           "cagua":  0,
                           "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                           "barquisimeto":  4,
@@ -669,7 +669,7 @@
                           "andes":  0,
                           "margarita":  84,
                           "capital":  11,
-                          "barcelona":  87,
+                          "barcelona":  83,
                           "cagua":  1369,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  18,
@@ -702,13 +702,13 @@
                           "bolivar":  11
                       },
                       {
-                          "zulia":  28,
+                          "zulia":  26,
                           "codigo":  "4MTO011",
                           "um":  "CJ",
                           "andes":  48,
                           "margarita":  34,
                           "capital":  28,
-                          "barcelona":  20,
+                          "barcelona":  18,
                           "cagua":  2033,
                           "descripcion":  "PURE DE TOMATE PASSATA TOMATODO 12 X 490GR",
                           "barquisimeto":  36,
@@ -728,13 +728,13 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  54,
+                          "zulia":  47,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  198,
                           "margarita":  200,
                           "capital":  98,
-                          "barcelona":  66,
+                          "barcelona":  46,
                           "cagua":  48,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  84,
@@ -747,7 +747,7 @@
                           "andes":  42,
                           "margarita":  12,
                           "capital":  16,
-                          "barcelona":  8,
+                          "barcelona":  6,
                           "cagua":  282,
                           "descripcion":  "SALSA BOLOGNESA 12 X 490GR",
                           "barquisimeto":  21,
@@ -760,14 +760,14 @@
                           "andes":  46,
                           "margarita":  3,
                           "capital":  0,
-                          "barcelona":  2,
+                          "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
                           "barquisimeto":  0,
                           "bolivar":  0
                       },
                       {
-                          "zulia":  77,
+                          "zulia":  74,
                           "codigo":  "4MTO016",
                           "um":  "CJ",
                           "andes":  21,
@@ -786,7 +786,7 @@
                           "andes":  20,
                           "margarita":  23,
                           "capital":  6,
-                          "barcelona":  1,
+                          "barcelona":  0,
                           "cagua":  533,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
                           "barquisimeto":  24,
@@ -819,7 +819,7 @@
                           "bolivar":  12
                       },
                       {
-                          "zulia":  40,
+                          "zulia":  39,
                           "codigo":  "4MTO046",
                           "um":  "CJ",
                           "andes":  63,
@@ -838,7 +838,7 @@
                           "andes":  30,
                           "margarita":  0,
                           "capital":  5,
-                          "barcelona":  10,
+                          "barcelona":  9,
                           "cagua":  131,
                           "descripcion":  "SALSA PARA PIZZAS 24 X 190 GRS",
                           "barquisimeto":  7,
@@ -871,7 +871,7 @@
                           "bolivar":  17
                       },
                       {
-                          "zulia":  20,
+                          "zulia":  19,
                           "codigo":  "4MTO054",
                           "um":  "CJ",
                           "andes":  44,
@@ -897,26 +897,26 @@
                           "bolivar":  16
                       },
                       {
-                          "zulia":  31,
+                          "zulia":  26,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
                           "andes":  30,
                           "margarita":  22,
                           "capital":  0,
-                          "barcelona":  97,
+                          "barcelona":  89,
                           "cagua":  1452,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  29,
                           "bolivar":  11
                       },
                       {
-                          "zulia":  59,
+                          "zulia":  58,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  23,
                           "margarita":  20,
                           "capital":  35,
-                          "barcelona":  62,
+                          "barcelona":  54,
                           "cagua":  828,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  47,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 11:50:47",
+    "ultima_actualizacion":  "17/12/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1596,16 +1596,6 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "16-09-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0928-160926",
-                      "descripcion":  "ADOBO COMPLETO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "16-09-2028"
-                  },
-                  {
-                      "codigo":  "4MES002",
                       "cantidad":  16,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARCELONA",
@@ -1906,7 +1896,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  116,
+                      "cantidad":  66,
                       "fecha_fabricacion":  "13-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-131126",
@@ -2226,7 +2216,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  19,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-181126",
@@ -2366,16 +2356,6 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  53,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0527-20112026NV",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
                       "cantidad":  63,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "ANDES",
@@ -2386,7 +2366,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  42,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-26112026",
@@ -2936,7 +2916,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  24,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-20112026",
@@ -3776,7 +3756,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  105,
+                      "cantidad":  104,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -5086,7 +5066,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  53,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "19-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-19082026",
@@ -6425,5 +6405,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  44805
+    "total_general_cajas":  44330
 };
