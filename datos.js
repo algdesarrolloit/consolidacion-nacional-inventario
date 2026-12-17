@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3111
+                          "cajas":  2898
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -185,7 +185,7 @@
                           "zulia":  16,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  30,
+                          "andes":  15,
                           "margarita":  33,
                           "capital":  69,
                           "barcelona":  28,
@@ -211,7 +211,7 @@
                           "zulia":  7,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
-                          "andes":  17,
+                          "andes":  0,
                           "margarita":  25,
                           "capital":  124,
                           "barcelona":  3,
@@ -224,7 +224,7 @@
                           "zulia":  26,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
-                          "andes":  16,
+                          "andes":  0,
                           "margarita":  1,
                           "capital":  60,
                           "barcelona":  25,
@@ -302,7 +302,7 @@
                           "zulia":  32,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  120,
+                          "andes":  85,
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
@@ -380,7 +380,7 @@
                           "zulia":  491,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
-                          "andes":  298,
+                          "andes":  218,
                           "margarita":  80,
                           "capital":  294,
                           "barcelona":  509,
@@ -393,7 +393,7 @@
                           "zulia":  42,
                           "codigo":  "4MMA011",
                           "um":  "CJ",
-                          "andes":  37,
+                          "andes":  17,
                           "margarita":  13,
                           "capital":  6,
                           "barcelona":  24,
@@ -497,7 +497,7 @@
                           "zulia":  89,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  90,
+                          "andes":  80,
                           "margarita":  15,
                           "capital":  61,
                           "barcelona":  48,
@@ -575,7 +575,7 @@
                           "zulia":  44,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
-                          "andes":  180,
+                          "andes":  160,
                           "margarita":  0,
                           "capital":  46,
                           "barcelona":  39,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 16:50:46",
+    "ultima_actualizacion":  "17/12/2026 17:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1716,7 +1716,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  120,
+                      "cantidad":  85,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0328-140326",
@@ -2356,23 +2356,13 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  63,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-23112026 NV",
                       "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "23-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA006",
-                      "cantidad":  25,
-                      "fecha_fabricacion":  "26-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0527-26112026",
-                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "26-05-2027"
                   },
                   {
                       "codigo":  "4MMA006",
@@ -2536,7 +2526,7 @@
                   },
                   {
                       "codigo":  "4MMA011",
-                      "cantidad":  37,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "05-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0327-05112026",
@@ -3376,7 +3366,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  31,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-081226",
@@ -4036,7 +4026,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  180,
+                      "cantidad":  160,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -6365,5 +6355,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44693
+    "total_general_cajas":  44480
 };
