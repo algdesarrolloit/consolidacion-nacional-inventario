@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  94457.4,
-                          "cajas":  28800
+                          "cajas":  28801
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -657,7 +657,7 @@
                           "margarita":  0,
                           "capital":  6,
                           "barcelona":  0,
-                          "cagua":  247,
+                          "cagua":  248,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 08:50:46",
+    "ultima_actualizacion":  "17/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -4729,7 +4729,7 @@
                   },
                   {
                       "codigo":  "4MSU014",
-                      "cantidad":  187,
+                      "cantidad":  188,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0427-061026",
@@ -6548,5 +6548,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46397
+    "total_general_cajas":  46398
 };
