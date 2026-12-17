@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2481
+                          "cajas":  2525
                       },
                       {
                           "almacen":  "ANDES",
@@ -169,7 +169,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2611
+                          "cajas":  2612
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -200,7 +200,7 @@
                           "um":  "CJ",
                           "andes":  1,
                           "margarita":  8,
-                          "capital":  0,
+                          "capital":  1,
                           "barcelona":  31,
                           "cagua":  0,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  17,
                           "margarita":  25,
-                          "capital":  121,
+                          "capital":  124,
                           "barcelona":  3,
                           "cagua":  426,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -382,7 +382,7 @@
                           "um":  "CJ",
                           "andes":  298,
                           "margarita":  80,
-                          "capital":  292,
+                          "capital":  294,
                           "barcelona":  509,
                           "cagua":  3150,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
@@ -447,7 +447,7 @@
                           "um":  "CJ",
                           "andes":  13,
                           "margarita":  45,
-                          "capital":  71,
+                          "capital":  96,
                           "barcelona":  91,
                           "cagua":  334,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -499,7 +499,7 @@
                           "um":  "CJ",
                           "andes":  90,
                           "margarita":  15,
-                          "capital":  48,
+                          "capital":  61,
                           "barcelona":  48,
                           "cagua":  229,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -669,7 +669,7 @@
                           "andes":  60,
                           "margarita":  71,
                           "capital":  11,
-                          "barcelona":  84,
+                          "barcelona":  85,
                           "cagua":  1309,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  18,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 15:50:47",
+    "ultima_actualizacion":  "17/12/2026 16:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1206,6 +1206,16 @@
                   },
                   {
                       "codigo":  "4CNA017",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "31-05-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "0527-31052026",
+                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "31-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA017",
                       "cantidad":  8,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "MARGARITA",
@@ -1303,6 +1313,16 @@
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-06-2027"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  3,
+                      "fecha_fabricacion":  "12-06-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "0627-120626",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "12-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -2456,6 +2476,16 @@
                   },
                   {
                       "codigo":  "4MMA006",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "28-10-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "0427-28102026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-04-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
                       "cantidad":  82,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2966,7 +2996,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  71,
+                      "cantidad":  96,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3423,6 +3453,16 @@
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "10-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
+                      "cantidad":  13,
+                      "fecha_fabricacion":  "26-11-2026",
+                      "ubicacion":  "CAPITAL",
+                      "lote":  "1128-26112026 NV",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "26-11-2028"
                   },
                   {
                       "codigo":  "4MNA025",
@@ -4596,7 +4636,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  84,
+                      "cantidad":  85,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1127-12112026",
@@ -6325,5 +6365,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44648
+    "total_general_cajas":  44693
 };
