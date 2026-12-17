@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2898
+                          "cajas":  2783
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -185,7 +185,7 @@
                           "zulia":  16,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  15,
+                          "andes":  14,
                           "margarita":  33,
                           "capital":  69,
                           "barcelona":  28,
@@ -302,7 +302,7 @@
                           "zulia":  32,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  85,
+                          "andes":  77,
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
@@ -393,7 +393,7 @@
                           "zulia":  42,
                           "codigo":  "4MMA011",
                           "um":  "CJ",
-                          "andes":  17,
+                          "andes":  0,
                           "margarita":  13,
                           "capital":  6,
                           "barcelona":  24,
@@ -458,7 +458,7 @@
                           "zulia":  128,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  50,
+                          "andes":  48,
                           "margarita":  9,
                           "capital":  87,
                           "barcelona":  61,
@@ -497,7 +497,7 @@
                           "zulia":  89,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  80,
+                          "andes":  63,
                           "margarita":  15,
                           "capital":  61,
                           "barcelona":  48,
@@ -510,7 +510,7 @@
                           "zulia":  77,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
-                          "andes":  90,
+                          "andes":  58,
                           "margarita":  13,
                           "capital":  61,
                           "barcelona":  0,
@@ -575,7 +575,7 @@
                           "zulia":  44,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
-                          "andes":  160,
+                          "andes":  122,
                           "margarita":  0,
                           "capital":  46,
                           "barcelona":  39,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 17:20:47",
+    "ultima_actualizacion":  "17/12/2026 17:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1066,7 +1066,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  30,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0627-150626",
@@ -1236,26 +1236,6 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  5,
-                      "fecha_fabricacion":  "20-05-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0527-200526",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  12,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
                       "cantidad":  3,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "BARCELONA",
@@ -1353,16 +1333,6 @@
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "13-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
-                      "cantidad":  16,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
                   },
                   {
                       "codigo":  "4CNA019",
@@ -1716,7 +1686,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  85,
+                      "cantidad":  80,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0328-140326",
@@ -2526,16 +2496,6 @@
                   },
                   {
                       "codigo":  "4MMA011",
-                      "cantidad":  17,
-                      "fecha_fabricacion":  "05-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0327-05112026",
-                      "descripcion":  "MAYONESA 4 X 3.35 KG",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "05-03-2027"
-                  },
-                  {
-                      "codigo":  "4MMA011",
                       "cantidad":  4,
                       "fecha_fabricacion":  "29-09-2026",
                       "ubicacion":  "BARCELONA",
@@ -3016,7 +2976,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  30,
+                      "cantidad":  28,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-011226",
@@ -3366,7 +3326,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  21,
+                      "cantidad":  4,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-081226",
@@ -3486,20 +3446,10 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  25,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-14122026",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
-                      "cantidad":  12,
-                      "fecha_fabricacion":  "14-12-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1228-14122026NV",
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-12-2028"
@@ -4026,7 +3976,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  160,
+                      "cantidad":  122,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -6355,5 +6305,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44480
+    "total_general_cajas":  44365
 };
