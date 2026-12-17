@@ -141,28 +141,28 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  1927
+                          "cajas":  1918
                       },
                       {
                           "almacen":  "ANDES",
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2264
+                          "cajas":  2216
                       },
                       {
                           "almacen":  "MARGARITA",
                           "campo":  "margarita",
                           "codigo":  "MAR",
                           "kg":  0,
-                          "cajas":  1375
+                          "cajas":  1353
                       },
                       {
                           "almacen":  "ZULIA",
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  3288
+                          "cajas":  3197
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -182,7 +182,7 @@
     "total_general_kg":  94457.4,
     "productos":  [
                       {
-                          "zulia":  18,
+                          "zulia":  16,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  0,
@@ -195,7 +195,7 @@
                           "bolivar":  19
                       },
                       {
-                          "zulia":  23,
+                          "zulia":  22,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
                           "andes":  1,
@@ -208,7 +208,7 @@
                           "bolivar":  33
                       },
                       {
-                          "zulia":  9,
+                          "zulia":  7,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  5,
@@ -221,7 +221,7 @@
                           "bolivar":  23
                       },
                       {
-                          "zulia":  28,
+                          "zulia":  26,
                           "codigo":  "4CNA019",
                           "um":  "CJ",
                           "andes":  10,
@@ -325,11 +325,11 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  134,
+                          "zulia":  127,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  66,
-                          "margarita":  134,
+                          "margarita":  131,
                           "capital":  62,
                           "barcelona":  254,
                           "cagua":  3216,
@@ -367,9 +367,9 @@
                           "zulia":  380,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
-                          "andes":  359,
+                          "andes":  339,
                           "margarita":  80,
-                          "capital":  114,
+                          "capital":  111,
                           "barcelona":  125,
                           "cagua":  921,
                           "descripcion":  "MAYONESA 24 X 175GR",
@@ -381,7 +381,7 @@
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  88,
-                          "margarita":  122,
+                          "margarita":  120,
                           "capital":  82,
                           "barcelona":  499,
                           "cagua":  3570,
@@ -434,7 +434,7 @@
                           "um":  "CJ",
                           "andes":  158,
                           "margarita":  17,
-                          "capital":  126,
+                          "capital":  123,
                           "barcelona":  107,
                           "cagua":  616,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
@@ -442,10 +442,10 @@
                           "bolivar":  36
                       },
                       {
-                          "zulia":  22,
+                          "zulia":  2,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
-                          "andes":  21,
+                          "andes":  13,
                           "margarita":  45,
                           "capital":  71,
                           "barcelona":  89,
@@ -468,7 +468,7 @@
                           "bolivar":  55
                       },
                       {
-                          "zulia":  57,
+                          "zulia":  53,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
                           "andes":  22,
@@ -481,7 +481,7 @@
                           "bolivar":  42
                       },
                       {
-                          "zulia":  76,
+                          "zulia":  69,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
                           "andes":  50,
@@ -494,12 +494,12 @@
                           "bolivar":  56
                       },
                       {
-                          "zulia":  107,
+                          "zulia":  89,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  15,
-                          "capital":  51,
+                          "capital":  48,
                           "barcelona":  46,
                           "cagua":  319,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
@@ -507,7 +507,7 @@
                           "bolivar":  84
                       },
                       {
-                          "zulia":  92,
+                          "zulia":  77,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
@@ -520,7 +520,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  39,
+                          "zulia":  38,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  48,
@@ -546,7 +546,7 @@
                           "bolivar":  27
                       },
                       {
-                          "zulia":  99,
+                          "zulia":  97,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  99,
@@ -628,7 +628,7 @@
                           "codigo":  "4MSU002",
                           "um":  "CJ",
                           "andes":  72,
-                          "margarita":  30,
+                          "margarita":  29,
                           "capital":  27,
                           "barcelona":  39,
                           "cagua":  1635,
@@ -637,11 +637,11 @@
                           "bolivar":  62
                       },
                       {
-                          "zulia":  12,
+                          "zulia":  11,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
                           "andes":  19,
-                          "margarita":  20,
+                          "margarita":  19,
                           "capital":  0,
                           "barcelona":  14,
                           "cagua":  0,
@@ -667,7 +667,7 @@
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  0,
-                          "margarita":  84,
+                          "margarita":  81,
                           "capital":  11,
                           "barcelona":  83,
                           "cagua":  1369,
@@ -728,11 +728,11 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  47,
+                          "zulia":  46,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
-                          "andes":  198,
-                          "margarita":  200,
+                          "andes":  188,
+                          "margarita":  190,
                           "capital":  98,
                           "barcelona":  46,
                           "cagua":  48,
@@ -793,11 +793,11 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  60,
+                          "zulia":  57,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  34,
-                          "margarita":  20,
+                          "margarita":  18,
                           "capital":  81,
                           "barcelona":  19,
                           "cagua":  672,
@@ -900,7 +900,7 @@
                           "zulia":  26,
                           "codigo":  "4MVI002",
                           "um":  "CJ",
-                          "andes":  30,
+                          "andes":  20,
                           "margarita":  22,
                           "capital":  0,
                           "barcelona":  89,
@@ -910,7 +910,7 @@
                           "bolivar":  11
                       },
                       {
-                          "zulia":  58,
+                          "zulia":  53,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  23,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 12:20:46",
+    "ultima_actualizacion":  "17/12/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2196,7 +2196,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  182,
+                      "cantidad":  170,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-18112026",
@@ -2213,16 +2213,6 @@
                       "descripcion":  "MAYONESA 24 X 175GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "19-05-2027"
-                  },
-                  {
-                      "codigo":  "4MMA003",
-                      "cantidad":  18,
-                      "fecha_fabricacion":  "18-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1127-181126",
-                      "descripcion":  "MAYONESA 24 X 175GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "17-05-2027"
                   },
                   {
                       "codigo":  "4MMA003",
@@ -2306,7 +2296,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  114,
+                      "cantidad":  111,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "E-0527-191126",
@@ -2856,7 +2846,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  62,
+                      "cantidad":  59,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -2916,7 +2906,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  21,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-20112026",
@@ -3426,7 +3416,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  51,
+                      "cantidad":  48,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-081226",
@@ -3536,7 +3526,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  53,
+                      "cantidad":  48,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-18112026",
@@ -3606,7 +3596,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  48,
+                      "cantidad":  43,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-22102026",
@@ -3756,7 +3746,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  104,
+                      "cantidad":  99,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-09112026",
@@ -4396,7 +4386,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  35,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "28-07-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0728-280726",
@@ -4506,17 +4496,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  4,
-                      "fecha_fabricacion":  "18-09-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0928-18092026",
-                      "descripcion":  "SALSA BARBECUE 24 X 400 GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-09-2028"
-                  },
-                  {
-                      "codigo":  "4MSU005",
-                      "cantidad":  20,
+                      "cantidad":  19,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-30102026",
@@ -5066,7 +5046,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  52,
+                      "cantidad":  42,
                       "fecha_fabricacion":  "19-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-19082026",
@@ -6136,7 +6116,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  30,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "25-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-250926",
@@ -6405,5 +6385,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  44330
+    "total_general_cajas":  44160
 };
