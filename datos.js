@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2783
+                          "cajas":  2761
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -302,7 +302,7 @@
                           "zulia":  32,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  77,
+                          "andes":  76,
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
@@ -458,7 +458,7 @@
                           "zulia":  128,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  48,
+                          "andes":  45,
                           "margarita":  9,
                           "capital":  87,
                           "barcelona":  61,
@@ -497,7 +497,7 @@
                           "zulia":  89,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  63,
+                          "andes":  62,
                           "margarita":  15,
                           "capital":  61,
                           "barcelona":  48,
@@ -510,7 +510,7 @@
                           "zulia":  77,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
-                          "andes":  58,
+                          "andes":  53,
                           "margarita":  13,
                           "capital":  61,
                           "barcelona":  0,
@@ -575,7 +575,7 @@
                           "zulia":  44,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
-                          "andes":  122,
+                          "andes":  110,
                           "margarita":  0,
                           "capital":  46,
                           "barcelona":  39,
@@ -962,7 +962,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "17/12/2026 17:50:46",
+    "ultima_actualizacion":  "17/12/2026 18:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1686,7 +1686,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  80,
+                      "cantidad":  76,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0328-140326",
@@ -2976,7 +2976,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  28,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-011226",
@@ -3326,7 +3326,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  4,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-081226",
@@ -3443,16 +3443,6 @@
                       "descripcion":  "ALCAPARRAS 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "26-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
-                      "cantidad":  9,
-                      "fecha_fabricacion":  "14-12-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1228-14122026",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-12-2028"
                   },
                   {
                       "codigo":  "4MNA027",
@@ -3976,7 +3966,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  122,
+                      "cantidad":  110,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -6305,5 +6295,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44365
+    "total_general_cajas":  44343
 };
