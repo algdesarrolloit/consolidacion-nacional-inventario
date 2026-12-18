@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  88953,
-                          "cajas":  29871
+                          "cajas":  29837
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -189,7 +189,7 @@
                           "margarita":  33,
                           "capital":  75,
                           "barcelona":  28,
-                          "cagua":  64,
+                          "cagua":  61,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  2,
                           "bolivar":  19
@@ -215,7 +215,7 @@
                           "margarita":  25,
                           "capital":  137,
                           "barcelona":  3,
-                          "cagua":  426,
+                          "cagua":  417,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  11,
                           "bolivar":  23
@@ -228,7 +228,7 @@
                           "margarita":  0,
                           "capital":  60,
                           "barcelona":  25,
-                          "cagua":  44,
+                          "cagua":  42,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  15,
                           "bolivar":  0
@@ -332,7 +332,7 @@
                           "margarita":  84,
                           "capital":  122,
                           "barcelona":  275,
-                          "cagua":  3156,
+                          "cagua":  3155,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  118,
                           "bolivar":  89
@@ -384,7 +384,7 @@
                           "margarita":  68,
                           "capital":  294,
                           "barcelona":  509,
-                          "cagua":  3150,
+                          "cagua":  3140,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  353,
                           "bolivar":  199
@@ -462,7 +462,7 @@
                           "margarita":  45,
                           "capital":  96,
                           "barcelona":  91,
-                          "cagua":  334,
+                          "cagua":  330,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  44,
                           "bolivar":  123
@@ -514,7 +514,7 @@
                           "margarita":  15,
                           "capital":  61,
                           "barcelona":  48,
-                          "cagua":  229,
+                          "cagua":  228,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  36,
                           "bolivar":  83
@@ -527,7 +527,7 @@
                           "margarita":  13,
                           "capital":  61,
                           "barcelona":  0,
-                          "cagua":  434,
+                          "cagua":  432,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -553,7 +553,7 @@
                           "margarita":  9,
                           "capital":  86,
                           "barcelona":  97,
-                          "cagua":  1628,
+                          "cagua":  1627,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  82,
                           "bolivar":  27
@@ -579,7 +579,7 @@
                           "margarita":  12,
                           "capital":  21,
                           "barcelona":  29,
-                          "cagua":  525,
+                          "cagua":  524,
                           "descripcion":  "SALSA PICANTE 24 X 150 CC",
                           "barquisimeto":  10,
                           "bolivar":  47
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 10:20:47",
+    "ultima_actualizacion":  "18/12/2026 10:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6328,5 +6328,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  45690
+    "total_general_cajas":  45656
 };
