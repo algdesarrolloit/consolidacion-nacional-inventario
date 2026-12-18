@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2218
+                          "cajas":  1970
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -289,7 +289,7 @@
                           "zulia":  15,
                           "codigo":  "4MES002",
                           "um":  "CJ",
-                          "andes":  4,
+                          "andes":  0,
                           "margarita":  34,
                           "capital":  23,
                           "barcelona":  1,
@@ -328,7 +328,7 @@
                           "zulia":  88,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
-                          "andes":  66,
+                          "andes":  0,
                           "margarita":  44,
                           "capital":  114,
                           "barcelona":  275,
@@ -341,7 +341,7 @@
                           "zulia":  54,
                           "codigo":  "4MKE009",
                           "um":  "CJ",
-                          "andes":  56,
+                          "andes":  49,
                           "margarita":  5,
                           "capital":  23,
                           "barcelona":  40,
@@ -367,7 +367,7 @@
                           "zulia":  379,
                           "codigo":  "4MMA003",
                           "um":  "CJ",
-                          "andes":  339,
+                          "andes":  319,
                           "margarita":  5,
                           "capital":  111,
                           "barcelona":  128,
@@ -510,7 +510,7 @@
                           "zulia":  44,
                           "codigo":  "4MNA015",
                           "um":  "CJ",
-                          "andes":  50,
+                          "andes":  40,
                           "margarita":  7,
                           "capital":  40,
                           "barcelona":  55,
@@ -523,7 +523,7 @@
                           "zulia":  58,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  13,
+                          "andes":  3,
                           "margarita":  5,
                           "capital":  60,
                           "barcelona":  30,
@@ -536,7 +536,7 @@
                           "zulia":  34,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
-                          "andes":  3,
+                          "andes":  0,
                           "margarita":  3,
                           "capital":  57,
                           "barcelona":  0,
@@ -549,7 +549,7 @@
                           "zulia":  21,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
-                          "andes":  44,
+                          "andes":  29,
                           "margarita":  0,
                           "capital":  80,
                           "barcelona":  45,
@@ -588,7 +588,7 @@
                           "zulia":  62,
                           "codigo":  "4MSA008",
                           "um":  "CJ",
-                          "andes":  183,
+                          "andes":  167,
                           "margarita":  12,
                           "capital":  19,
                           "barcelona":  25,
@@ -614,7 +614,7 @@
                           "zulia":  35,
                           "codigo":  "4MSA013",
                           "um":  "CJ",
-                          "andes":  18,
+                          "andes":  8,
                           "margarita":  7,
                           "capital":  2,
                           "barcelona":  21,
@@ -653,7 +653,7 @@
                           "zulia":  75,
                           "codigo":  "4MSU002",
                           "um":  "CJ",
-                          "andes":  68,
+                          "andes":  63,
                           "margarita":  0,
                           "capital":  19,
                           "barcelona":  32,
@@ -666,7 +666,7 @@
                           "zulia":  0,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
-                          "andes":  19,
+                          "andes":  14,
                           "margarita":  7,
                           "capital":  0,
                           "barcelona":  15,
@@ -692,7 +692,7 @@
                           "zulia":  43,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
-                          "andes":  50,
+                          "andes":  30,
                           "margarita":  18,
                           "capital":  9,
                           "barcelona":  85,
@@ -705,7 +705,7 @@
                           "zulia":  6,
                           "codigo":  "4MSU017",
                           "um":  "CJ",
-                          "andes":  20,
+                          "andes":  17,
                           "margarita":  23,
                           "capital":  5,
                           "barcelona":  6,
@@ -718,7 +718,7 @@
                           "zulia":  3,
                           "codigo":  "4MSU018",
                           "um":  "CJ",
-                          "andes":  4,
+                          "andes":  2,
                           "margarita":  0,
                           "capital":  9,
                           "barcelona":  1,
@@ -731,7 +731,7 @@
                           "zulia":  23,
                           "codigo":  "4MTO011",
                           "um":  "CJ",
-                          "andes":  48,
+                          "andes":  42,
                           "margarita":  34,
                           "capital":  27,
                           "barcelona":  18,
@@ -757,7 +757,7 @@
                           "zulia":  44,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
-                          "andes":  188,
+                          "andes":  178,
                           "margarita":  35,
                           "capital":  98,
                           "barcelona":  69,
@@ -770,7 +770,7 @@
                           "zulia":  39,
                           "codigo":  "4MTO014",
                           "um":  "CJ",
-                          "andes":  38,
+                          "andes":  32,
                           "margarita":  11,
                           "capital":  10,
                           "barcelona":  0,
@@ -783,7 +783,7 @@
                           "zulia":  0,
                           "codigo":  "4MTO015",
                           "um":  "CJ",
-                          "andes":  46,
+                          "andes":  41,
                           "margarita":  2,
                           "capital":  0,
                           "barcelona":  2,
@@ -796,7 +796,7 @@
                           "zulia":  71,
                           "codigo":  "4MTO016",
                           "um":  "CJ",
-                          "andes":  17,
+                          "andes":  13,
                           "margarita":  18,
                           "capital":  10,
                           "barcelona":  24,
@@ -809,7 +809,7 @@
                           "zulia":  58,
                           "codigo":  "4MTO017",
                           "um":  "CJ",
-                          "andes":  20,
+                          "andes":  14,
                           "margarita":  22,
                           "capital":  5,
                           "barcelona":  2,
@@ -822,7 +822,7 @@
                           "zulia":  0,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
-                          "andes":  32,
+                          "andes":  17,
                           "margarita":  3,
                           "capital":  79,
                           "barcelona":  16,
@@ -988,7 +988,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 16:20:46",
+    "ultima_actualizacion":  "18/12/2026 16:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1582,16 +1582,6 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  4,
-                      "fecha_fabricacion":  "18-09-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0928-180926",
-                      "descripcion":  "ADOBO COMPLETO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-09-2028"
-                  },
-                  {
-                      "codigo":  "4MES002",
                       "cantidad":  1,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "BARCELONA",
@@ -1872,16 +1862,6 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  66,
-                      "fecha_fabricacion":  "13-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1128-131126",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-11-2028"
-                  },
-                  {
-                      "codigo":  "4MKE004",
                       "cantidad":  275,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BARCELONA",
@@ -2012,7 +1992,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  45,
+                      "cantidad":  38,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0728-300726",
@@ -2182,7 +2162,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  170,
+                      "cantidad":  150,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0527-18112026",
@@ -3242,7 +3222,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  50,
+                      "cantidad":  40,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-051226",
@@ -3342,7 +3322,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  13,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "10-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-101226",
@@ -3462,16 +3442,6 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "15-12-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1228-151226",
-                      "descripcion":  "ALCAPARRAS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "14-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA027",
                       "cantidad":  392,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "CAGUA",
@@ -3512,7 +3482,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  44,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-18112026",
@@ -3862,16 +3832,6 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  16,
-                      "fecha_fabricacion":  "04-11-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1128-041126",
-                      "descripcion":  "SALSA PICANTE 24 X 150 CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "04-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA008",
                       "cantidad":  60,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "ANDES",
@@ -4072,37 +4032,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "01-07-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0127-01072026",
-                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-07-2027"
-                  },
-                  {
-                      "codigo":  "4MSA013",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "21-07-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0727-210726",
-                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-07-2027"
-                  },
-                  {
-                      "codigo":  "4MSA013",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "08-10-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1027-08102026",
-                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "08-10-2027"
-                  },
-                  {
-                      "codigo":  "4MSA013",
-                      "cantidad":  13,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "09-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1027-091026",
@@ -4352,7 +4282,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  28,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "28-07-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0728-280726",
@@ -4452,7 +4382,7 @@
                   },
                   {
                       "codigo":  "4MSU005",
-                      "cantidad":  19,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1028-30102026",
@@ -4562,7 +4492,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  50,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-28112026 NV",
@@ -4662,7 +4592,7 @@
                   },
                   {
                       "codigo":  "4MSU017",
-                      "cantidad":  20,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "21-10-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1027-21102026",
@@ -4752,7 +4682,7 @@
                   },
                   {
                       "codigo":  "4MSU018",
-                      "cantidad":  4,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "02-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0827-021126",
@@ -4842,7 +4772,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  41,
+                      "cantidad":  35,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-12082026",
@@ -4992,7 +4922,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  42,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "19-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-19082026",
@@ -5102,7 +5032,7 @@
                   },
                   {
                       "codigo":  "4MTO014",
-                      "cantidad":  38,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -5172,7 +5102,7 @@
                   },
                   {
                       "codigo":  "4MTO015",
-                      "cantidad":  46,
+                      "cantidad":  41,
                       "fecha_fabricacion":  "23-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-230926",
@@ -5209,16 +5139,6 @@
                       "descripcion":  "SALSA NAPOLITANA 12X490GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "22-01-2028"
-                  },
-                  {
-                      "codigo":  "4MTO016",
-                      "cantidad":  4,
-                      "fecha_fabricacion":  "21-09-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0928-210926",
-                      "descripcion":  "SALSA NAPOLITANA 12X490GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "21-09-2028"
                   },
                   {
                       "codigo":  "4MTO016",
@@ -5312,7 +5232,7 @@
                   },
                   {
                       "codigo":  "4MTO017",
-                      "cantidad":  20,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "25-08-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0828-25082026",
@@ -5412,7 +5332,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  32,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-18092026",
@@ -6281,5 +6201,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  46291
+    "total_general_cajas":  46043
 };
