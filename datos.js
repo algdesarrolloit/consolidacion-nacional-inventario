@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  88953,
-                          "cajas":  28014
+                          "cajas":  29871
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  2748
+                          "cajas":  2589
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -289,7 +289,7 @@
                           "zulia":  21,
                           "codigo":  "4MES002",
                           "um":  "CJ",
-                          "andes":  10,
+                          "andes":  8,
                           "margarita":  35,
                           "capital":  31,
                           "barcelona":  10,
@@ -302,7 +302,7 @@
                           "zulia":  32,
                           "codigo":  "4MES003",
                           "um":  "CJ",
-                          "andes":  76,
+                          "andes":  75,
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
@@ -416,6 +416,19 @@
                           "bolivar":  7
                       },
                       {
+                          "zulia":  0,
+                          "codigo":  "4MMA029",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  657,
+                          "descripcion":  "MAYOKETCHUP 24 X 185G",
+                          "barquisimeto":  0,
+                          "bolivar":  0
+                      },
+                      {
                           "zulia":  136,
                           "codigo":  "4MNA008",
                           "um":  "CJ",
@@ -458,7 +471,7 @@
                           "zulia":  128,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
-                          "andes":  43,
+                          "andes":  32,
                           "margarita":  9,
                           "capital":  87,
                           "barcelona":  61,
@@ -497,7 +510,7 @@
                           "zulia":  89,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
-                          "andes":  61,
+                          "andes":  21,
                           "margarita":  15,
                           "capital":  61,
                           "barcelona":  48,
@@ -510,7 +523,7 @@
                           "zulia":  77,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
-                          "andes":  43,
+                          "andes":  9,
                           "margarita":  13,
                           "capital":  61,
                           "barcelona":  0,
@@ -527,7 +540,7 @@
                           "margarita":  20,
                           "capital":  90,
                           "barcelona":  53,
-                          "cagua":  0,
+                          "cagua":  480,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  31,
                           "bolivar":  41
@@ -540,7 +553,7 @@
                           "margarita":  9,
                           "capital":  86,
                           "barcelona":  97,
-                          "cagua":  908,
+                          "cagua":  1628,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  82,
                           "bolivar":  27
@@ -575,7 +588,7 @@
                           "zulia":  44,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
-                          "andes":  110,
+                          "andes":  49,
                           "margarita":  0,
                           "capital":  46,
                           "barcelona":  39,
@@ -666,7 +679,7 @@
                           "zulia":  63,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
-                          "andes":  60,
+                          "andes":  50,
                           "margarita":  71,
                           "capital":  11,
                           "barcelona":  85,
@@ -962,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 08:20:47",
+    "ultima_actualizacion":  "18/12/2026 08:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1586,7 +1599,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  10,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0928-180926",
@@ -1686,7 +1699,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  76,
+                      "cantidad":  75,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "0328-140326",
@@ -2655,6 +2668,16 @@
                       "fecha_vencimiento":  "05-03-2027"
                   },
                   {
+                      "codigo":  "4MMA029",
+                      "cantidad":  657,
+                      "fecha_fabricacion":  "17-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0827-171226",
+                      "descripcion":  "MAYOKETCHUP 24 X 185G",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-08-2027"
+                  },
+                  {
                       "codigo":  "4MNA008",
                       "cantidad":  88,
                       "fecha_fabricacion":  "16-11-2026",
@@ -2976,7 +2999,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  25,
+                      "cantidad":  12,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-011226",
@@ -3326,17 +3349,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "08-12-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "1228-081226",
-                      "descripcion":  "ALCAPARRAS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "07-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA025",
-                      "cantidad":  59,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "10-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-101226",
@@ -3446,7 +3459,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  51,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1228-151226",
@@ -3533,6 +3546,16 @@
                       "descripcion":  "SALSA DE AJO 24 X 150 CC",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA005",
+                      "cantidad":  480,
+                      "fecha_fabricacion":  "16-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-161226",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-12-2028"
                   },
                   {
                       "codigo":  "4MSA005",
@@ -3653,6 +3676,16 @@
                       "descripcion":  "SALSA DE SOYA 24 X 150CC",
                       "um":  "CJ",
                       "fecha_vencimiento":  "09-12-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
+                      "cantidad":  720,
+                      "fecha_fabricacion":  "17-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-17122026",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-12-2028"
                   },
                   {
                       "codigo":  "4MSA006",
@@ -3966,7 +3999,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  110,
+                      "cantidad":  49,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1128-061126",
@@ -4556,7 +4589,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  60,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ANDES",
                       "lote":  "1127-28112026 NV",
@@ -6295,5 +6328,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44330
+    "total_general_cajas":  46028
 };
