@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  2296
+                          "cajas":  2308
                       },
                       {
                           "almacen":  "CAGUA",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2868
+                          "cajas":  2772
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -230,7 +230,7 @@
                           "barcelona":  25,
                           "cagua":  39,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                          "barquisimeto":  15,
+                          "barquisimeto":  17,
                           "bolivar":  0
                       },
                       {
@@ -308,7 +308,7 @@
                           "barcelona":  2,
                           "cagua":  207,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                          "barquisimeto":  20,
+                          "barquisimeto":  22,
                           "bolivar":  49
                       },
                       {
@@ -321,7 +321,7 @@
                           "barcelona":  77,
                           "cagua":  1725,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 198GR",
-                          "barquisimeto":  45,
+                          "barquisimeto":  50,
                           "bolivar":  49
                       },
                       {
@@ -334,7 +334,7 @@
                           "barcelona":  275,
                           "cagua":  2997,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
-                          "barquisimeto":  118,
+                          "barquisimeto":  119,
                           "bolivar":  89
                       },
                       {
@@ -516,7 +516,7 @@
                           "barcelona":  48,
                           "cagua":  204,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
-                          "barquisimeto":  36,
+                          "barquisimeto":  37,
                           "bolivar":  83
                       },
                       {
@@ -533,7 +533,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  25,
+                          "zulia":  21,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  48,
@@ -546,7 +546,7 @@
                           "bolivar":  41
                       },
                       {
-                          "zulia":  122,
+                          "zulia":  119,
                           "codigo":  "4MSA006",
                           "um":  "CJ",
                           "andes":  43,
@@ -555,11 +555,11 @@
                           "barcelona":  97,
                           "cagua":  1612,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
-                          "barquisimeto":  82,
+                          "barquisimeto":  83,
                           "bolivar":  27
                       },
                       {
-                          "zulia":  88,
+                          "zulia":  80,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  99,
@@ -585,7 +585,7 @@
                           "bolivar":  47
                       },
                       {
-                          "zulia":  41,
+                          "zulia":  6,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  29,
@@ -637,7 +637,7 @@
                           "bolivar":  14
                       },
                       {
-                          "zulia":  83,
+                          "zulia":  76,
                           "codigo":  "4MSU002",
                           "um":  "CJ",
                           "andes":  72,
@@ -650,7 +650,7 @@
                           "bolivar":  62
                       },
                       {
-                          "zulia":  6,
+                          "zulia":  0,
                           "codigo":  "4MSU005",
                           "um":  "CJ",
                           "andes":  19,
@@ -806,7 +806,7 @@
                           "bolivar":  8
                       },
                       {
-                          "zulia":  33,
+                          "zulia":  0,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  34,
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 13:50:47",
+    "ultima_actualizacion":  "18/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1359,7 +1359,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  15,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0527-31052026",
@@ -1699,7 +1699,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  20,
+                      "cantidad":  22,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0328-140326",
@@ -1789,7 +1789,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  9,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1128-031126",
@@ -1892,6 +1892,16 @@
                       "cantidad":  275,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BARCELONA",
+                      "lote":  "1228-02122026",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "02-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "02-12-2026",
+                      "ubicacion":  "BARQUISIMETO",
                       "lote":  "1228-02122026",
                       "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                       "um":  "CJ",
@@ -3349,6 +3359,16 @@
                   },
                   {
                       "codigo":  "4MNA025",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "25-11-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1128-25112026",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "25-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
                       "cantidad":  36,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -3579,7 +3599,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  22,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "22-10-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1028-22102026",
@@ -6288,5 +6308,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44144
+    "total_general_cajas":  44060
 };
