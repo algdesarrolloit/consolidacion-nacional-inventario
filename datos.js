@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 12:20:47",
+    "ultima_actualizacion":  "18/12/2026 12:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1389,16 +1389,6 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "MARGARITA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
                       "cantidad":  26,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "ZULIA",
@@ -1659,7 +1649,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  9,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "12-09-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0928-120926",
@@ -1859,7 +1849,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  4,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "20-01-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0128-20012026",
@@ -1969,7 +1959,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  31,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "23-09-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0928-23092026",
@@ -2069,7 +2059,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  9,
+                      "cantidad":  7,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0728-300726",
@@ -2469,7 +2459,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  80,
+                      "cantidad":  68,
                       "fecha_fabricacion":  "23-11-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0527-23112026 NV",
@@ -3809,17 +3799,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "30-09-2026",
-                      "ubicacion":  "MARGARITA",
-                      "lote":  "0928-300926",
-                      "descripcion":  "SALSA INGLESA 24 X 150 CC",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "30-09-2028"
-                  },
-                  {
-                      "codigo":  "4MSA007",
-                      "cantidad":  10,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "02-11-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1128-02112026",
@@ -3949,7 +3929,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  8,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "04-11-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1128-041126",
@@ -4659,7 +4639,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  71,
+                      "cantidad":  65,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1127-12112026",
@@ -5089,7 +5069,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  90,
+                      "cantidad":  75,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1028-14102026",
@@ -5509,7 +5489,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  14,
+                      "cantidad":  11,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0928-18092026",
@@ -6299,7 +6279,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  15,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "16-09-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "0928-160926",
