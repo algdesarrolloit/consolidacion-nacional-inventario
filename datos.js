@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2525
+                          "cajas":  2544
                       },
                       {
                           "almacen":  "ANDES",
@@ -187,7 +187,7 @@
                           "um":  "CJ",
                           "andes":  14,
                           "margarita":  33,
-                          "capital":  69,
+                          "capital":  75,
                           "barcelona":  28,
                           "cagua":  64,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  25,
-                          "capital":  124,
+                          "capital":  137,
                           "barcelona":  3,
                           "cagua":  426,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -975,7 +975,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "18/12/2026 09:20:47",
+    "ultima_actualizacion":  "18/12/2026 09:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1129,7 +1129,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  18,
+                      "cantidad":  24,
                       "fecha_fabricacion":  "23-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-230526",
@@ -1319,7 +1319,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  121,
+                      "cantidad":  134,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -6328,5 +6328,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  45671
+    "total_general_cajas":  45690
 };
