@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "19/12/2026 17:20:46",
+    "ultima_actualizacion":  "19/12/2026 17:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3395,7 +3395,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  135,
+                      "cantidad":  123,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-151226",
@@ -3495,7 +3495,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  430,
+                      "cantidad":  400,
                       "fecha_fabricacion":  "16-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-161226",
