@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  26177
+                          "cajas":  26121
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -384,7 +384,7 @@
                           "margarita":  9,
                           "capital":  353,
                           "barcelona":  454,
-                          "cagua":  1498,
+                          "cagua":  1495,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  183,
                           "bolivar":  280
@@ -553,7 +553,7 @@
                           "margarita":  3,
                           "capital":  57,
                           "barcelona":  2,
-                          "cagua":  135,
+                          "cagua":  123,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -566,7 +566,7 @@
                           "margarita":  0,
                           "capital":  68,
                           "barcelona":  35,
-                          "cagua":  773,
+                          "cagua":  743,
                           "descripcion":  "SALSA DE AJO 24 X 150 CC",
                           "barquisimeto":  0,
                           "bolivar":  32
@@ -605,7 +605,7 @@
                           "margarita":  10,
                           "capital":  16,
                           "barcelona":  24,
-                          "cagua":  476,
+                          "cagua":  475,
                           "descripcion":  "SALSA PICANTE 24 X 150 CC",
                           "barquisimeto":  2,
                           "bolivar":  45
@@ -618,7 +618,7 @@
                           "margarita":  0,
                           "capital":  30,
                           "barcelona":  0,
-                          "cagua":  301,
+                          "cagua":  291,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  0,
                           "bolivar":  54
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "19/12/2026 16:50:46",
+    "ultima_actualizacion":  "19/12/2026 17:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2405,7 +2405,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  760,
+                      "cantidad":  757,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-27112026",
@@ -3885,7 +3885,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  476,
+                      "cantidad":  475,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-25112026",
@@ -4005,7 +4005,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  301,
+                      "cantidad":  291,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-241126",
@@ -6244,5 +6244,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  41154
+    "total_general_cajas":  41098
 };
