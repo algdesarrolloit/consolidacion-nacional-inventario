@@ -67,8 +67,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  50435,
-                                                              "bidones":  917
+                                                              "kg":  50325,
+                                                              "bidones":  915
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -133,8 +133,8 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  88953,
-                          "cajas":  25852
+                          "kg":  88843,
+                          "cajas":  26177
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -169,17 +169,17 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2619
+                          "cajas":  2466
                       },
                       {
                           "almacen":  "BOLIVAR",
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  2264
+                          "cajas":  2024
                       }
                   ],
-    "total_general_kg":  88953,
+    "total_general_kg":  88843,
     "productos":  [
                       {
                           "zulia":  17,
@@ -292,7 +292,7 @@
                           "andes":  0,
                           "margarita":  34,
                           "capital":  23,
-                          "barcelona":  1,
+                          "barcelona":  0,
                           "cagua":  27,
                           "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                           "barquisimeto":  30,
@@ -430,6 +430,19 @@
                       },
                       {
                           "zulia":  0,
+                          "codigo":  "4MMA025",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  325,
+                          "descripcion":  "MAYOSANDWICH 24 X 175 G",
+                          "barquisimeto":  0,
+                          "bolivar":  0
+                      },
+                      {
+                          "zulia":  0,
                           "codigo":  "4MMA029",
                           "um":  "CJ",
                           "andes":  0,
@@ -539,11 +552,11 @@
                           "andes":  0,
                           "margarita":  3,
                           "capital":  57,
-                          "barcelona":  33,
+                          "barcelona":  4,
                           "cagua":  135,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
-                          "bolivar":  84
+                          "bolivar":  1
                       },
                       {
                           "zulia":  8,
@@ -604,11 +617,11 @@
                           "andes":  198,
                           "margarita":  0,
                           "capital":  30,
-                          "barcelona":  93,
+                          "barcelona":  18,
                           "cagua":  301,
                           "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                           "barquisimeto":  0,
-                          "bolivar":  60
+                          "bolivar":  54
                       },
                       {
                           "zulia":  35,
@@ -682,11 +695,11 @@
                           "andes":  0,
                           "margarita":  0,
                           "capital":  6,
-                          "barcelona":  56,
+                          "barcelona":  8,
                           "cagua":  1596,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                           "barquisimeto":  0,
-                          "bolivar":  149
+                          "bolivar":  1
                       },
                       {
                           "zulia":  30,
@@ -764,7 +777,7 @@
                           "cagua":  3,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  55,
-                          "bolivar":  3
+                          "bolivar":  0
                       },
                       {
                           "zulia":  37,
@@ -969,7 +982,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  50435,
+                          "cagua":  50325,
                           "descripcion":  "ACEITUNAS RELLENA CON PIMIENTO",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -988,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "19/12/2026 14:20:46",
+    "ultima_actualizacion":  "19/12/2026 14:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1132,7 +1145,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  42,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1322,7 +1335,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  167,
+                      "cantidad":  140,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1332,7 +1345,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  207,
+                      "cantidad":  206,
                       "fecha_fabricacion":  "14-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-140626",
@@ -1392,7 +1405,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  50,
+                      "cantidad":  48,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1632,7 +1645,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  36,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "18-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-180926",
@@ -1802,7 +1815,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  1713,
+                      "cantidad":  1693,
                       "fecha_fabricacion":  "08-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-081226",
@@ -1912,7 +1925,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  1670,
+                      "cantidad":  1615,
                       "fecha_fabricacion":  "04-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-04122026",
@@ -2042,7 +2055,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  144,
+                      "cantidad":  143,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0728-300726",
@@ -2142,7 +2155,7 @@
                   },
                   {
                       "codigo":  "4MKE011",
-                      "cantidad":  22,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "30-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-300926",
@@ -2262,7 +2275,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  53,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "E-0527-191126",
@@ -2412,7 +2425,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  865,
+                      "cantidad":  800,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-27112026",
@@ -2651,6 +2664,16 @@
                       "fecha_vencimiento":  "18-06-2027"
                   },
                   {
+                      "codigo":  "4MMA025",
+                      "cantidad":  325,
+                      "fecha_fabricacion":  "18-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-18122026",
+                      "descripcion":  "MAYOSANDWICH 24 X 175 G",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-06-2027"
+                  },
+                  {
                       "codigo":  "4MMA029",
                       "cantidad":  657,
                       "fecha_fabricacion":  "17-12-2026",
@@ -2702,7 +2725,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  512,
+                      "cantidad":  478,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-141226",
@@ -2812,7 +2835,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  591,
+                      "cantidad":  555,
                       "fecha_fabricacion":  "03-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-031226",
@@ -2922,7 +2945,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  212,
+                      "cantidad":  198,
                       "fecha_fabricacion":  "16-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-161226",
@@ -3002,7 +3025,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  586,
+                      "cantidad":  572,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-011226",
@@ -3112,7 +3135,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  195,
+                      "cantidad":  177,
                       "fecha_fabricacion":  "02-12-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-021225",
@@ -3212,7 +3235,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  105,
+                      "cantidad":  90,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-051226",
@@ -3322,7 +3345,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  92,
+                      "cantidad":  46,
                       "fecha_fabricacion":  "10-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-101226",
@@ -3402,7 +3425,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  185,
+                      "cantidad":  152,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-151226",
@@ -3622,7 +3645,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  130,
+                      "cantidad":  128,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-021226",
@@ -3892,7 +3915,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  486,
+                      "cantidad":  485,
                       "fecha_fabricacion":  "25-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-25112026",
@@ -4022,7 +4045,7 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  348,
+                      "cantidad":  343,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-241126",
@@ -4112,7 +4135,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  36,
+                      "cantidad":  16,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1027-131026",
@@ -4562,7 +4585,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  216,
+                      "cantidad":  206,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1127-28112026 NV",
@@ -4662,7 +4685,7 @@
                   },
                   {
                       "codigo":  "4MSU017",
-                      "cantidad":  61,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "21-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1027-21102026",
@@ -4822,7 +4845,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  140,
+                      "cantidad":  128,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0828-12082026",
@@ -4982,7 +5005,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  23,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-24112026",
@@ -5072,7 +5095,7 @@
                   },
                   {
                       "codigo":  "4MTO014",
-                      "cantidad":  219,
+                      "cantidad":  193,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-061126",
@@ -5192,7 +5215,7 @@
                   },
                   {
                       "codigo":  "4MTO016",
-                      "cantidad":  179,
+                      "cantidad":  173,
                       "fecha_fabricacion":  "21-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0928-210926",
@@ -5282,7 +5305,7 @@
                   },
                   {
                       "codigo":  "4MTO017",
-                      "cantidad":  25,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "25-08-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0828-25082026",
@@ -5482,7 +5505,7 @@
                   },
                   {
                       "codigo":  "4MTO033",
-                      "cantidad":  147,
+                      "cantidad":  142,
                       "fecha_fabricacion":  "17-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-17112026",
@@ -6062,7 +6085,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  33,
+                      "cantidad":  13,
                       "fecha_fabricacion":  "01-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-011026",
@@ -6212,7 +6235,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  59,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-131026",
@@ -6281,5 +6304,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  41262
+    "total_general_cajas":  41194
 };
