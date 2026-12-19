@@ -107,8 +107,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  4680,
-                                                              "bidones":  26
+                                                              "kg":  12780,
+                                                              "bidones":  71
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -133,7 +133,7 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  88843,
+                          "kg":  96943,
                           "cajas":  26177
                       },
                       {
@@ -179,7 +179,7 @@
                           "cajas":  2024
                       }
                   ],
-    "total_general_kg":  88843,
+    "total_general_kg":  96943,
     "productos":  [
                       {
                           "zulia":  17,
@@ -995,13 +995,13 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  4680,
+                          "cagua":  12780,
                           "descripcion":  "ALCAPARRAS",
                           "barquisimeto":  0,
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "19/12/2026 15:20:46",
+    "ultima_actualizacion":  "19/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1075,7 +1075,7 @@
                   },
                   {
                       "codigo":  "1VEG003",
-                      "cantidad":  4680,
+                      "cantidad":  12780,
                       "fecha_fabricacion":  "10-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0929-100926-316",
@@ -1612,16 +1612,6 @@
                       "descripcion":  "GALLETAS WAFER RELLENA VAINILLA BAUDUCCO 12X14x30 GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "08-06-2027"
-                  },
-                  {
-                      "codigo":  "4MES002",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "18-09-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0928-180926",
-                      "descripcion":  "ADOBO COMPLETO 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "18-09-2028"
                   },
                   {
                       "codigo":  "4MES002",
@@ -2585,16 +2575,6 @@
                   },
                   {
                       "codigo":  "4MMA014",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "05-11-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0327-05112026",
-                      "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "05-03-2027"
-                  },
-                  {
-                      "codigo":  "4MMA014",
                       "cantidad":  5,
                       "fecha_fabricacion":  "05-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -2905,7 +2885,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  30,
+                      "cantidad":  21,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-20112026",
@@ -3385,7 +3365,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  63,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-151226",
@@ -3965,16 +3945,6 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  93,
-                      "fecha_fabricacion":  "24-11-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "1128-241126",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "24-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA009",
                       "cantidad":  144,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARQUISIMETO",
@@ -4452,16 +4422,6 @@
                       "descripcion":  "SALSA BARBECUE 24 X 400 GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-09-2028"
-                  },
-                  {
-                      "codigo":  "4MSU014",
-                      "cantidad":  56,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "E-0527-201126",
-                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
                   },
                   {
                       "codigo":  "4MSU014",
@@ -5055,7 +5015,7 @@
                   },
                   {
                       "codigo":  "4MTO014",
-                      "cantidad":  4,
+                      "cantidad":  2,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-061126",
