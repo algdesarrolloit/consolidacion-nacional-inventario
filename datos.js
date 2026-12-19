@@ -155,14 +155,14 @@
                           "campo":  "margarita",
                           "codigo":  "MAR",
                           "kg":  0,
-                          "cajas":  583
+                          "cajas":  536
                       },
                       {
                           "almacen":  "ZULIA",
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2647
+                          "cajas":  2592
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -186,7 +186,7 @@
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  13,
-                          "margarita":  18,
+                          "margarita":  16,
                           "capital":  72,
                           "barcelona":  28,
                           "cagua":  43,
@@ -212,7 +212,7 @@
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  0,
-                          "margarita":  10,
+                          "margarita":  8,
                           "capital":  133,
                           "barcelona":  3,
                           "cagua":  382,
@@ -286,7 +286,7 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  11,
+                          "zulia":  9,
                           "codigo":  "4MES002",
                           "um":  "CJ",
                           "andes":  0,
@@ -312,7 +312,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  74,
+                          "zulia":  73,
                           "codigo":  "4MKE003",
                           "um":  "CJ",
                           "andes":  67,
@@ -325,11 +325,11 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  82,
+                          "zulia":  68,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  133,
-                          "margarita":  44,
+                          "margarita":  39,
                           "capital":  114,
                           "barcelona":  275,
                           "cagua":  2714,
@@ -342,7 +342,7 @@
                           "codigo":  "4MKE009",
                           "um":  "CJ",
                           "andes":  49,
-                          "margarita":  5,
+                          "margarita":  4,
                           "capital":  23,
                           "barcelona":  40,
                           "cagua":  144,
@@ -377,7 +377,7 @@
                           "bolivar":  163
                       },
                       {
-                          "zulia":  468,
+                          "zulia":  463,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  358,
@@ -403,7 +403,7 @@
                           "bolivar":  20
                       },
                       {
-                          "zulia":  16,
+                          "zulia":  6,
                           "codigo":  "4MMA014",
                           "um":  "CJ",
                           "andes":  0,
@@ -481,7 +481,7 @@
                           "bolivar":  116
                       },
                       {
-                          "zulia":  107,
+                          "zulia":  102,
                           "codigo":  "4MNA011",
                           "um":  "CJ",
                           "andes":  29,
@@ -520,7 +520,7 @@
                           "bolivar":  50
                       },
                       {
-                          "zulia":  56,
+                          "zulia":  51,
                           "codigo":  "4MNA025",
                           "um":  "CJ",
                           "andes":  0,
@@ -533,7 +533,7 @@
                           "bolivar":  82
                       },
                       {
-                          "zulia":  32,
+                          "zulia":  27,
                           "codigo":  "4MNA027",
                           "um":  "CJ",
                           "andes":  0,
@@ -546,7 +546,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  15,
+                          "zulia":  14,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  27,
@@ -572,7 +572,7 @@
                           "bolivar":  24
                       },
                       {
-                          "zulia":  70,
+                          "zulia":  69,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  95,
@@ -689,11 +689,11 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  32,
+                          "zulia":  30,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  148,
-                          "margarita":  18,
+                          "margarita":  16,
                           "capital":  9,
                           "barcelona":  85,
                           "cagua":  1106,
@@ -754,11 +754,11 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  40,
+                          "zulia":  38,
                           "codigo":  "4MTO013",
                           "um":  "CJ",
                           "andes":  178,
-                          "margarita":  35,
+                          "margarita":  20,
                           "capital":  98,
                           "barcelona":  69,
                           "cagua":  26,
@@ -849,7 +849,7 @@
                           "codigo":  "4MTO046",
                           "um":  "CJ",
                           "andes":  63,
-                          "margarita":  10,
+                          "margarita":  0,
                           "capital":  6,
                           "barcelona":  17,
                           "cagua":  15,
@@ -901,7 +901,7 @@
                           "codigo":  "4MTO054",
                           "um":  "CJ",
                           "andes":  44,
-                          "margarita":  10,
+                          "margarita":  0,
                           "capital":  6,
                           "barcelona":  23,
                           "cagua":  118,
@@ -936,7 +936,7 @@
                           "bolivar":  4
                       },
                       {
-                          "zulia":  35,
+                          "zulia":  33,
                           "codigo":  "4MVI004",
                           "um":  "CJ",
                           "andes":  67,
@@ -988,7 +988,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "19/12/2026 10:20:46",
+    "ultima_actualizacion":  "19/12/2026 10:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1652,7 +1652,7 @@
                   },
                   {
                       "codigo":  "4MES002",
-                      "cantidad":  15,
+                      "cantidad":  9,
                       "fecha_fabricacion":  "12-09-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0928-120926",
@@ -1842,7 +1842,7 @@
                   },
                   {
                       "codigo":  "4MKE003",
-                      "cantidad":  77,
+                      "cantidad":  73,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-031126",
@@ -1962,7 +1962,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  88,
+                      "cantidad":  68,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1228-02122026",
@@ -2052,7 +2052,7 @@
                   },
                   {
                       "codigo":  "4MKE009",
-                      "cantidad":  54,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "30-07-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0728-300726",
@@ -2282,7 +2282,7 @@
                   },
                   {
                       "codigo":  "4MMA003",
-                      "cantidad":  30,
+                      "cantidad":  27,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-18112026",
@@ -2442,7 +2442,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  250,
+                      "cantidad":  231,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-26112026",
@@ -2612,7 +2612,7 @@
                   },
                   {
                       "codigo":  "4MMA014",
-                      "cantidad":  16,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "05-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0327-05112026",
@@ -3032,7 +3032,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  65,
+                      "cantidad":  58,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-28112026NV",
@@ -3362,7 +3362,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  58,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-26112026 NV",
@@ -3402,7 +3402,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  34,
+                      "cantidad":  27,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1228-14122026",
@@ -3492,7 +3492,7 @@
                   },
                   {
                       "codigo":  "4MSA005",
-                      "cantidad":  21,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "18-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-18112026",
@@ -3632,7 +3632,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  59,
+                      "cantidad":  57,
                       "fecha_fabricacion":  "06-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-061126",
@@ -3752,7 +3752,7 @@
                   },
                   {
                       "codigo":  "4MSA007",
-                      "cantidad":  78,
+                      "cantidad":  69,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-121126",
@@ -3872,7 +3872,7 @@
                   },
                   {
                       "codigo":  "4MSA008",
-                      "cantidad":  2,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "04-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-041126",
@@ -3969,16 +3969,6 @@
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
                       "fecha_vencimiento":  "24-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA009",
-                      "cantidad":  6,
-                      "fecha_fabricacion":  "06-11-2026",
-                      "ubicacion":  "ZULIA",
-                      "lote":  "1128-061126",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "06-11-2028"
                   },
                   {
                       "codigo":  "4MSA013",
@@ -4332,7 +4322,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  75,
+                      "cantidad":  70,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1128-03112026",
@@ -4542,7 +4532,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  43,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1127-28112026 NV",
@@ -4972,7 +4962,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  24,
+                      "cantidad":  18,
                       "fecha_fabricacion":  "14-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-14102026",
@@ -6041,16 +6031,6 @@
                       "fecha_vencimiento":  "07-09-2028"
                   },
                   {
-                      "codigo":  "4MVI002",
-                      "cantidad":  2,
-                      "fecha_fabricacion":  "29-09-2026",
-                      "ubicacion":  "ZULIA",
-                      "lote":  "0928-290926",
-                      "descripcion":  "VINAGRE 12 X 1000ML",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "29-09-2028"
-                  },
-                  {
                       "codigo":  "4MVI004",
                       "cantidad":  3,
                       "fecha_fabricacion":  "08-10-2026",
@@ -6172,7 +6152,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  39,
+                      "cantidad":  33,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-131026",
@@ -6181,5 +6161,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  44568
+    "total_general_cajas":  44466
 };
