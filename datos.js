@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2818
+                          "cajas":  2828
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -325,7 +325,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  68,
+                          "zulia":  71,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  133,
@@ -377,7 +377,7 @@
                           "bolivar":  163
                       },
                       {
-                          "zulia":  568,
+                          "zulia":  573,
                           "codigo":  "4MMA006",
                           "um":  "CJ",
                           "andes":  358,
@@ -650,7 +650,7 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  1,
                           "codigo":  "4MSA017",
                           "um":  "CJ",
                           "andes":  27,
@@ -702,7 +702,7 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  30,
+                          "zulia":  31,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  148,
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 14:20:46",
+    "ultima_actualizacion":  "21/12/2026 14:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1905,7 +1905,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  68,
+                      "cantidad":  71,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1228-02122026",
@@ -2395,7 +2395,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  337,
+                      "cantidad":  342,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0527-27112026",
@@ -4104,6 +4104,16 @@
                       "fecha_vencimiento":  "10-09-2027"
                   },
                   {
+                      "codigo":  "4MSA017",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "10-09-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "0927-090926",
+                      "descripcion":  "SALSA DE AJO 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "10-09-2027"
+                  },
+                  {
                       "codigo":  "4MSU002",
                       "cantidad":  18,
                       "fecha_fabricacion":  "28-07-2026",
@@ -4375,7 +4385,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  30,
+                      "cantidad":  31,
                       "fecha_fabricacion":  "28-11-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1127-28112026 NV",
@@ -6014,5 +6024,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42367
+    "total_general_cajas":  42377
 };
