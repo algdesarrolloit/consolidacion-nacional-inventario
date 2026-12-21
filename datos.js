@@ -141,7 +141,7 @@
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2451
+                          "cajas":  2440
                       },
                       {
                           "almacen":  "ANDES",
@@ -213,7 +213,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  8,
-                          "capital":  131,
+                          "capital":  130,
                           "barcelona":  3,
                           "cagua":  336,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
@@ -226,7 +226,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  0,
-                          "capital":  16,
+                          "capital":  15,
                           "barcelona":  25,
                           "cagua":  43,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
@@ -382,7 +382,7 @@
                           "um":  "CJ",
                           "andes":  358,
                           "margarita":  9,
-                          "capital":  353,
+                          "capital":  351,
                           "barcelona":  455,
                           "cagua":  1492,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
@@ -460,7 +460,7 @@
                           "um":  "CJ",
                           "andes":  80,
                           "margarita":  23,
-                          "capital":  76,
+                          "capital":  75,
                           "barcelona":  50,
                           "cagua":  472,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
@@ -486,7 +486,7 @@
                           "um":  "CJ",
                           "andes":  6,
                           "margarita":  36,
-                          "capital":  93,
+                          "capital":  91,
                           "barcelona":  21,
                           "cagua":  55,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
@@ -512,7 +512,7 @@
                           "um":  "CJ",
                           "andes":  16,
                           "margarita":  0,
-                          "capital":  43,
+                          "capital":  41,
                           "barcelona":  114,
                           "cagua":  730,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
@@ -551,7 +551,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  3,
-                          "capital":  57,
+                          "capital":  55,
                           "barcelona":  2,
                           "cagua":  9,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 10:20:46",
+    "ultima_actualizacion":  "21/12/2026 10:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1335,7 +1335,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  131,
+                      "cantidad":  130,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -1395,7 +1395,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -2405,7 +2405,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  38,
+                      "cantidad":  36,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-26112026",
@@ -2685,7 +2685,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "06-07-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0728-060726",
@@ -2905,7 +2905,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  93,
+                      "cantidad":  91,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3135,7 +3135,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  3,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "12-12-2025",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-12122025",
@@ -3415,7 +3415,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  57,
+                      "cantidad":  55,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-14122026",
@@ -6264,5 +6264,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42375
+    "total_general_cajas":  42364
 };
