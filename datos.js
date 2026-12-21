@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  27477
+                          "cajas":  27494
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2820
+                          "cajas":  2818
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -208,7 +208,7 @@
                           "bolivar":  27
                       },
                       {
-                          "zulia":  7,
+                          "zulia":  5,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  0,
@@ -670,7 +670,7 @@
                           "margarita":  0,
                           "capital":  19,
                           "barcelona":  147,
-                          "cagua":  1371,
+                          "cagua":  1388,
                           "descripcion":  "SALSA BARBECUE 24 X 198 GR",
                           "barquisimeto":  20,
                           "bolivar":  60
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 13:50:46",
+    "ultima_actualizacion":  "21/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1315,7 +1315,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  7,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-130626",
@@ -4165,7 +4165,7 @@
                   },
                   {
                       "codigo":  "4MSU002",
-                      "cantidad":  958,
+                      "cantidad":  975,
                       "fecha_fabricacion":  "03-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1128-03112026",
@@ -6014,5 +6014,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42352
+    "total_general_cajas":  42367
 };
