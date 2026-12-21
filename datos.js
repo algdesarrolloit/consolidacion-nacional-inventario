@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  26121
+                          "cajas":  27651
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -488,7 +488,7 @@
                           "margarita":  36,
                           "capital":  93,
                           "barcelona":  21,
-                          "cagua":  180,
+                          "cagua":  55,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  29,
                           "bolivar":  107
@@ -501,7 +501,7 @@
                           "margarita":  1,
                           "capital":  85,
                           "barcelona":  34,
-                          "cagua":  556,
+                          "cagua":  2194,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  45,
                           "bolivar":  45
@@ -514,7 +514,7 @@
                           "margarita":  0,
                           "capital":  43,
                           "barcelona":  114,
-                          "cagua":  732,
+                          "cagua":  733,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
                           "barquisimeto":  77,
                           "bolivar":  27
@@ -540,7 +540,7 @@
                           "margarita":  5,
                           "capital":  60,
                           "barcelona":  18,
-                          "cagua":  31,
+                          "cagua":  32,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  2,
                           "bolivar":  71
@@ -553,7 +553,7 @@
                           "margarita":  3,
                           "capital":  57,
                           "barcelona":  2,
-                          "cagua":  123,
+                          "cagua":  124,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -631,7 +631,7 @@
                           "margarita":  7,
                           "capital":  2,
                           "barcelona":  16,
-                          "cagua":  15,
+                          "cagua":  29,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  11,
                           "bolivar":  9
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 09:20:46",
+    "ultima_actualizacion":  "21/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1895,7 +1895,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  87,
+                      "cantidad":  86,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1228-02122026",
@@ -2685,7 +2685,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  30,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-191126",
@@ -2905,9 +2905,19 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  117,
+                      "cantidad":  116,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "BOLIVAR",
+                      "lote":  "1128-20112026",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA010",
+                      "cantidad":  5,
+                      "fecha_fabricacion":  "20-11-2026",
+                      "ubicacion":  "CAGUA",
                       "lote":  "1128-20112026",
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                       "um":  "CJ",
@@ -3005,6 +3015,26 @@
                   },
                   {
                       "codigo":  "4MNA011",
+                      "cantidad":  1404,
+                      "fecha_fabricacion":  "03-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-031226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "03-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  234,
+                      "fecha_fabricacion":  "04-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-041226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "04-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
                       "cantidad":  85,
                       "fecha_fabricacion":  "01-12-2026",
                       "ubicacion":  "CAPITAL",
@@ -3099,6 +3129,16 @@
                       "fecha_fabricacion":  "11-03-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0328 110326",
+                      "descripcion":  "ENCURTIDOS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "11-03-2028"
+                  },
+                  {
+                      "codigo":  "4MNA014",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "11-03-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0328-110326",
                       "descripcion":  "ENCURTIDOS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "11-03-2028"
@@ -3315,6 +3355,16 @@
                   },
                   {
                       "codigo":  "4MNA025",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "26-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-26112026 NV",
+                      "descripcion":  "ALCAPARRAS 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "26-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA025",
                       "cantidad":  31,
                       "fecha_fabricacion":  "10-12-2026",
                       "ubicacion":  "CAGUA",
@@ -3392,6 +3442,16 @@
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "24-11-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1128-24112026",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "24-11-2028"
                   },
                   {
                       "codigo":  "4MNA027",
@@ -4088,6 +4148,16 @@
                       "cantidad":  10,
                       "fecha_fabricacion":  "08-10-2026",
                       "ubicacion":  "BOLIVAR",
+                      "lote":  "1027-08102026",
+                      "descripcion":  "SALSA INGLESA 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "08-10-2027"
+                  },
+                  {
+                      "codigo":  "4MSA013",
+                      "cantidad":  14,
+                      "fecha_fabricacion":  "08-10-2026",
+                      "ubicacion":  "CAGUA",
                       "lote":  "1027-08102026",
                       "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                       "um":  "CJ",
@@ -6244,5 +6314,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  41098
+    "total_general_cajas":  42628
 };
