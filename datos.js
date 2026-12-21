@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  27489
+                          "cajas":  27487
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -462,7 +462,7 @@
                           "margarita":  23,
                           "capital":  75,
                           "barcelona":  50,
-                          "cagua":  472,
+                          "cagua":  471,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  171,
                           "bolivar":  21
@@ -553,7 +553,7 @@
                           "margarita":  3,
                           "capital":  55,
                           "barcelona":  2,
-                          "cagua":  9,
+                          "cagua":  8,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
                           "barquisimeto":  0,
                           "bolivar":  1
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 10:50:46",
+    "ultima_actualizacion":  "21/12/2026 11:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2675,7 +2675,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  472,
+                      "cantidad":  471,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-141226",
@@ -3405,7 +3405,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  9,
+                      "cantidad":  8,
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-151226",
@@ -6264,5 +6264,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42364
+    "total_general_cajas":  42362
 };
