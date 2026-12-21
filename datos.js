@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  27568
+                          "cajas":  27562
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,14 +162,14 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2828
+                          "cajas":  2840
                       },
                       {
                           "almacen":  "BARCELONA",
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2427
+                          "cajas":  2344
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -182,13 +182,13 @@
     "total_general_kg":  96943,
     "productos":  [
                       {
-                          "zulia":  5,
+                          "zulia":  17,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  16,
                           "capital":  72,
-                          "barcelona":  28,
+                          "barcelona":  0,
                           "cagua":  20,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  0,
@@ -201,7 +201,7 @@
                           "andes":  0,
                           "margarita":  0,
                           "capital":  2,
-                          "barcelona":  31,
+                          "barcelona":  0,
                           "cagua":  57,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  0,
@@ -214,7 +214,7 @@
                           "andes":  0,
                           "margarita":  8,
                           "capital":  130,
-                          "barcelona":  3,
+                          "barcelona":  0,
                           "cagua":  337,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
@@ -227,7 +227,7 @@
                           "andes":  0,
                           "margarita":  0,
                           "capital":  14,
-                          "barcelona":  25,
+                          "barcelona":  0,
                           "cagua":  58,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  0,
@@ -462,7 +462,7 @@
                           "margarita":  23,
                           "capital":  75,
                           "barcelona":  50,
-                          "cagua":  470,
+                          "cagua":  467,
                           "descripcion":  "ACEITUNAS ENTERAS 12 X 500GR",
                           "barquisimeto":  171,
                           "bolivar":  21
@@ -474,7 +474,7 @@
                           "andes":  156,
                           "margarita":  17,
                           "capital":  114,
-                          "barcelona":  101,
+                          "barcelona":  102,
                           "cagua":  552,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  74,
@@ -488,7 +488,7 @@
                           "margarita":  36,
                           "capital":  80,
                           "barcelona":  21,
-                          "cagua":  54,
+                          "cagua":  51,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  29,
                           "bolivar":  107
@@ -526,7 +526,7 @@
                           "andes":  37,
                           "margarita":  7,
                           "capital":  40,
-                          "barcelona":  55,
+                          "barcelona":  56,
                           "cagua":  639,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  81,
@@ -708,7 +708,7 @@
                           "andes":  148,
                           "margarita":  16,
                           "capital":  9,
-                          "barcelona":  83,
+                          "barcelona":  84,
                           "cagua":  1082,
                           "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                           "barquisimeto":  15,
@@ -773,7 +773,7 @@
                           "andes":  178,
                           "margarita":  20,
                           "capital":  98,
-                          "barcelona":  34,
+                          "barcelona":  35,
                           "cagua":  3,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  55,
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 15:50:46",
+    "ultima_actualizacion":  "21/12/2026 16:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1105,16 +1105,6 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  28,
-                      "fecha_fabricacion":  "15-06-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0627-150626",
-                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA016",
                       "cantidad":  19,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BOLIVAR",
@@ -1165,23 +1155,13 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  5,
+                      "cantidad":  17,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-150626",
                       "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA017",
-                      "cantidad":  31,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
                   },
                   {
                       "codigo":  "4CNA017",
@@ -1212,16 +1192,6 @@
                       "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  3,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -1295,16 +1265,6 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  25,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "BARCELONA",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA019",
                       "cantidad":  58,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
@@ -1315,7 +1275,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  15,
+                      "cantidad":  14,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-31052026",
@@ -2315,7 +2275,7 @@
                   },
                   {
                       "codigo":  "4MMA006",
-                      "cantidad":  36,
+                      "cantidad":  35,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0527-26112026",
@@ -2575,7 +2535,7 @@
                   },
                   {
                       "codigo":  "4MNA008",
-                      "cantidad":  470,
+                      "cantidad":  467,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-141226",
@@ -2655,7 +2615,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  101,
+                      "cantidad":  102,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-111126",
@@ -2705,7 +2665,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  58,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-111126",
@@ -2805,7 +2765,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  54,
+                      "cantidad":  51,
                       "fecha_fabricacion":  "16-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-161226",
@@ -2815,7 +2775,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  91,
+                      "cantidad":  80,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-20112026",
@@ -3055,16 +3015,6 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "12-12-2025",
-                      "ubicacion":  "CAPITAL",
-                      "lote":  "1228-12122025",
-                      "descripcion":  "ENCURTIDOS 12 X 500GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-12-2028"
-                  },
-                  {
-                      "codigo":  "4MNA014",
                       "cantidad":  40,
                       "fecha_fabricacion":  "12-12-2025",
                       "ubicacion":  "CAPITAL",
@@ -3095,7 +3045,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  55,
+                      "cantidad":  56,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-051226",
@@ -3225,7 +3175,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  12,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1128-26112026 NV",
@@ -3285,7 +3235,7 @@
                   },
                   {
                       "codigo":  "4MNA027",
-                      "cantidad":  55,
+                      "cantidad":  34,
                       "fecha_fabricacion":  "14-12-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "1228-14122026",
@@ -4275,7 +4225,7 @@
                   },
                   {
                       "codigo":  "4MSU015",
-                      "cantidad":  83,
+                      "cantidad":  84,
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1127-12112026",
@@ -4595,7 +4545,7 @@
                   },
                   {
                       "codigo":  "4MTO011",
-                      "cantidad":  27,
+                      "cantidad":  26,
                       "fecha_fabricacion":  "12-08-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0828-12082026",
@@ -4685,7 +4635,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  34,
+                      "cantidad":  35,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-24112026",
@@ -5984,5 +5934,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42310
+    "total_general_cajas":  42233
 };
