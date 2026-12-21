@@ -148,7 +148,7 @@
                           "campo":  "andes",
                           "codigo":  "AND",
                           "kg":  0,
-                          "cajas":  3111
+                          "cajas":  3097
                       },
                       {
                           "almacen":  "MARGARITA",
@@ -185,7 +185,7 @@
                           "zulia":  5,
                           "codigo":  "4CNA016",
                           "um":  "CJ",
-                          "andes":  13,
+                          "andes":  0,
                           "margarita":  16,
                           "capital":  72,
                           "barcelona":  28,
@@ -198,7 +198,7 @@
                           "zulia":  0,
                           "codigo":  "4CNA017",
                           "um":  "CJ",
-                          "andes":  1,
+                          "andes":  0,
                           "margarita":  0,
                           "capital":  2,
                           "barcelona":  31,
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "21/12/2026 14:50:46",
+    "ultima_actualizacion":  "21/12/2026 15:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1105,16 +1105,6 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  13,
-                      "fecha_fabricacion":  "15-06-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0627-150626",
-                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA016",
                       "cantidad":  28,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BARCELONA",
@@ -1182,16 +1172,6 @@
                       "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA017",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "ANDES",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
                   },
                   {
                       "codigo":  "4CNA017",
@@ -6024,5 +6004,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42377
+    "total_general_cajas":  42363
 };
