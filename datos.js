@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  30590
+                          "cajas":  30584
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -189,7 +189,7 @@
                           "margarita":  16,
                           "capital":  72,
                           "barcelona":  0,
-                          "cagua":  79,
+                          "cagua":  77,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  1,
                           "bolivar":  0
@@ -202,7 +202,7 @@
                           "margarita":  0,
                           "capital":  2,
                           "barcelona":  0,
-                          "cagua":  138,
+                          "cagua":  137,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -215,7 +215,7 @@
                           "margarita":  8,
                           "capital":  130,
                           "barcelona":  0,
-                          "cagua":  371,
+                          "cagua":  369,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -228,7 +228,7 @@
                           "margarita":  0,
                           "capital":  12,
                           "barcelona":  0,
-                          "cagua":  109,
+                          "cagua":  108,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 15:20:46",
+    "ultima_actualizacion":  "22/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -5954,5 +5954,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  45157
+    "total_general_cajas":  45151
 };
