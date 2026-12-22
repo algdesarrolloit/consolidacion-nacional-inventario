@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 09:50:46",
+    "ultima_actualizacion":  "22/12/2026 10:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1082,6 +1082,16 @@
                       "descripcion":  "ALCAPARRAS",
                       "um":  "CJ",
                       "fecha_vencimiento":  "10-09-2029"
+                  },
+                  {
+                      "codigo":  "4BOL001",
+                      "cantidad":  14000,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "ME 091126-001",
+                      "descripcion":  "BOLSA PARA PAN DE JAMON ALG",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4BOL001",
@@ -1956,16 +1966,6 @@
                   {
                       "codigo":  "4MKE011",
                       "cantidad":  10,
-                      "fecha_fabricacion":  "03-08-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0127-03082026",
-                      "descripcion":  "SALSA DE TOMATE KETCHUP 4 X 3.85 KG",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "03-01-2027"
-                  },
-                  {
-                      "codigo":  "4MKE011",
-                      "cantidad":  10,
                       "fecha_fabricacion":  "10-08-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0227-10082026",
@@ -2425,7 +2425,7 @@
                   },
                   {
                       "codigo":  "4MMA014",
-                      "cantidad":  7,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0627-02122026",
@@ -2755,7 +2755,7 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  107,
+                      "cantidad":  106,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-20112026",
@@ -3155,7 +3155,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  30,
+                      "cantidad":  29,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-27112026",
@@ -4165,16 +4165,6 @@
                   },
                   {
                       "codigo":  "4MSU014",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "20-11-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "E-0527-201126",
-                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4MSU014",
                       "cantidad":  187,
                       "fecha_fabricacion":  "06-10-2026",
                       "ubicacion":  "CAGUA",
@@ -4955,7 +4945,7 @@
                   },
                   {
                       "codigo":  "4MTO017",
-                      "cantidad":  7,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "25-08-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "0828-25082026",
@@ -5375,7 +5365,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  27,
+                      "cantidad":  26,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-091126",
