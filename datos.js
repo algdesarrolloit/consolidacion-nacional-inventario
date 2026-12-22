@@ -176,7 +176,7 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  2024
+                          "cajas":  1956
                       }
                   ],
     "total_general_kg":  96943,
@@ -192,7 +192,7 @@
                           "cagua":  20,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  1,
-                          "bolivar":  19
+                          "bolivar":  0
                       },
                       {
                           "zulia":  0,
@@ -205,7 +205,7 @@
                           "cagua":  57,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  0,
-                          "bolivar":  27
+                          "bolivar":  0
                       },
                       {
                           "zulia":  5,
@@ -218,7 +218,7 @@
                           "cagua":  345,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
-                          "bolivar":  22
+                          "bolivar":  0
                       },
                       {
                           "zulia":  0,
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 08:50:46",
+    "ultima_actualizacion":  "22/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1115,16 +1115,6 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  19,
-                      "fecha_fabricacion":  "15-06-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0627-150626",
-                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "15-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA016",
                       "cantidad":  20,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
@@ -1175,16 +1165,6 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  27,
-                      "fecha_fabricacion":  "31-05-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0527-31052026",
-                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA017",
                       "cantidad":  57,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
@@ -1202,26 +1182,6 @@
                       "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "31-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  12,
-                      "fecha_fabricacion":  "12-06-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0627-120626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "12-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  10,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -5954,5 +5914,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42242
+    "total_general_cajas":  42174
 };
