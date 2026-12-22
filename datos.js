@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  27698
+                          "cajas":  30572
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -384,7 +384,7 @@
                           "margarita":  9,
                           "capital":  350,
                           "barcelona":  455,
-                          "cagua":  1473,
+                          "cagua":  2773,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  183,
                           "bolivar":  280
@@ -501,7 +501,7 @@
                           "margarita":  1,
                           "capital":  85,
                           "barcelona":  34,
-                          "cagua":  2194,
+                          "cagua":  2940,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  45,
                           "bolivar":  45
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  64,
                           "barcelona":  81,
-                          "cagua":  1567,
+                          "cagua":  2394,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  57,
                           "bolivar":  17
@@ -891,7 +891,7 @@
                           "margarita":  10,
                           "capital":  5,
                           "barcelona":  26,
-                          "cagua":  45,
+                          "cagua":  46,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  19,
                           "bolivar":  26
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 13:20:46",
+    "ultima_actualizacion":  "22/12/2026 13:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2265,6 +2265,16 @@
                   },
                   {
                       "codigo":  "4MMA006",
+                      "cantidad":  1300,
+                      "fecha_fabricacion":  "21-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-21122026 NV",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "21-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
                       "cantidad":  35,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2845,7 +2855,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  1404,
+                      "cantidad":  1411,
                       "fecha_fabricacion":  "03-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-031226",
@@ -2855,13 +2865,23 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  234,
+                      "cantidad":  264,
                       "fecha_fabricacion":  "04-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-041226",
                       "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "04-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA011",
+                      "cantidad":  709,
+                      "fecha_fabricacion":  "07-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-071226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "07-12-2028"
                   },
                   {
                       "codigo":  "4MNA011",
@@ -3442,6 +3462,16 @@
                       "descripcion":  "SALSA DE SOYA 24 X 150CC",
                       "um":  "CJ",
                       "fecha_vencimiento":  "17-12-2028"
+                  },
+                  {
+                      "codigo":  "4MSA006",
+                      "cantidad":  827,
+                      "fecha_fabricacion":  "18-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-18122026",
+                      "descripcion":  "SALSA DE SOYA 24 X 150CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-12-2028"
                   },
                   {
                       "codigo":  "4MSA006",
@@ -5355,6 +5385,16 @@
                   },
                   {
                       "codigo":  "4MTO050",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "13-08-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0828-130826",
+                      "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "13-08-2028"
+                  },
+                  {
+                      "codigo":  "4MTO050",
                       "cantidad":  45,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "CAGUA",
@@ -5894,5 +5934,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42265
+    "total_general_cajas":  45139
 };
