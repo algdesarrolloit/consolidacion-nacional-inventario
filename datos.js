@@ -127,14 +127,14 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  1472
+                          "cajas":  1464
                       },
                       {
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96943,
-                          "cajas":  27562
+                          "cajas":  27570
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -215,9 +215,9 @@
                           "margarita":  8,
                           "capital":  130,
                           "barcelona":  0,
-                          "cagua":  337,
+                          "cagua":  345,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  8,
+                          "barquisimeto":  0,
                           "bolivar":  22
                       },
                       {
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 07:50:46",
+    "ultima_actualizacion":  "22/12/2026 08:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1205,26 +1205,6 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "20-05-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "0527-200526",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-05-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
-                      "cantidad":  7,
-                      "fecha_fabricacion":  "13-06-2026",
-                      "ubicacion":  "BARQUISIMETO",
-                      "lote":  "0627-130626",
-                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "13-06-2027"
-                  },
-                  {
-                      "codigo":  "4CNA018",
                       "cantidad":  12,
                       "fecha_fabricacion":  "12-06-2026",
                       "ubicacion":  "BOLIVAR",
@@ -1245,7 +1225,17 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  131,
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "20-05-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0527-200526",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  138,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
