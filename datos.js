@@ -27,8 +27,8 @@
                                                                   "bidones":  0
                                                               },
                                                 "cagua":  {
-                                                              "kg":  33838,
-                                                              "bidones":  563.97
+                                                              "kg":  33778,
+                                                              "bidones":  562.97
                                                           },
                                                 "barquisimeto":  {
                                                                      "kg":  0,
@@ -133,8 +133,8 @@
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
-                          "kg":  96943,
-                          "cajas":  27570
+                          "kg":  96883,
+                          "cajas":  27787
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -176,10 +176,10 @@
                           "campo":  "bolivar",
                           "codigo":  "BOL",
                           "kg":  0,
-                          "cajas":  1956
+                          "cajas":  1921
                       }
                   ],
-    "total_general_kg":  96943,
+    "total_general_kg":  96883,
     "productos":  [
                       {
                           "zulia":  17,
@@ -189,7 +189,7 @@
                           "margarita":  16,
                           "capital":  72,
                           "barcelona":  0,
-                          "cagua":  20,
+                          "cagua":  79,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
                           "barquisimeto":  1,
                           "bolivar":  0
@@ -202,7 +202,7 @@
                           "margarita":  0,
                           "capital":  2,
                           "barcelona":  0,
-                          "cagua":  57,
+                          "cagua":  138,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -215,7 +215,7 @@
                           "margarita":  8,
                           "capital":  130,
                           "barcelona":  0,
-                          "cagua":  345,
+                          "cagua":  371,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -228,7 +228,7 @@
                           "margarita":  0,
                           "capital":  14,
                           "barcelona":  0,
-                          "cagua":  58,
+                          "cagua":  109,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -361,7 +361,7 @@
                           "cagua":  59,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 4 X 3.85 KG",
                           "barquisimeto":  14,
-                          "bolivar":  20
+                          "bolivar":  10
                       },
                       {
                           "zulia":  376,
@@ -413,7 +413,7 @@
                           "cagua":  9,
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                           "barquisimeto":  5,
-                          "bolivar":  7
+                          "bolivar":  6
                       },
                       {
                           "zulia":  0,
@@ -491,7 +491,7 @@
                           "cagua":  51,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
                           "barquisimeto":  29,
-                          "bolivar":  107
+                          "bolivar":  106
                       },
                       {
                           "zulia":  102,
@@ -543,7 +543,7 @@
                           "cagua":  0,
                           "descripcion":  "ALCAPARRAS 24 X 200GR",
                           "barquisimeto":  2,
-                          "bolivar":  71
+                          "bolivar":  69
                       },
                       {
                           "zulia":  28,
@@ -699,7 +699,7 @@
                           "cagua":  1596,
                           "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
                           "barquisimeto":  0,
-                          "bolivar":  1
+                          "bolivar":  0
                       },
                       {
                           "zulia":  31,
@@ -829,7 +829,7 @@
                           "cagua":  464,
                           "descripcion":  "SALSA NAPOLITANA 24 X 190GR",
                           "barquisimeto":  8,
-                          "bolivar":  7
+                          "bolivar":  6
                       },
                       {
                           "zulia":  51,
@@ -894,7 +894,7 @@
                           "cagua":  47,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  19,
-                          "bolivar":  27
+                          "bolivar":  26
                       },
                       {
                           "zulia":  26,
@@ -946,7 +946,7 @@
                           "cagua":  1002,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  6,
-                          "bolivar":  84
+                          "bolivar":  76
                       },
                       {
                           "zulia":  33,
@@ -959,7 +959,7 @@
                           "cagua":  558,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  2,
-                          "bolivar":  96
+                          "bolivar":  86
                       },
                       {
                           "zulia":  0,
@@ -969,7 +969,7 @@
                           "margarita":  0,
                           "capital":  0,
                           "barcelona":  0,
-                          "cagua":  33838,
+                          "cagua":  33778,
                           "descripcion":  "ACEITUNAS ENTERAS",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 09:20:46",
+    "ultima_actualizacion":  "22/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1115,7 +1115,17 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  20,
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "23-05-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0527-230526",
+                      "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "23-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA016",
+                      "cantidad":  78,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-150626",
@@ -1165,7 +1175,7 @@
                   },
                   {
                       "codigo":  "4CNA017",
-                      "cantidad":  57,
+                      "cantidad":  138,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -1195,7 +1205,17 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  138,
+                      "cantidad":  12,
+                      "fecha_fabricacion":  "12-06-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-120626",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "12-06-2027"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  152,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1245,7 +1265,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  58,
+                      "cantidad":  109,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -3135,7 +3155,7 @@
                   },
                   {
                       "codigo":  "4MNA025",
-                      "cantidad":  31,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "27-11-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1128-27112026",
@@ -5675,17 +5695,7 @@
                   },
                   {
                       "codigo":  "4MVI002",
-                      "cantidad":  4,
-                      "fecha_fabricacion":  "28-09-2026",
-                      "ubicacion":  "BOLIVAR",
-                      "lote":  "0928-280926",
-                      "descripcion":  "VINAGRE 12 X 1000ML",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "28-09-2028"
-                  },
-                  {
-                      "codigo":  "4MVI002",
-                      "cantidad":  36,
+                      "cantidad":  32,
                       "fecha_fabricacion":  "01-10-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1028-011026",
@@ -5835,7 +5845,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  96,
+                      "cantidad":  86,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "BOLIVAR",
                       "lote":  "1028-131026",
@@ -5914,5 +5924,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  42174
+    "total_general_cajas":  42356
 };
