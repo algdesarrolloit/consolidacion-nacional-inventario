@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  30572
+                          "cajas":  30590
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -943,7 +943,7 @@
                           "margarita":  18,
                           "capital":  31,
                           "barcelona":  170,
-                          "cagua":  1002,
+                          "cagua":  1010,
                           "descripcion":  "VINAGRE 12 X 1000ML",
                           "barquisimeto":  6,
                           "bolivar":  76
@@ -956,7 +956,7 @@
                           "margarita":  14,
                           "capital":  32,
                           "barcelona":  119,
-                          "cagua":  558,
+                          "cagua":  568,
                           "descripcion":  "VINAGRE 24 X 500ML",
                           "barquisimeto":  2,
                           "bolivar":  86
@@ -1001,7 +1001,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "22/12/2026 13:50:46",
+    "ultima_actualizacion":  "22/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -5725,6 +5725,26 @@
                   },
                   {
                       "codigo":  "4MVI002",
+                      "cantidad":  4,
+                      "fecha_fabricacion":  "28-09-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0928-280926",
+                      "descripcion":  "VINAGRE 12 X 1000ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "28-09-2028"
+                  },
+                  {
+                      "codigo":  "4MVI002",
+                      "cantidad":  4,
+                      "fecha_fabricacion":  "01-10-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1028-011026",
+                      "descripcion":  "VINAGRE 12 X 1000ML",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-10-2028"
+                  },
+                  {
+                      "codigo":  "4MVI002",
                       "cantidad":  1002,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
@@ -5865,7 +5885,7 @@
                   },
                   {
                       "codigo":  "4MVI004",
-                      "cantidad":  10,
+                      "cantidad":  20,
                       "fecha_fabricacion":  "13-10-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1028-131026",
@@ -5934,5 +5954,5 @@
                       "fecha_vencimiento":  "13-10-2028"
                   }
               ],
-    "total_general_cajas":  45139
+    "total_general_cajas":  45157
 };
