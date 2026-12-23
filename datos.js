@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31235
+                          "cajas":  31407
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -451,6 +451,19 @@
                           "barcelona":  0,
                           "cagua":  325,
                           "descripcion":  "MAYOSANDWICH 24 X 175 G",
+                          "barquisimeto":  0,
+                          "bolivar":  0
+                      },
+                      {
+                          "zulia":  0,
+                          "codigo":  "4MMA027",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  172,
+                          "descripcion":  "MAYOKETCHUP 12 X 470 G",
                           "barquisimeto":  0,
                           "bolivar":  0
                       },
@@ -1027,7 +1040,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 16:20:47",
+    "ultima_actualizacion":  "23/12/2026 16:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2548,6 +2561,16 @@
                       "descripcion":  "MAYOSANDWICH 24 X 175 G",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA027",
+                      "cantidad":  172,
+                      "fecha_fabricacion":  "23-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-231226",
+                      "descripcion":  "MAYOKETCHUP 12 X 470 G",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "23-06-2027"
                   },
                   {
                       "codigo":  "4MMA029",
@@ -5970,5 +5993,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45827
+    "total_general_cajas":  45999
 };
