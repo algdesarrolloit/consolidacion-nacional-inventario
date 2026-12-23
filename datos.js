@@ -1027,11 +1027,11 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 15:50:58",
+    "ultima_actualizacion":  "23/12/2026 16:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
-                      "cantidad":  1857,
+                      "cantidad":  1798,
                       "fecha_fabricacion":  "11-11-2025",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0927-111125-396",
@@ -1041,7 +1041,7 @@
                   },
                   {
                       "codigo":  "1VEG001",
-                      "cantidad":  16141,
+                      "cantidad":  16140,
                       "fecha_fabricacion":  "06-09-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "MP 0928-060926-284",
