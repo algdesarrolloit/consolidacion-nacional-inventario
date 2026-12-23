@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  28808
+                          "cajas":  31250
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -332,7 +332,7 @@
                           "margarita":  38,
                           "capital":  168,
                           "barcelona":  249,
-                          "cagua":  2214,
+                          "cagua":  3315,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  53,
                           "bolivar":  146
@@ -384,7 +384,7 @@
                           "margarita":  9,
                           "capital":  350,
                           "barcelona":  455,
-                          "cagua":  2173,
+                          "cagua":  2902,
                           "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
                           "barquisimeto":  183,
                           "bolivar":  280
@@ -425,6 +425,19 @@
                           "barcelona":  0,
                           "cagua":  658,
                           "descripcion":  "MAYOSTAZA 24 X 175 G",
+                          "barquisimeto":  0,
+                          "bolivar":  0
+                      },
+                      {
+                          "zulia":  0,
+                          "codigo":  "4MMA023",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  261,
+                          "descripcion":  "MAYOSANDWICH 12 X 445 G",
                           "barquisimeto":  0,
                           "bolivar":  0
                       },
@@ -501,7 +514,7 @@
                           "margarita":  1,
                           "capital":  85,
                           "barcelona":  34,
-                          "cagua":  2914,
+                          "cagua":  3265,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  45,
                           "bolivar":  45
@@ -1014,7 +1027,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 13:50:46",
+    "ultima_actualizacion":  "23/12/2026 14:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1808,6 +1821,26 @@
                   },
                   {
                       "codigo":  "4MKE004",
+                      "cantidad":  741,
+                      "fecha_fabricacion":  "22-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-22122026",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
+                      "cantidad":  360,
+                      "fecha_fabricacion":  "22-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "1228-221226",
+                      "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-12-2028"
+                  },
+                  {
+                      "codigo":  "4MKE004",
                       "cantidad":  1,
                       "fecha_fabricacion":  "11-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2278,6 +2311,26 @@
                   },
                   {
                       "codigo":  "4MMA006",
+                      "cantidad":  99,
+                      "fecha_fabricacion":  "22-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-22122026",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
+                      "cantidad":  630,
+                      "fecha_fabricacion":  "22-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-221226",
+                      "descripcion":  "MAYONESA VIDRIO 12 X 445GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA006",
                       "cantidad":  35,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAPITAL",
@@ -2475,6 +2528,16 @@
                       "descripcion":  "MAYOSTAZA 24 X 175 G",
                       "um":  "CJ",
                       "fecha_vencimiento":  "18-06-2027"
+                  },
+                  {
+                      "codigo":  "4MMA023",
+                      "cantidad":  261,
+                      "fecha_fabricacion":  "23-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-231226",
+                      "descripcion":  "MAYOSANDWICH 12 X 445 G",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "21-06-2027"
                   },
                   {
                       "codigo":  "4MMA025",
@@ -2868,7 +2931,7 @@
                   },
                   {
                       "codigo":  "4MNA011",
-                      "cantidad":  709,
+                      "cantidad":  1060,
                       "fecha_fabricacion":  "07-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-071226",
@@ -5947,5 +6010,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  43403
+    "total_general_cajas":  45845
 };
