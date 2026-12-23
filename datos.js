@@ -1027,7 +1027,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 15:20:58",
+    "ultima_actualizacion":  "23/12/2026 15:50:58",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -3791,36 +3791,6 @@
                   },
                   {
                       "codigo":  "4MSA009",
-                      "cantidad":  840,
-                      "fecha_fabricacion":  "20-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1028-201026",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "20-10-2028"
-                  },
-                  {
-                      "codigo":  "4MSA009",
-                      "cantidad":  440,
-                      "fecha_fabricacion":  "06-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-061126",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "06-11-2028"
-                  },
-                  {
-                      "codigo":  "4MSA009",
-                      "cantidad":  520,
-                      "fecha_fabricacion":  "01-01-1900",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-24112026",
-                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "01-01-1900"
-                  },
-                  {
-                      "codigo":  "4MSA009",
                       "cantidad":  41,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "CAGUA",
@@ -4251,16 +4221,6 @@
                   },
                   {
                       "codigo":  "4MSU014",
-                      "cantidad":  187,
-                      "fecha_fabricacion":  "06-10-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "0427-061026",
-                      "descripcion":  "BIPACK KETCHUP 397G  MAYONESA 445G  2  X 6",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "06-04-2027"
-                  },
-                  {
-                      "codigo":  "4MSU014",
                       "cantidad":  1552,
                       "fecha_fabricacion":  "26-11-2026",
                       "ubicacion":  "CAGUA",
@@ -4271,7 +4231,7 @@
                   },
                   {
                       "codigo":  "4MSU014",
-                      "cantidad":  2452,
+                      "cantidad":  39,
                       "fecha_fabricacion":  "20-11-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "E-0527-201126",
