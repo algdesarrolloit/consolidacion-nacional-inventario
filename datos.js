@@ -169,7 +169,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2344
+                          "cajas":  2345
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -963,6 +963,19 @@
                       },
                       {
                           "zulia":  0,
+                          "codigo":  "4MVI006",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  1,
+                          "cagua":  0,
+                          "descripcion":  "VINAGRE 4 X 3.785 L",
+                          "barquisimeto":  0,
+                          "bolivar":  0
+                      },
+                      {
+                          "zulia":  0,
                           "codigo":  "1VEG001",
                           "um":  "KG",
                           "andes":  0,
@@ -1001,7 +1014,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 08:50:46",
+    "ultima_actualizacion":  "23/12/2026 09:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -5952,7 +5965,17 @@
                       "descripcion":  "VINAGRE 24 X 500ML",
                       "um":  "CJ",
                       "fecha_vencimiento":  "13-10-2028"
+                  },
+                  {
+                      "codigo":  "4MVI006",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "17-11-2026",
+                      "ubicacion":  "BARCELONA",
+                      "lote":  "1128-17112026",
+                      "descripcion":  "VINAGRE 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45176
+    "total_general_cajas":  45177
 };
