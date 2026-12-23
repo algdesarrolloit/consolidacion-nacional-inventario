@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  30573
+                          "cajas":  30569
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2865
+                          "cajas":  2863
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -208,7 +208,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  5,
+                          "zulia":  3,
                           "codigo":  "4CNA018",
                           "um":  "CJ",
                           "andes":  0,
@@ -228,7 +228,7 @@
                           "margarita":  0,
                           "capital":  12,
                           "barcelona":  0,
-                          "cagua":  108,
+                          "cagua":  107,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -306,7 +306,7 @@
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
-                          "cagua":  119,
+                          "cagua":  117,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  22,
                           "bolivar":  49
@@ -501,7 +501,7 @@
                           "margarita":  1,
                           "capital":  85,
                           "barcelona":  34,
-                          "cagua":  2940,
+                          "cagua":  2939,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  45,
                           "bolivar":  45
@@ -1014,7 +1014,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 10:50:46",
+    "ultima_actualizacion":  "23/12/2026 11:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1278,7 +1278,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  5,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "0627-130626",
@@ -5967,5 +5967,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45166
+    "total_general_cajas":  45160
 };
