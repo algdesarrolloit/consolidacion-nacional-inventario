@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  30584
+                          "cajas":  30573
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -475,7 +475,7 @@
                           "margarita":  17,
                           "capital":  114,
                           "barcelona":  102,
-                          "cagua":  552,
+                          "cagua":  548,
                           "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
                           "barquisimeto":  74,
                           "bolivar":  25
@@ -527,7 +527,7 @@
                           "margarita":  7,
                           "capital":  40,
                           "barcelona":  56,
-                          "cagua":  639,
+                          "cagua":  635,
                           "descripcion":  "ENCURTIDOS 24 X 200GR",
                           "barquisimeto":  81,
                           "bolivar":  42
@@ -579,7 +579,7 @@
                           "margarita":  0,
                           "capital":  64,
                           "barcelona":  81,
-                          "cagua":  2394,
+                          "cagua":  2391,
                           "descripcion":  "SALSA DE SOYA 24 X 150CC",
                           "barquisimeto":  57,
                           "bolivar":  17
@@ -1014,7 +1014,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 09:20:46",
+    "ultima_actualizacion":  "23/12/2026 09:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2658,17 +2658,7 @@
                   },
                   {
                       "codigo":  "4MNA009",
-                      "cantidad":  1,
-                      "fecha_fabricacion":  "11-11-2026",
-                      "ubicacion":  "CAGUA",
-                      "lote":  "1128-111126",
-                      "descripcion":  "ACEITUNAS ENTERAS 24 X 200GR",
-                      "um":  "CJ",
-                      "fecha_vencimiento":  "11-11-2028"
-                  },
-                  {
-                      "codigo":  "4MNA009",
-                      "cantidad":  551,
+                      "cantidad":  548,
                       "fecha_fabricacion":  "03-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-031226",
@@ -3098,7 +3088,7 @@
                   },
                   {
                       "codigo":  "4MNA015",
-                      "cantidad":  63,
+                      "cantidad":  59,
                       "fecha_fabricacion":  "05-12-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-051226",
@@ -3448,7 +3438,7 @@
                   },
                   {
                       "codigo":  "4MSA006",
-                      "cantidad":  624,
+                      "cantidad":  621,
                       "fecha_fabricacion":  "09-12-2302",
                       "ubicacion":  "CAGUA",
                       "lote":  "1228-09122026",
@@ -5977,5 +5967,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45177
+    "total_general_cajas":  45166
 };
