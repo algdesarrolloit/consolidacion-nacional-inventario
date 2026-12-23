@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31250
+                          "cajas":  31244
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2872
+                          "cajas":  2869
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -306,7 +306,7 @@
                           "margarita":  5,
                           "capital":  25,
                           "barcelona":  2,
-                          "cagua":  117,
+                          "cagua":  114,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
                           "barquisimeto":  23,
                           "bolivar":  49
@@ -325,7 +325,7 @@
                           "bolivar":  49
                       },
                       {
-                          "zulia":  71,
+                          "zulia":  70,
                           "codigo":  "4MKE004",
                           "um":  "CJ",
                           "andes":  133,
@@ -514,7 +514,7 @@
                           "margarita":  1,
                           "capital":  85,
                           "barcelona":  34,
-                          "cagua":  3265,
+                          "cagua":  3262,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 24 X 200GR",
                           "barquisimeto":  45,
                           "bolivar":  45
@@ -624,7 +624,7 @@
                           "bolivar":  45
                       },
                       {
-                          "zulia":  86,
+                          "zulia":  85,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  198,
@@ -832,7 +832,7 @@
                           "bolivar":  60
                       },
                       {
-                          "zulia":  58,
+                          "zulia":  57,
                           "codigo":  "4MTO017",
                           "um":  "CJ",
                           "andes":  13,
@@ -1027,7 +1027,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 14:20:46",
+    "ultima_actualizacion":  "23/12/2026 14:50:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6010,5 +6010,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45845
+    "total_general_cajas":  45836
 };
