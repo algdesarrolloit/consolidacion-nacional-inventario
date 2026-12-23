@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  1464
+                          "cajas":  1468
                       },
                       {
                           "almacen":  "CAGUA",
@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2871
+                          "cajas":  2872
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -308,7 +308,7 @@
                           "barcelona":  2,
                           "cagua":  117,
                           "descripcion":  "ONOTO EN GRANOS  24 X 70GR",
-                          "barquisimeto":  22,
+                          "barquisimeto":  23,
                           "bolivar":  49
                       },
                       {
@@ -412,7 +412,7 @@
                           "barcelona":  0,
                           "cagua":  3,
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
-                          "barquisimeto":  5,
+                          "barquisimeto":  6,
                           "bolivar":  6
                       },
                       {
@@ -507,7 +507,7 @@
                           "bolivar":  45
                       },
                       {
-                          "zulia":  29,
+                          "zulia":  30,
                           "codigo":  "4MNA014",
                           "um":  "CJ",
                           "andes":  16,
@@ -659,7 +659,7 @@
                           "barcelona":  0,
                           "cagua":  0,
                           "descripcion":  "SALSA DE AJO 4 X 3.785 L",
-                          "barquisimeto":  0,
+                          "barquisimeto":  1,
                           "bolivar":  10
                       },
                       {
@@ -802,7 +802,7 @@
                           "barcelona":  2,
                           "cagua":  0,
                           "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
-                          "barquisimeto":  0,
+                          "barquisimeto":  1,
                           "bolivar":  0
                       },
                       {
@@ -1014,7 +1014,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 11:50:47",
+    "ultima_actualizacion":  "23/12/2026 12:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1558,7 +1558,7 @@
                   },
                   {
                       "codigo":  "4MES003",
-                      "cantidad":  22,
+                      "cantidad":  23,
                       "fecha_fabricacion":  "14-03-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0328-140326",
@@ -2428,7 +2428,7 @@
                   },
                   {
                       "codigo":  "4MMA014",
-                      "cantidad":  5,
+                      "cantidad":  6,
                       "fecha_fabricacion":  "05-11-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0327-05112026",
@@ -3038,7 +3038,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  29,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "12-12-2025",
                       "ubicacion":  "ZULIA",
                       "lote":  "1228-12122025",
@@ -4008,6 +4008,16 @@
                   },
                   {
                       "codigo":  "4MSA017",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "05-10-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1027-051026",
+                      "descripcion":  "SALSA DE AJO 4 X 3.785 L",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "05-10-2027"
+                  },
+                  {
+                      "codigo":  "4MSA017",
                       "cantidad":  10,
                       "fecha_fabricacion":  "05-10-2026",
                       "ubicacion":  "BOLIVAR",
@@ -4815,6 +4825,16 @@
                       "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "23-09-2028"
+                  },
+                  {
+                      "codigo":  "4MTO015",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "01-01-1900",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "2026",
+                      "descripcion":  "SALSA BOLOGNESA 24 X 190GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "01-01-1900"
                   },
                   {
                       "codigo":  "4MTO015",
@@ -5967,5 +5987,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  43407
+    "total_general_cajas":  43412
 };
