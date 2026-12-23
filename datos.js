@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31407
+                          "cajas":  31582
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -414,6 +414,19 @@
                           "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                           "barquisimeto":  6,
                           "bolivar":  6
+                      },
+                      {
+                          "zulia":  0,
+                          "codigo":  "4MMA019",
+                          "um":  "CJ",
+                          "andes":  0,
+                          "margarita":  0,
+                          "capital":  0,
+                          "barcelona":  0,
+                          "cagua":  175,
+                          "descripcion":  "MAYOSTAZA 12 X 445 G",
+                          "barquisimeto":  0,
+                          "bolivar":  0
                       },
                       {
                           "zulia":  0,
@@ -1040,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 16:50:46",
+    "ultima_actualizacion":  "23/12/2026 17:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -2531,6 +2544,16 @@
                       "descripcion":  "PREPARADO DE MAYONESA 4 X 3.44 KG",
                       "um":  "CJ",
                       "fecha_vencimiento":  "05-03-2027"
+                  },
+                  {
+                      "codigo":  "4MMA019",
+                      "cantidad":  175,
+                      "fecha_fabricacion":  "23-12-2026",
+                      "ubicacion":  "CAGUA",
+                      "lote":  "0627-231226",
+                      "descripcion":  "MAYOSTAZA 12 X 445 G",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "23-06-2027"
                   },
                   {
                       "codigo":  "4MMA021",
@@ -5993,5 +6016,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  45999
+    "total_general_cajas":  46174
 };
