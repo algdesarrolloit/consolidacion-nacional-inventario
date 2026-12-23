@@ -169,7 +169,7 @@
                           "campo":  "barcelona",
                           "codigo":  "BAR",
                           "kg":  0,
-                          "cajas":  2345
+                          "cajas":  2336
                       },
                       {
                           "almacen":  "BOLIVAR",
@@ -331,7 +331,7 @@
                           "andes":  133,
                           "margarita":  38,
                           "capital":  168,
-                          "barcelona":  250,
+                          "barcelona":  249,
                           "cagua":  2214,
                           "descripcion":  "SALSA DE TOMATE KETCHUP 24 X 397GR",
                           "barquisimeto":  53,
@@ -630,7 +630,7 @@
                           "andes":  6,
                           "margarita":  7,
                           "capital":  2,
-                          "barcelona":  16,
+                          "barcelona":  15,
                           "cagua":  30,
                           "descripcion":  "SALSA INGLESA 4 X 3.785 L",
                           "barquisimeto":  11,
@@ -773,7 +773,7 @@
                           "andes":  178,
                           "margarita":  20,
                           "capital":  98,
-                          "barcelona":  35,
+                          "barcelona":  30,
                           "cagua":  0,
                           "descripcion":  "SALSA A BASE DE TOMATES LA HACIENDA 24 X 380GR",
                           "barquisimeto":  55,
@@ -890,7 +890,7 @@
                           "andes":  55,
                           "margarita":  10,
                           "capital":  5,
-                          "barcelona":  26,
+                          "barcelona":  25,
                           "cagua":  46,
                           "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 12 X 490 GRS",
                           "barquisimeto":  19,
@@ -929,7 +929,7 @@
                           "andes":  29,
                           "margarita":  0,
                           "capital":  18,
-                          "barcelona":  2,
+                          "barcelona":  1,
                           "cagua":  202,
                           "descripcion":  "SALSA DE TOMATE CON ALBAHACA 24 X 190 GRS",
                           "barquisimeto":  22,
@@ -1014,7 +1014,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "23/12/2026 12:20:46",
+    "ultima_actualizacion":  "23/12/2026 12:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1748,7 +1748,7 @@
                   },
                   {
                       "codigo":  "4MKE004",
-                      "cantidad":  250,
+                      "cantidad":  249,
                       "fecha_fabricacion":  "02-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-02122026",
@@ -3808,7 +3808,7 @@
                   },
                   {
                       "codigo":  "4MSA013",
-                      "cantidad":  16,
+                      "cantidad":  15,
                       "fecha_fabricacion":  "09-10-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1027-091026",
@@ -4658,7 +4658,7 @@
                   },
                   {
                       "codigo":  "4MTO013",
-                      "cantidad":  35,
+                      "cantidad":  30,
                       "fecha_fabricacion":  "24-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-24112026",
@@ -5378,7 +5378,7 @@
                   },
                   {
                       "codigo":  "4MTO050",
-                      "cantidad":  26,
+                      "cantidad":  25,
                       "fecha_fabricacion":  "09-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-091126",
@@ -5618,7 +5618,7 @@
                   },
                   {
                       "codigo":  "4MTO056",
-                      "cantidad":  2,
+                      "cantidad":  1,
                       "fecha_fabricacion":  "30-11-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1128-301126",
@@ -5987,5 +5987,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  43412
+    "total_general_cajas":  43403
 };
