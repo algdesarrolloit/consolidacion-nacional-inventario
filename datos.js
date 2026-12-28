@@ -127,14 +127,14 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  1468
+                          "cajas":  1518
                       },
                       {
                           "almacen":  "CAGUA",
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31576
+                          "cajas":  31575
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -191,7 +191,7 @@
                           "barcelona":  0,
                           "cagua":  77,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                          "barquisimeto":  1,
+                          "barquisimeto":  5,
                           "bolivar":  0
                       },
                       {
@@ -204,7 +204,7 @@
                           "barcelona":  0,
                           "cagua":  137,
                           "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
-                          "barquisimeto":  0,
+                          "barquisimeto":  4,
                           "bolivar":  0
                       },
                       {
@@ -215,9 +215,9 @@
                           "margarita":  8,
                           "capital":  129,
                           "barcelona":  0,
-                          "cagua":  364,
+                          "cagua":  363,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
-                          "barquisimeto":  0,
+                          "barquisimeto":  4,
                           "bolivar":  0
                       },
                       {
@@ -230,7 +230,7 @@
                           "barcelona":  0,
                           "cagua":  106,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
-                          "barquisimeto":  0,
+                          "barquisimeto":  4,
                           "bolivar":  0
                       },
                       {
@@ -529,7 +529,7 @@
                           "barcelona":  21,
                           "cagua":  35,
                           "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
-                          "barquisimeto":  29,
+                          "barquisimeto":  43,
                           "bolivar":  106
                       },
                       {
@@ -555,7 +555,7 @@
                           "barcelona":  114,
                           "cagua":  706,
                           "descripcion":  "ENCURTIDOS 12 X 500GR",
-                          "barquisimeto":  77,
+                          "barquisimeto":  87,
                           "bolivar":  27
                       },
                       {
@@ -594,7 +594,7 @@
                           "barcelona":  2,
                           "cagua":  0,
                           "descripcion":  "ALCAPARRAS 12 X 500GR",
-                          "barquisimeto":  0,
+                          "barquisimeto":  10,
                           "bolivar":  1
                       },
                       {
@@ -1053,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "28/12/2026 15:50:46",
+    "ultima_actualizacion":  "28/12/2026 16:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1167,7 +1167,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  1,
+                      "cantidad":  5,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0627-150626",
@@ -1237,6 +1237,16 @@
                   },
                   {
                       "codigo":  "4CNA017",
+                      "cantidad":  4,
+                      "fecha_fabricacion":  "31-05-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "0527-31052026",
+                      "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "31-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA017",
                       "cantidad":  137,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
@@ -1254,6 +1264,16 @@
                       "descripcion":  "PANETTONE FRUTAS BAUDUCCO 18 X 400GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "31-05-2027"
+                  },
+                  {
+                      "codigo":  "4CNA018",
+                      "cantidad":  4,
+                      "fecha_fabricacion":  "20-05-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "0527-200526",
+                      "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "20-05-2027"
                   },
                   {
                       "codigo":  "4CNA018",
@@ -1277,7 +1297,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  145,
+                      "cantidad":  144,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1324,6 +1344,16 @@
                       "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "13-06-2027"
+                  },
+                  {
+                      "codigo":  "4CNA019",
+                      "cantidad":  4,
+                      "fecha_fabricacion":  "31-05-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "0527-31052026",
+                      "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "31-05-2027"
                   },
                   {
                       "codigo":  "4CNA019",
@@ -2857,7 +2887,17 @@
                   },
                   {
                       "codigo":  "4MNA010",
-                      "cantidad":  29,
+                      "cantidad":  6,
+                      "fecha_fabricacion":  "17-11-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1128-171126",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "17-11-2028"
+                  },
+                  {
+                      "codigo":  "4MNA010",
+                      "cantidad":  37,
                       "fecha_fabricacion":  "16-12-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1228-161226",
@@ -3077,7 +3117,7 @@
                   },
                   {
                       "codigo":  "4MNA014",
-                      "cantidad":  77,
+                      "cantidad":  87,
                       "fecha_fabricacion":  "12-12-2025",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "1228-12122025",
@@ -3351,6 +3391,16 @@
                       "fecha_fabricacion":  "15-12-2026",
                       "ubicacion":  "BARCELONA",
                       "lote":  "1228-151226",
+                      "descripcion":  "ALCAPARRAS 12 X 500GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "14-12-2028"
+                  },
+                  {
+                      "codigo":  "4MNA027",
+                      "cantidad":  10,
+                      "fecha_fabricacion":  "14-12-2026",
+                      "ubicacion":  "BARQUISIMETO",
+                      "lote":  "1228-14122026NV",
                       "descripcion":  "ALCAPARRAS 12 X 500GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "14-12-2028"
@@ -6086,5 +6136,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46178
+    "total_general_cajas":  46227
 };
