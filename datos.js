@@ -127,7 +127,7 @@
                           "campo":  "barquisimeto",
                           "codigo":  "BTO",
                           "kg":  0,
-                          "cajas":  1518
+                          "cajas":  1516
                       },
                       {
                           "almacen":  "CAGUA",
@@ -191,7 +191,7 @@
                           "barcelona":  0,
                           "cagua":  77,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
-                          "barquisimeto":  5,
+                          "barquisimeto":  3,
                           "bolivar":  0
                       },
                       {
@@ -1053,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "28/12/2026 16:20:46",
+    "ultima_actualizacion":  "28/12/2026 16:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1167,7 +1167,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  5,
+                      "cantidad":  3,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "BARQUISIMETO",
                       "lote":  "0627-150626",
@@ -6136,5 +6136,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46227
+    "total_general_cajas":  46225
 };
