@@ -134,7 +134,7 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31581
+                          "cajas":  31577
                       },
                       {
                           "almacen":  "CAPITAL",
@@ -215,7 +215,7 @@
                           "margarita":  8,
                           "capital":  130,
                           "barcelona":  0,
-                          "cagua":  368,
+                          "cagua":  365,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -228,7 +228,7 @@
                           "margarita":  0,
                           "capital":  12,
                           "barcelona":  0,
-                          "cagua":  107,
+                          "cagua":  106,
                           "descripcion":  "PANETTONE BAUDUCCO  GOTAS CHOCOLATE 18 X 400GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -1053,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "28/12/2026 14:50:46",
+    "ultima_actualizacion":  "28/12/2026 15:20:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -6086,5 +6086,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46185
+    "total_general_cajas":  46181
 };
