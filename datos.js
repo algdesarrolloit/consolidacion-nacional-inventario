@@ -134,14 +134,14 @@
                           "campo":  "cagua",
                           "codigo":  "CAG",
                           "kg":  96883,
-                          "cajas":  31577
+                          "cajas":  31576
                       },
                       {
                           "almacen":  "CAPITAL",
                           "campo":  "capital",
                           "codigo":  "CAP",
                           "kg":  0,
-                          "cajas":  2385
+                          "cajas":  2383
                       },
                       {
                           "almacen":  "ANDES",
@@ -187,7 +187,7 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  16,
-                          "capital":  72,
+                          "capital":  71,
                           "barcelona":  0,
                           "cagua":  77,
                           "descripcion":  "MINI PANETTONE FRUTAS BAUDUCCO 24 X 80GR",
@@ -213,9 +213,9 @@
                           "um":  "CJ",
                           "andes":  0,
                           "margarita":  8,
-                          "capital":  130,
+                          "capital":  129,
                           "barcelona":  0,
-                          "cagua":  365,
+                          "cagua":  364,
                           "descripcion":  "MINI PANETTONE BAUDUCCO  GOTAS CHOCOLATE 24 X 80GR",
                           "barquisimeto":  0,
                           "bolivar":  0
@@ -1053,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "28/12/2026 15:20:46",
+    "ultima_actualizacion":  "28/12/2026 15:50:46",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1207,7 +1207,7 @@
                   },
                   {
                       "codigo":  "4CNA016",
-                      "cantidad":  51,
+                      "cantidad":  50,
                       "fecha_fabricacion":  "15-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-150626",
@@ -1277,7 +1277,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  150,
+                      "cantidad":  145,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0627-130626",
@@ -1297,7 +1297,7 @@
                   },
                   {
                       "codigo":  "4CNA018",
-                      "cantidad":  130,
+                      "cantidad":  129,
                       "fecha_fabricacion":  "13-06-2026",
                       "ubicacion":  "CAPITAL",
                       "lote":  "0627-130626",
@@ -1327,7 +1327,7 @@
                   },
                   {
                       "codigo":  "4CNA019",
-                      "cantidad":  107,
+                      "cantidad":  106,
                       "fecha_fabricacion":  "31-05-2026",
                       "ubicacion":  "CAGUA",
                       "lote":  "0527-31052026",
@@ -6086,5 +6086,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46181
+    "total_general_cajas":  46178
 };
