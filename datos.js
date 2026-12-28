@@ -162,7 +162,7 @@
                           "campo":  "zulia",
                           "codigo":  "ZUL",
                           "kg":  0,
-                          "cajas":  2869
+                          "cajas":  2881
                       },
                       {
                           "almacen":  "BARCELONA",
@@ -286,7 +286,7 @@
                           "bolivar":  10
                       },
                       {
-                          "zulia":  3,
+                          "zulia":  4,
                           "codigo":  "4MES002",
                           "um":  "CJ",
                           "andes":  0,
@@ -520,7 +520,7 @@
                           "bolivar":  25
                       },
                       {
-                          "zulia":  0,
+                          "zulia":  1,
                           "codigo":  "4MNA010",
                           "um":  "CJ",
                           "andes":  6,
@@ -598,7 +598,7 @@
                           "bolivar":  1
                       },
                       {
-                          "zulia":  10,
+                          "zulia":  11,
                           "codigo":  "4MSA005",
                           "um":  "CJ",
                           "andes":  27,
@@ -624,7 +624,7 @@
                           "bolivar":  17
                       },
                       {
-                          "zulia":  65,
+                          "zulia":  66,
                           "codigo":  "4MSA007",
                           "um":  "CJ",
                           "andes":  95,
@@ -650,7 +650,7 @@
                           "bolivar":  45
                       },
                       {
-                          "zulia":  85,
+                          "zulia":  87,
                           "codigo":  "4MSA009",
                           "um":  "CJ",
                           "andes":  198,
@@ -741,7 +741,7 @@
                           "bolivar":  0
                       },
                       {
-                          "zulia":  32,
+                          "zulia":  35,
                           "codigo":  "4MSU015",
                           "um":  "CJ",
                           "andes":  148,
@@ -871,7 +871,7 @@
                           "bolivar":  6
                       },
                       {
-                          "zulia":  51,
+                          "zulia":  52,
                           "codigo":  "4MTO018",
                           "um":  "CJ",
                           "andes":  76,
@@ -936,7 +936,7 @@
                           "bolivar":  26
                       },
                       {
-                          "zulia":  26,
+                          "zulia":  28,
                           "codigo":  "4MTO052",
                           "um":  "CJ",
                           "andes":  28,
@@ -1053,7 +1053,7 @@
                           "bolivar":  0
                       }
                   ],
-    "ultima_actualizacion":  "28/12/2026 08:50:47",
+    "ultima_actualizacion":  "28/12/2026 09:20:47",
     "lotes":  [
                   {
                       "codigo":  "1VEG001",
@@ -1584,6 +1584,16 @@
                       "descripcion":  "ADOBO COMPLETO 24 X 200GR",
                       "um":  "CJ",
                       "fecha_vencimiento":  "12-09-2028"
+                  },
+                  {
+                      "codigo":  "4MES002",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "18-09-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "0928-180926",
+                      "descripcion":  "ADOBO COMPLETO 24 X 200GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "18-09-2028"
                   },
                   {
                       "codigo":  "4MES003",
@@ -2896,6 +2906,16 @@
                       "fecha_vencimiento":  "20-02-2028"
                   },
                   {
+                      "codigo":  "4MNA010",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "16-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-161226",
+                      "descripcion":  "ACEITUNAS RELLENAS C/PIMIENTO 12 X 490GR",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-12-2028"
+                  },
+                  {
                       "codigo":  "4MNA011",
                       "cantidad":  9,
                       "fecha_fabricacion":  "01-12-2026",
@@ -3466,6 +3486,16 @@
                       "fecha_vencimiento":  "18-11-2028"
                   },
                   {
+                      "codigo":  "4MSA005",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "16-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-161226",
+                      "descripcion":  "SALSA DE AJO 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "16-12-2028"
+                  },
+                  {
                       "codigo":  "4MSA006",
                       "cantidad":  38,
                       "fecha_fabricacion":  "22-10-2026",
@@ -3696,6 +3726,16 @@
                       "fecha_vencimiento":  "11-11-2028"
                   },
                   {
+                      "codigo":  "4MSA007",
+                      "cantidad":  1,
+                      "fecha_fabricacion":  "11-12-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1228-11122026",
+                      "descripcion":  "SALSA INGLESA 24 X 150 CC",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "11-12-2028"
+                  },
+                  {
                       "codigo":  "4MSA008",
                       "cantidad":  106,
                       "fecha_fabricacion":  "15-07-2025",
@@ -3850,6 +3890,16 @@
                       "cantidad":  30,
                       "fecha_fabricacion":  "19-11-2026",
                       "ubicacion":  "CAPITAL",
+                      "lote":  "1128-191126",
+                      "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "19-11-2028"
+                  },
+                  {
+                      "codigo":  "4MSA009",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "19-11-2026",
+                      "ubicacion":  "ZULIA",
                       "lote":  "1128-191126",
                       "descripcion":  "TRIPACK SALSA DE INGREDIENTES 150CC X 3 X 8",
                       "um":  "CJ",
@@ -4371,6 +4421,16 @@
                       "fecha_fabricacion":  "12-11-2026",
                       "ubicacion":  "MARGARITA",
                       "lote":  "1127-12112026",
+                      "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "12-11-2027"
+                  },
+                  {
+                      "codigo":  "4MSU015",
+                      "cantidad":  3,
+                      "fecha_fabricacion":  "12-11-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1127-121126",
                       "descripcion":  "MOSTAZA PREMIUM 24 X 185 GR.",
                       "um":  "CJ",
                       "fecha_vencimiento":  "12-11-2027"
@@ -5187,7 +5247,7 @@
                   },
                   {
                       "codigo":  "4MTO018",
-                      "cantidad":  51,
+                      "cantidad":  52,
                       "fecha_fabricacion":  "30-10-2026",
                       "ubicacion":  "ZULIA",
                       "lote":  "1028-301026",
@@ -5564,6 +5624,16 @@
                       "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
                       "um":  "CJ",
                       "fecha_vencimiento":  "30-11-2028"
+                  },
+                  {
+                      "codigo":  "4MTO052",
+                      "cantidad":  2,
+                      "fecha_fabricacion":  "22-10-2026",
+                      "ubicacion":  "ZULIA",
+                      "lote":  "1028-221026",
+                      "descripcion":  "SALSA DE TOMATE CON ACEITUNAS 24 X 190 GRS",
+                      "um":  "CJ",
+                      "fecha_vencimiento":  "22-10-2028"
                   },
                   {
                       "codigo":  "4MTO052",
@@ -6016,5 +6086,5 @@
                       "fecha_vencimiento":  "17-11-2028"
                   }
               ],
-    "total_general_cajas":  46174
+    "total_general_cajas":  46186
 };
